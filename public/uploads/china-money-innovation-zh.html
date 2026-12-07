@@ -1,0 +1,1137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中国钱多，为什么流不到创新里？ · 中国融资困局、资金空转与制度改革</title>
+<style>
+:root{--ink:#1b2b40;--muted:#53677b;--blue:#245cab;--green:#087e72;--orange:#9b5d10;--red:#a83b43;--paper:#f3f6fa;--line:#dbe4ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:1000px;margin:auto;padding:20px 20px 60px}
+h1,h2,h3,p{margin:0 0 14px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.25;letter-spacing:-.03em}
+h2{font-size:clamp(21px,3vw,28px);line-height:1.35}
+h3{font-size:18.5px;line-height:1.45;margin-top:24px}
+p{max-width:36em}a{color:var(--blue);text-underline-offset:3px}
+button{font:inherit;border:1px solid #a6b9d2;background:#fff;color:var(--blue);border-radius:20px;padding:5px 12px;cursor:pointer;font-size:13px;font-weight:600}
+button:hover{background:#edf4ff}button[aria-pressed=true]{background:var(--blue);color:#fff}
+.hero{background:linear-gradient(135deg,#10243c,#173e6b);color:#fff;border-radius:22px;padding:clamp(20px,4.5vw,42px);box-shadow:0 10px 28px rgba(16,36,60,.14)}
+.hero p{color:#dce8f6}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;color:#95cde9;margin-bottom:10px}
+.lede{font-size:18px;font-weight:500}.hero .grid3{margin-top:20px}
+.hero .tile{background:#ffffff14;border-color:#ffffff30;color:#fff}.hero .tile small{color:#d3e5f4}
+.nav{position:sticky;top:0;z-index:10;background:#f3f6faf2;backdrop-filter:blur(10px);display:flex;gap:8px;overflow:auto;white-space:nowrap;padding:11px 0;border-bottom:1px solid var(--line)}
+.nav a{font-size:13px;text-decoration:none;padding:5px 12px;background:#fff;border:1px solid var(--line);border-radius:20px;font-weight:600}
+.nav a:hover{background:#edf4ff}
+.section{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,34px);margin-top:22px;box-shadow:0 4px 16px #233e5c08}
+.num{font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--blue);margin-bottom:6px}
+.muted,figcaption,small{color:var(--muted);font-size:13px}
+.grid2,.grid3{display:grid;gap:14px;margin:16px 0}
+.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile{border:1px solid var(--line);background:#f8fafc;border-radius:12px;padding:14px;min-width:0}
+.tile strong{display:block;line-height:1.45;margin-bottom:5px}.tile small{display:block;line-height:1.6}
+.blue{background:#edf4ff;border-color:#c7daf6}.green{background:#eaf8f5;border-color:#c5e8df}.orange{background:#fff6e8;border-color:#f1d8a7}.red{background:#fff1f0;border-color:#efcdcf}
+.note{border-left:4px solid var(--blue);padding:12px 16px;background:#eff5fb;border-radius:0 10px 10px 0;margin:16px 0}
+.note p:last-child{margin-bottom:0}
+.tag{display:inline-block;border:1px solid #cbd8e8;border-radius:20px;padding:2px 10px;font-size:11px;font-weight:700;color:var(--muted);background:#fff;margin-bottom:8px}
+.viz{background:#f8fafc;border:1px solid var(--line);border-radius:14px;margin:18px 0;padding:16px}
+.viz h3{margin-top:0;font-size:16.5px}
+.comic-panel{background:#fff;border:2px solid #cbd8e8;border-radius:14px;padding:15px;margin:18px 0;box-shadow:0 3px 10px rgba(27,43,64,.04)}
+.comic-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px}
+.comic-badge{background:#1b2b40;color:#fff;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:6px;letter-spacing:.04em}
+.swipe-hint{display:none;font-size:12px;color:var(--blue);font-weight:600}
+.svgwrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px}
+.svgwrap + .svgwrap{margin-top:8px}
+.comic-svg{display:block;width:100%;min-width:680px;height:auto;font-family:inherit}
+svg text:not([fill]){fill:var(--ink)}
+.cite{line-height:0;vertical-align:super}
+.cite a{position:relative;display:inline-block;min-width:24px;font-size:12px;line-height:1;text-align:center;text-decoration:none;padding:0 3px;color:#195ba7;font-weight:700}
+.cite a::before{content:"";position:absolute;inset:-6px 0}
+.cite a:target,.cite a:focus-visible{background:#fff2cf;outline:2px solid currentColor}
+.metric{font-size:clamp(21px,3.8vw,30px);line-height:1.25;font-weight:800;display:block;font-variant-numeric:tabular-nums}
+.bartrack{height:20px;background:#e3eaf2;border-radius:6px;overflow:hidden;margin:6px 0}
+.bar{height:100%;background:#2b64b5}.bar.greenbar{background:var(--green)}.bar.orangebar{background:var(--orange)}.bar.redbar{background:#a83b43}
+.brow{display:grid;grid-template-columns:125px minmax(0,1fr);gap:10px;align-items:center;margin:9px 0}
+.brow .bartrack{margin:0}
+.bar-value{height:100%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;white-space:nowrap}
+.barlabel{font-size:13px;color:var(--muted);margin:4px 0}
+.brow .barlabel{grid-column:1/-1;margin:0}
+.timeline{border-left:2px solid #b8cde2;padding-left:22px;margin-left:9px}
+.event{position:relative;margin:0 0 16px}.event:before{content:'';position:absolute;left:-29px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--status-color);border:2px solid #fff}
+.event.enacted{--status-color:var(--green)}
+.event.policy{--status-color:var(--blue)}
+.event.process{--status-color:var(--orange)}
+.event b{display:block;color:var(--status-color);font-size:13.5px}
+.tablewrap{overflow:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.65}
+th,td{border-bottom:1px solid var(--line);padding:12px;vertical-align:top;text-align:left}
+th{background:#edf3fa;font-weight:800}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:700}
+.figure-note{margin-top:8px;padding:8px 0 0;color:var(--muted);font-size:13px}
+.figure-note summary{width:fit-content}
+.figure-note[open] summary{margin-bottom:4px}
+.refs .backlink{display:inline-block;margin-inline-start:12px}
+.refs{list-style:none;padding:0;margin:0}.refs li{padding:12px 0;border-top:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}
+.refs .rt{font-weight:700}.refs a{font-weight:600}.refs li:target{background:#fff2cf}
+.refcat{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.05em}
+.end{background:#102a46;color:#fff}.end p{color:#dce7f3}
+.footnote{font-size:12px;color:var(--muted)}
+@media(max-width:680px){.swipe-hint{display:inline-block}}
+@media(max-width:620px){
+  html{scroll-padding-top:106px}
+  main{padding:10px 10px 30px}
+  .nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));white-space:normal}
+  .nav a{text-align:center;padding-inline:4px}
+  .grid2,.grid3{grid-template-columns:minmax(0,1fr)}
+  .brow{grid-template-columns:minmax(0,1fr);gap:4px;font-size:12px}
+  .tablewrap table,.tablewrap tbody,.tablewrap td{display:block}
+  .tablewrap thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .tablewrap tbody tr{display:block;margin-bottom:12px;border:1px solid var(--line);border-radius:12px;background:#f8fafc}
+  .tablewrap td{padding:8px 12px;overflow-wrap:anywhere}
+  .tablewrap td:last-child{border-bottom:0}
+  .tablewrap td::before{content:attr(data-label);display:block;color:var(--muted);font-size:12px;font-weight:700}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+.hero-comic{background:#fff;color:#1b2b40;margin-top:20px;border:none}
+.long-term-label{color:#087e72}
+.short-term-label{color:#a83b43}
+.assessment-chart{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.exit-composition{display:flex;height:34px;border-radius:6px;overflow:hidden;color:#fff;font-size:12px;font-weight:700}
+.assessment-labels{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:4px}
+.funding-share-label{font-size:12.5px;font-weight:700}
+.assessment-track{height:24px;display:flex}
+.mechanism-list{margin:0 0 14px;padding-left:22px;max-width:76ch;color:var(--ink)}
+.mechanism-list-spaced{margin:0 0 16px;padding-left:22px;max-width:76ch;color:var(--ink)}
+.exit-comparison-list{margin:6px 0 0;padding-left:18px;font-size:13px;color:#334155;line-height:1.65}
+.hero-tile-link{text-decoration:none;display:block}
+.short-term-tolerance{width:10%;background:#be123c}
+.npl-bar-2005{width:29%}
+.long-term-remainder{width:30%;background:#a7f3d0}
+.ipo-exit-share{width:36.066%;background:var(--orange)}
+.other-exit-share{width:63.934%;background:#53677b}
+.state-manager-share{width:70%}
+.long-term-tolerance{width:70%;background:#047857}
+.state-lp-share{width:81.2%}
+.npl-bar-2002{width:84%}
+.short-term-remainder{width:90%;background:#fecdd3;color:#9f1239}
+</style>
+</head>
+<body>
+<main>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <div class="eyebrow">宏观金融 × 制度经济学</div>
+    <h1>中国钱多，为什么流不到创新里？</h1>
+    <p class="lede">中国融资困局、资金空转与制度改革</p>
+    <p>为什么货币和存款总量增长，不一定带来创新、投资与就业？答案不只是「钱被卡住」，而是融资需求、风险定价、资本期限与退出机制共同作用。</p>
+
+    <!-- 开篇漫画（浅色高对比制度链条） -->
+    <div class="comic-panel hero-comic">
+      <div class="comic-header">
+        <span class="comic-badge">资金梗阻之谜</span>
+        <span class="swipe-hint">👉 手机端可左右滑动看大图</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 326" role="img" aria-label="银行账户躺着巨额存款，民营企业借不到长钱，卡在信用定价、风险共担和退出出清三大制度链条中">
+          <defs>
+            <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#245cab"/></marker>
+            <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#a83b43"/></marker>
+          </defs>
+
+          <!-- 左上：银行账户巨额存款 -->
+          <rect x="20" y="14" width="360" height="144" rx="14" fill="#edf4ff" stroke="#245cab" stroke-width="2"/>
+          <rect x="42" y="36" width="84" height="72" rx="10" fill="#245cab"/>
+          <circle cx="84" cy="72" r="22" fill="#dbeafe" stroke="#fff" stroke-width="2.5"/>
+          <text x="84" y="79" text-anchor="middle" font-size="20" font-weight="800" fill="#10243c">¥</text>
+          <rect x="102" y="90" width="38" height="14" rx="3" fill="#087e72"/>
+          <rect x="106" y="82" width="38" height="14" rx="3" fill="#148a79"/>
+          <text x="248" y="52" text-anchor="middle" font-size="16" font-weight="800" fill="#10243c">银行账户躺着巨额存款</text>
+          <text x="248" y="76" text-anchor="middle" font-size="12.5" fill="#334155">居民防御性储蓄持续累积</text>
+          <text x="248" y="96" text-anchor="middle" font-size="12.5" fill="#334155">银行账面流动性看似充裕</text>
+          <rect x="165" y="112" width="166" height="26" rx="13" fill="#245cab"/>
+          <text x="248" y="129" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">钱袋子鼓鼓囊囊</text>
+
+          <!-- 中间阻隔墙 -->
+          <rect x="415" y="24" width="30" height="124" rx="6" fill="#fff1f0" stroke="#a83b43" stroke-width="2" stroke-dasharray="5,3"/>
+          <text x="430" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#a83b43">堵</text>
+          <text x="430" y="94" text-anchor="middle" font-size="13" font-weight="800" fill="#a83b43">点</text>
+          <text x="430" y="114" text-anchor="middle" font-size="13" font-weight="800" fill="#a83b43">墙</text>
+
+          <!-- 右上：民营企业借不到长钱 -->
+          <rect x="480" y="14" width="360" height="144" rx="14" fill="#fff6e8" stroke="#9b5d10" stroke-width="2"/>
+          <path d="M505 108 L505 66 L528 53 L528 66 L552 53 L552 66 L575 53 L575 108 Z" fill="#9b5d10"/>
+          <rect x="518" y="80" width="14" height="14" fill="#fff6e8"/>
+          <rect x="546" y="80" width="14" height="14" fill="#fff6e8"/>
+          <circle cx="602" cy="70" r="13" fill="#fcd34d" stroke="#9b5d10" stroke-width="2"/>
+          <path d="M597 74 Q602 69 607 74" stroke="#9b5d10" stroke-width="2" fill="none"/>
+          <path d="M588 108 C588 90 616 90 616 108" fill="#d97706"/>
+          <text x="722" y="52" text-anchor="middle" font-size="16" font-weight="800" fill="#78350f">民营企业借不到长钱</text>
+          <text x="722" y="76" text-anchor="middle" font-size="12.5" fill="#334155">缺乏足额房产抵押物</text>
+          <text x="722" y="96" text-anchor="middle" font-size="12.5" fill="#334155">短期抽贷焦虑，不敢重投研发</text>
+          <rect x="640" y="112" width="164" height="26" rx="13" fill="#9b5d10"/>
+          <text x="722" y="129" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">实体创新“喊渴”</text>
+
+          <!-- 汇聚箭头 -->
+          <path d="M200 160 L200 182 L410 182" stroke="#245cab" stroke-width="2.2" fill="none" marker-end="url(#m-blue)"/>
+          <path d="M660 160 L660 182 L450 182" stroke="#a83b43" stroke-width="2.2" fill="none" marker-end="url(#m-red)"/>
+
+          <!-- 底部放大制度链条（清晰浅色卡片+深色大字） -->
+          <rect x="20" y="192" width="820" height="120" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+          <text x="430" y="218" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">钱没有凭空消失，而是放大卡在了三大制度链条中：</text>
+
+          <rect x="42" y="232" width="226" height="66" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+          <text x="155" y="257" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">① 信用定价机制</text>
+          <text x="155" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">隐性担保与“擦屁股”预期</text>
+          <text x="155" y="291" text-anchor="middle" font-size="13" font-weight="600" fill="#2563eb">扭曲利率信号</text>
+
+          <text x="292" y="272" text-anchor="middle" font-size="22" font-weight="800" fill="#2563eb">➔</text>
+
+          <rect x="317" y="232" width="226" height="66" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="430" y="257" text-anchor="middle" font-size="15" font-weight="800" fill="#92400e">② 风险共担机制</text>
+          <text x="430" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">VC异化为“当铺”，创业者</text>
+          <text x="430" y="291" text-anchor="middle" font-size="13" font-weight="600" fill="#b45309">背负个人无限连带回购</text>
+
+          <text x="567" y="272" text-anchor="middle" font-size="22" font-weight="800" fill="#2563eb">➔</text>
+
+          <rect x="592" y="232" width="226" height="66" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="705" y="257" text-anchor="middle" font-size="15" font-weight="800" fill="#9f1239">③ 退出与出清机制</text>
+          <text x="705" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">并购渠道窄 + 破产免债难</text>
+          <text x="705" y="291" text-anchor="middle" font-size="13" font-weight="600" fill="#be123c">资金与人才难以再循环</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="grid3">
+      <a href="#money" class="tile hero-tile-link"><strong>01 / 信用配置</strong><small>银行信贷为何偏好抵押与隐性背书？</small></a>
+      <a href="#macro" class="tile hero-tile-link"><strong>02 / 宏观反馈</strong><small>存款充裕，为何投资和消费仍显疲弱？</small></a>
+      <a href="#vc" class="tile hero-tile-link"><strong>03 / 风险共担</strong><small>风投如何异化为“当铺”与个人连带回购？</small></a>
+      <a href="#exit" class="tile hero-tile-link"><strong>04 / 退出与出清</strong><small>如何让成功体面变现、失败依法重启？</small></a>
+      <a href="#policy" class="tile hero-tile-link"><strong>05 / 制度演进</strong><small>2024—2026 年中国正在修补哪些短板？</small></a>
+      <a href="#refs" class="tile hero-tile-link"><strong>06 / 证据索引</strong><small>33 项理论研究、官方数据与立法索引</small></a>
+    </div>
+    <p class="footnote">资料核查日期：2026 年 12 月 8 日 · 编号链接可跳转文末 · 图表严格区分真实数据与机制/教学示意</p>
+  </header>
+
+  <!-- STICKY NAV -->
+  <nav class="nav" aria-label="章节导航">
+    <a href="#money">01 信用配置</a>
+    <a href="#macro">02 宏观反馈</a>
+    <a href="#vc">03 风险共担</a>
+    <a href="#exit">04 退出与出清</a>
+    <a href="#policy">05 制度演进</a>
+    <a href="#refs">06 证据索引</a>
+  </nav>
+
+  <!-- SECTION 01 -->
+  <section class="section" id="money">
+    <div class="num">01 · 信用配置</div>
+    <h2>现代金融的地基不是实物抵押，而是信用</h2>
+    <p>现代金融体系实现跨时间、跨空间资源配置的地基，不是砖头和房产抵押，而是<strong>信用 —— 可计算、可定价的信用</strong><sup class="cite"><a id="cite-1-1" href="#ref-1" title="McLeay, M., Radia, A. &amp; Thomas, R. (2014). Money creation in the modern economy. Bank of England Quarterly Bulletin.">[1]</a></sup>。在市场经济里，价格（利率）扮演着“信号灯”的角色，把项目的违约风险、回报预期与资金稀缺程度压缩成一个直观数字，指挥资金流向效率最高的地方<sup class="cite"><a id="cite-2-1" href="#ref-2" title="Hayek, F. A. (1945). The Use of Knowledge in Society. American Economic Review, 35(4), 519–530.">[2]</a><a id="cite-3-1" href="#ref-3" title="Stiglitz, J. E. &amp; Weiss, A. (1981). Credit Rationing in Markets with Imperfect Information. American Economic Review, 71(3), 393–410.">[3]</a></sup>。</p>
+    <p>然而，如果市场上普遍认定国企、城投或特定金融机构<strong>不会违约 —— 即便违约了，背后也会有人帮忙“擦屁股”（隐性救助）</strong>，风险就无法进入利率定价，价格信号随即失真。结果是：资金不再流向效率最高的地方，而是流向背书最强的地方<sup class="cite"><a id="cite-4-1" href="#ref-4" title="Kornai, J., Maskin, E. &amp; Roland, G. (2003). Understanding the Soft Budget Constraint. Journal of Economic Literature, 41(4), 1095–1136.">[4]</a></sup>。</p>
+
+    <!-- 漫画剧场 1：银行信贷员三分支决策树 -->
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">① 银行信贷员的“灵魂三选一”</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 325" role="img" aria-label="银行信贷员面对背书平台贷款、纯信用民企贷款与只认抵押物三个选项的决策漫画">
+          <rect x="18" y="82" width="185" height="165" rx="14" fill="#edf4ff" stroke="#245cab" stroke-width="2"/>
+          <circle cx="110" cy="123" r="20" fill="#fde68a" stroke="#1b2b40" stroke-width="2"/>
+          <circle cx="103" cy="120" r="2.2" fill="#1b2b40"/><circle cx="117" cy="120" r="2.2" fill="#1b2b40"/>
+          <path d="M104 130 Q110 134 116 130" stroke="#1b2b40" stroke-width="1.8" fill="none"/>
+          <path d="M82 175 C82 149 138 149 138 175 Z" fill="#245cab"/>
+          <polygon points="110,149 106,169 110,175 114,169" fill="#e11d48"/>
+          <text x="110" y="199" text-anchor="middle" font-size="15" font-weight="800" fill="#10243c">银行基层信贷员</text>
+          <text x="110" y="219" text-anchor="middle" font-size="12" fill="#475569">“做好了奖金有限，</text>
+          <text x="110" y="235" text-anchor="middle" font-size="12" fill="#a83b43" font-weight="700">做坏了可能丢饭碗！”</text>
+
+          <path d="M203 132 L270 60" stroke="#245cab" stroke-width="2.5" fill="none" marker-end="url(#m-blue)"/>
+          <path d="M203 165 L270 165" stroke="#a83b43" stroke-width="2.5" fill="none" marker-end="url(#m-red)"/>
+          <path d="M203 198 L270 270" stroke="#087e72" stroke-width="2.5" fill="none"/>
+
+          <rect x="278" y="14" width="562" height="86" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.8"/>
+          <rect x="294" y="28" width="94" height="24" rx="6" fill="#245cab"/>
+          <text x="341" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">选项 A · 背书平台</text>
+          <text x="405" y="45" font-size="14" font-weight="700" fill="#1e3a8a">放贷给有政府/国企隐性背书的平台</text>
+          <text x="294" y="72" font-size="12.5" fill="#334155">➔ 出坏账怎么办？通常被视作「系统性或政策性问题」，个人安全度高，但易沉淀低效债务。</text>
+
+          <rect x="278" y="120" width="562" height="86" rx="12" fill="#fff1f0" stroke="#fda4af" stroke-width="1.8"/>
+          <rect x="294" y="134" width="94" height="24" rx="6" fill="#a83b43"/>
+          <text x="341" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">选项 B · 民企信用</text>
+          <text x="405" y="151" font-size="14" font-weight="700" fill="#881337">放无实物抵押的纯信用贷给民营初创企业</text>
+          <text x="294" y="180" font-size="12.5" fill="#334155">➔ 出坏账怎么办？极易面临严厉绩效扣罚与审计追责（尽管2024年已出台普惠尽职免责新规）。</text>
+
+          <rect x="278" y="226" width="562" height="86" rx="12" fill="#eaf8f5" stroke="#5eead4" stroke-width="2"/>
+          <rect x="294" y="240" width="94" height="24" rx="6" fill="#087e72"/>
+          <text x="341" y="256" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">选项 C · 稳妥保饭碗</text>
+          <text x="405" y="257" font-size="14" font-weight="700" fill="#065f46">“当铺思维”：只认足额房产、土地抵押与强担保</text>
+          <text x="294" y="286" font-size="12.5" fill="#064e3b" font-weight="600">➔ 结果：合规留痕最安全，微观上最理性，但宏观上把轻资产创新企业挡在了门外。</text>
+        </svg>
+      </div>
+      <details class="figure-note"><summary>口径与依据</summary><div>说明：激励不对称是解释银行偏好抵押品的机制假说；2024 年国家金融监管总局《关于普惠信贷尽职免责工作的通知》已明确尽职免责情形，改革效果取决于基层考核落地。<sup class="cite"><a id="cite-8-1" href="#ref-8" title="IMF (2026-02-18). 2025 Article IV Consultation with China.">[8]</a><a id="cite-10-1" href="#ref-10" title="国家金融监督管理总局（2024）. 关于普惠信贷尽职免责工作的通知（金规〔2024〕11号）.">[10]</a></sup></div></details>
+    </div>
+
+    <!-- 漫画剧场 2：另外三类微观角色群像 -->
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">② 市场里的另外三位“理性人”</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 235" role="img" aria-label="民营企业主、僵尸企业、地方治理与普通储户的微观行为漫画">
+          <rect x="15" y="15" width="265" height="205" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
+          <circle cx="62" cy="54" r="16" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+          <rect x="44" y="34" width="36" height="8" rx="3" fill="#d97706"/>
+          <text x="165" y="50" text-anchor="middle" font-size="15" font-weight="800" fill="#92400e">民营企业主</text>
+          <text x="165" y="69" text-anchor="middle" font-size="12" fill="#b45309">“一年一续贷，不敢搞长研发”</text>
+          <line x1="32" y1="84" x2="262" y2="84" stroke="#fde68a"/>
+          <text x="32" y="108" font-size="12.5" fill="#334155">• 押上自家房产借一年期流贷</text>
+          <text x="32" y="131" font-size="12.5" fill="#334155">• 时刻担心明年银行突然抽贷</text>
+          <text x="32" y="154" font-size="12.5" fill="#334155">• 被迫砍掉5–10年周期的硬核研发</text>
+          <rect x="32" y="172" width="230" height="32" rx="6" fill="#fef3c7"/>
+          <text x="147" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">理性选择：只做快进快出的短平快</text>
+
+          <rect x="298" y="15" width="265" height="205" rx="12" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.8"/>
+          <rect x="332" y="34" width="24" height="34" rx="4" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+          <line x1="344" y1="68" x2="344" y2="78" stroke="#be123c" stroke-width="2"/>
+          <text x="452" y="50" text-anchor="middle" font-size="15" font-weight="800" fill="#9f1239">低效/僵尸企业</text>
+          <text x="452" y="69" text-anchor="middle" font-size="12" fill="#be123c">“靠续贷吊命，低价倾销抢现金”</text>
+          <line x1="315" y1="84" x2="545" y2="84" stroke="#fecdd3"/>
+          <text x="315" y="108" font-size="12.5" fill="#334155">• 资不抵债却靠展期“借新还旧”</text>
+          <text x="315" y="131" font-size="12.5" fill="#334155">• 为凑利息低于成本价抛售商品</text>
+          <text x="315" y="154" font-size="12.5" fill="#334155">• 顺手把健康同行也拖入价格战</text>
+          <rect x="315" y="172" width="230" height="32" rx="6" fill="#ffe4e6"/>
+          <text x="430" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#9f1239">后果：挤占信贷并压制行业利润</text>
+
+          <rect x="580" y="15" width="265" height="205" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+          <circle cx="626" cy="54" r="16" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+          <text x="626" y="59" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">¥</text>
+          <text x="735" y="50" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">地方与普通储户</text>
+          <text x="735" y="69" text-anchor="middle" font-size="12" fill="#2563eb">“任期错配与防御性高储蓄”</text>
+          <line x1="597" y1="84" x2="827" y2="84" stroke="#bfdbfe"/>
+          <text x="597" y="108" font-size="12.5" fill="#334155">• 地方重短期基建、轻长期偿债</text>
+          <text x="597" y="131" font-size="12.5" fill="#334155">• 居民医疗养老预期紧、资产承压</text>
+          <text x="597" y="154" font-size="12.5" fill="#334155">• 越降息越不敢花钱，拼命存定期</text>
+          <rect x="597" y="172" width="230" height="32" rx="6" fill="#dbeafe"/>
+          <text x="712" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">结果：全社会高储蓄 + 消费偏弱</text>
+        </svg>
+      </div>
+    </div>
+
+    <h3>日本镜鉴：不良贷款拖延确认的代价与“强制平仓”</h3>
+    <!-- 漫画剧场 3：日本90年代三幕剧 -->
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">③ 1990年代日本银行业的“三幕剧”</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 215" role="img" aria-label="日本1990年代银行续贷死扛、1997-1998危机爆发、2002-2005金融再生计划强制出清三阶段">
+          <rect x="15" y="15" width="255" height="185" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="142" y="42" text-anchor="middle" font-size="14" font-weight="800" fill="#9f1239">第一幕：1991—1996 死扛不平仓</text>
+          <line x1="30" y1="54" x2="255" y2="54" stroke="#fecdd3"/>
+          <text x="30" y="78" font-size="12.5" fill="#334155">• 泡沫破裂，地产股价腰斩</text>
+          <text x="30" y="100" font-size="12.5" fill="#334155">• 银行怕核销坏账击穿资本金</text>
+          <text x="30" y="122" font-size="12.5" fill="#334155">• 给僵尸企业展期续贷“摊成本”</text>
+          <rect x="30" y="142" width="225" height="42" rx="8" fill="#ffe4e6"/>
+          <text x="142" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">像期货浮亏死扛的交易员</text>
+          <text x="142" y="176" text-anchor="middle" font-size="13" fill="#be123c">盼着行情反弹解套，结果越陷越深</text>
+
+          <text x="285" y="112" text-anchor="middle" font-size="22" font-weight="800" fill="#64748b">➔</text>
+
+          <rect x="302" y="15" width="255" height="185" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="429" y="42" text-anchor="middle" font-size="14" font-weight="800" fill="#92400e">第二幕：1997—1998 保证金耗干</text>
+          <line x1="317" y1="54" x2="542" y2="54" stroke="#fde68a"/>
+          <text x="317" y="78" font-size="12.5" fill="#334155">• 没等来反弹，危机终于总爆发</text>
+          <text x="317" y="100" font-size="12.5" fill="#334155">• 山一证券、北海道拓殖银行倒闭</text>
+          <text x="317" y="122" font-size="12.5" fill="#334155">• 国际市场出现惩罚性“日本溢价”</text>
+          <rect x="317" y="142" width="225" height="42" rx="8" fill="#fef3c7"/>
+          <text x="429" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">被迫动用公共资金注资</text>
+          <text x="429" y="176" text-anchor="middle" font-size="13" fill="#b45309">成立独立金融厅(FSA)剥离监管</text>
+
+          <text x="572" y="112" text-anchor="middle" font-size="22" font-weight="800" fill="#64748b">➔</text>
+
+          <rect x="590" y="15" width="255" height="185" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="717" y="42" text-anchor="middle" font-size="14" font-weight="800" fill="#065f46">第三幕：2002—2005 外科手术</text>
+          <line x1="605" y1="54" x2="830" y2="54" stroke="#a7f3d0"/>
+          <text x="605" y="78" font-size="12.5" fill="#334155">• 小泉与竹中平藏推《金融再生计划》</text>
+          <text x="605" y="100" font-size="12.5" fill="#334155">• 用折现现金流(DCF)强行戳破假账</text>
+          <text x="605" y="122" font-size="12.5" fill="#334155">• 设产业再生机构(IRCJ)切割僵尸</text>
+          <rect x="605" y="142" width="225" height="42" rx="8" fill="#d1fae5"/>
+          <text x="717" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">主要大银行不良率 8.4% → 2.9%</text>
+          <text x="717" y="176" text-anchor="middle" font-size="13" fill="#047857">剧痛出清后，金融体系终于止血</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="viz">
+      <span class="tag">真实历史数据 · 日本金融厅</span>
+      <h3>日本主要银行（Major Banks）不良债权率变化</h3>
+      <div class="brow"><span>2002.03</span><div class="bartrack"><div class="bar redbar npl-bar-2002"><span class="bar-value">8.4%</span></div></div></div>
+      <div class="brow"><span>2005.03</span><div class="bartrack"><div class="bar greenbar npl-bar-2005"><span class="bar-value">2.9%</span></div></div></div>
+      <details class="figure-note"><summary>口径与依据</summary><div>柱长按 0–10% 统一尺度绘制。仅指日本 11 家主要大型银行（major banks），地方性银行清理周期更长。<sup class="cite"><a id="cite-6-1" href="#ref-6" title="日本金融厅（2005-05-25）. Statement by the Minister for Financial Services.">[6]</a></sup></div></details>
+    </div>
+
+    <!-- 漫画剧场 4：银行喂养僵尸 vs 价格战四重维度（高对比亮色卡片+完整大括号） -->
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">④ 僵尸信贷挤占健康企业 &amp; 价格战四重维度检验</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 260" role="img" aria-label="银行把续贷输血给僵尸企业导致健康民企无钱哭泣，以及右侧大括号列举价格战的四重维度">
+          <!-- 左侧半幅：银行把钱喂给僵尸，健康人在哭 -->
+          <rect x="12" y="12" width="430" height="226" rx="14" fill="#fff1f2" stroke="#fda4af" stroke-width="2"/>
+          <text x="227" y="37" text-anchor="middle" font-size="14.5" font-weight="800" fill="#9f1239">实证发现：钱输给了僵尸，健康企业却在“哭”</text>
+
+          <!-- 银行卡通 -->
+          <rect x="28" y="64" width="90" height="72" rx="10" fill="#245cab"/>
+          <polygon points="24,64 73,44 122,64" fill="#1e3a8a"/>
+          <text x="73" y="106" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">银行</text>
+
+          <!-- 输血箭头 -->
+          <path d="M122 86 L236 74" stroke="#e11d48" stroke-width="3" fill="none" marker-end="url(#m-red)"/>
+          <rect x="134" y="54" width="92" height="22" rx="6" fill="#ffe4e6" stroke="#f43f5e"/>
+          <text x="180" y="69" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">展期续贷 ¥¥¥</text>
+
+          <!-- 僵尸角色 -->
+          <rect x="242" y="48" width="190" height="68" rx="10" fill="#ffffff" stroke="#fb7185" stroke-width="1.8"/>
+          <text x="272" y="88" text-anchor="middle" font-size="30">🧟</text>
+          <text x="358" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#881337">缺乏可行性的僵尸</text>
+          <text x="358" y="94" text-anchor="middle" font-size="13" fill="#475569">死而不僵 · 低价抢市场</text>
+
+          <!-- 断流虚线 -->
+          <path d="M122 118 L236 160" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="5,4" fill="none"/>
+          <circle cx="178" cy="139" r="11" fill="#64748b"/>
+          <text x="178" y="143" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">断</text>
+
+          <!-- 健康人类哭泣角色 -->
+          <rect x="242" y="130" width="190" height="72" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.8"/>
+          <text x="272" y="172" text-anchor="middle" font-size="30">😭</text>
+          <text x="358" y="156" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">健康创新企业</text>
+          <text x="358" y="176" text-anchor="middle" font-size="13" fill="#475569">无钱扩产 · 利润被压榨</text>
+          <text x="227" y="224" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">后果：信贷资源错配，拖累整体全要素生产率</text>
+
+          <!-- 右侧半幅：价格战大括号四重维度（亮色卡片 + 完整大括号） -->
+          <rect x="458" y="12" width="390" height="236" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+          <text x="653" y="37" text-anchor="middle" font-size="14.5" font-weight="800" fill="#0f172a">理清因果：价格战的四重维度检验</text>
+
+          <!-- 左侧亮色主题框 -->
+          <rect x="472" y="94" width="90" height="66" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2"/>
+          <text x="517" y="122" text-anchor="middle" font-size="14.5" font-weight="800" fill="#1e3a8a">行业</text>
+          <text x="517" y="143" text-anchor="middle" font-size="14.5" font-weight="800" fill="#2563eb">价格战</text>
+
+          <!-- 完整大括号 -->
+          <path d="M 594 52 C 578 52, 578 64, 578 78 L 578 112 C 578 122, 570 127, 565 127 C 570 127, 578 132, 578 142 L 578 176 C 578 190, 578 202, 594 202" stroke="#2563eb" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+
+          <!-- 大括号右侧四重维度框 -->
+          <rect x="602" y="46" width="234" height="33" rx="7" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+          <text x="612" y="67" font-size="12" fill="#1e3a8a"><tspan font-weight="800">① 需求侧：</tspan>阶段性有效内需不足</text>
+
+          <rect x="602" y="86" width="234" height="33" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+          <text x="612" y="107" font-size="12" fill="#065f46"><tspan font-weight="800">② 供给侧：</tspan>产能扩张与退出迟缓</text>
+
+          <rect x="602" y="126" width="234" height="33" rx="7" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+          <text x="612" y="147" font-size="12" fill="#92400e"><tspan font-weight="800">③ 竞争格局：</tspan>同质化与技术快扩散</text>
+
+          <rect x="602" y="166" width="234" height="33" rx="7" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+          <text x="612" y="187" font-size="12" fill="#9f1239"><tspan font-weight="800">④ 制度扭曲：</tspan>地方补贴及低效续贷</text>
+
+          <text x="653" y="224" text-anchor="middle" font-size="13" font-weight="600" fill="#475569"><tspan x="653" y="222">注：不能把所有价格战单一归因于僵尸企业，</tspan><tspan x="653" y="239">需结合行业数据检验</tspan></text>
+        </svg>
+      </div>
+      <details class="figure-note"><summary>口径与依据</summary><div>实证研究参考 Caballero, Hoshi &amp; Kashyap (2008) 对日本僵尸信贷的经典检验。<sup class="cite"><a id="cite-5-1" href="#ref-5" title="Caballero, R. J., Hoshi, T. &amp; Kashyap, A. K. (2008). Zombie Lending and Depressed Restructuring in Japan. American Economic Review, 98(5), 1943–1977.">[5]</a></sup></div></details>
+    </div>
+  </section>
+
+  <!-- SECTION 02 -->
+  <section class="section" id="macro">
+    <div class="num">02 · 宏观反馈</div>
+    <h2>资金充裕，为什么投资和消费仍可能疲弱？</h2>
+    <p>居民是否敢消费，取决于对“明天”的预期：<sup class="cite"><a id="cite-7-1" href="#ref-7" title="IMF (2025-12-12). Reforms to Reduce China’s High Household Savings.">[7]</a></sup></p>
+    <ul class="mechanism-list">
+      <li><strong>觉得明天能赚更多钱：</strong>收入增长预期稳健，今天就敢消费；</li>
+      <li><strong>不存钱也能看病养老：</strong>社会保障兜底扎实，无需过度防御储蓄，也敢消费；</li>
+      <li><strong>反过来：</strong>只要担心明天收入缩水、生活不稳定，大家就会捂紧钱包、拼命存钱防身。</li>
+    </ul>
+    <p>企业融资与扩产困难也同理，本质上是三股力量同时踩了刹车：<sup class="cite"><a id="cite-8-2" href="#ref-8" title="IMF (2026-02-18). 2025 Article IV Consultation with China.">[8]</a><a id="cite-9-1" href="#ref-9" title="Fisher, I. (1933). The Debt-Deflation Theory of Great Depressions. Econometrica, 1(4), 337–357.">[9]</a></sup></p>
+    <ul class="mechanism-list-spaced">
+      <li><strong>信贷供给收紧：</strong>愿意放贷出去的金融机构变少、风控门槛提高；</li>
+      <li><strong>盈利预期下降：</strong>企业预期下一期赚得比这一期少，借钱扩产不划算；</li>
+      <li><strong>有效需求不足：</strong>居民偏爱储蓄、市场上买货的人变少，企业缺乏扩产动力。</li>
+    </ul>
+
+    <!-- 漫画剧场 5：居民消费预期 & 企业融资困难漫画 -->
+    <figure class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑤ 为什么大家都在存钱，企业却不借钱？</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 275" role="img" aria-label="居民预期收入与看病养老保障决定消费意愿，以及企业融资困难的三大原因漫画">
+          <rect x="14" y="14" width="405" height="247" rx="14" fill="#edf4ff" stroke="#245cab" stroke-width="2"/>
+          <text x="216" y="40" text-anchor="middle" font-size="15" font-weight="800" fill="#10243c">居民花不花钱，看对“明天”的预期</text>
+
+          <rect x="30" y="54" width="373" height="88" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+          <circle cx="68" cy="96" r="18" fill="#fde68a" stroke="#065f46" stroke-width="2"/>
+          <circle cx="62" cy="92" r="2.2" fill="#065f46"/><circle cx="74" cy="92" r="2.2" fill="#065f46"/>
+          <path d="M60 100 Q68 109 76 100" stroke="#065f46" stroke-width="2.2" fill="none"/>
+          <path d="M88 86 L102 74 M92 92 L106 86" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="242" y="82" text-anchor="middle" font-size="13.5" font-weight="800" fill="#065f46">明天赚更多 / 看病养老有兜底</text>
+          <text x="242" y="104" text-anchor="middle" font-size="12" fill="#334155">无需为明天焦虑存钱 ➔ 今天放心消费！</text>
+          <rect x="142" y="114" width="200" height="20" rx="10" fill="#047857"/>
+          <text x="242" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">消费旺盛 · 经济循环转起来</text>
+
+          <rect x="30" y="154" width="373" height="92" rx="10" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.6"/>
+          <circle cx="68" cy="198" r="18" fill="#fde68a" stroke="#9f1239" stroke-width="2"/>
+          <path d="M61 195 L66 197 M75 195 L70 197" stroke="#9f1239" stroke-width="2"/>
+          <path d="M61 206 Q68 200 75 206" stroke="#9f1239" stroke-width="2" fill="none"/>
+          <rect x="92" y="186" width="22" height="24" rx="4" fill="#245cab"/>
+          <text x="103" y="202" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">存</text>
+          <text x="246" y="182" text-anchor="middle" font-size="13.5" font-weight="800" fill="#9f1239">担心明天收入缩水、生活不稳定</text>
+          <text x="246" y="204" text-anchor="middle" font-size="12" fill="#334155">怕医疗养老没着落 ➔ 捂紧钱包拼命存钱防身</text>
+          <rect x="146" y="216" width="200" height="20" rx="10" fill="#be123c"/>
+          <text x="246" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">防御性高储蓄 · 消费疲弱</text>
+
+          <rect x="438" y="14" width="408" height="247" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="642" y="40" text-anchor="middle" font-size="15" font-weight="800" fill="#92400e">企业融资与扩产踩刹车的三股力量</text>
+
+          <rect x="454" y="54" width="376" height="58" rx="10" fill="#ffffff" stroke="#fbbf24" stroke-width="1.6"/>
+          <text x="484" y="90" text-anchor="middle" font-size="24">🏦</text>
+          <text x="665" y="78" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a">① 愿意放贷的机构变少（信贷收紧）</text>
+          <text x="665" y="99" text-anchor="middle" font-size="12" fill="#475569">银行风控趋严，合规信贷供给收缩</text>
+
+          <rect x="454" y="122" width="376" height="58" rx="10" fill="#ffffff" stroke="#fbbf24" stroke-width="1.6"/>
+          <text x="484" y="158" text-anchor="middle" font-size="24">📉</text>
+          <text x="665" y="146" text-anchor="middle" font-size="13.5" font-weight="800" fill="#b45309">② 盈利预期下降（未来赚得更少）</text>
+          <text x="665" y="167" text-anchor="middle" font-size="12" fill="#475569">借钱扩产预期收益跑不赢利息，主动缩表</text>
+
+          <rect x="454" y="190" width="376" height="58" rx="10" fill="#ffffff" stroke="#fbbf24" stroke-width="1.6"/>
+          <text x="484" y="226" text-anchor="middle" font-size="24">🛒</text>
+          <text x="665" y="214" text-anchor="middle" font-size="13.5" font-weight="800" fill="#be123c">③ 有效需求下降（市场上买货人少）</text>
+          <text x="665" y="235" text-anchor="middle" font-size="12" fill="#475569">居民存钱不消费，订单不足，企业自然不扩产</text>
+        </svg>
+      </div>
+      <figcaption>核心逻辑：储蓄与信贷疲弱互为因果，形成“预期走弱 ➔ 居民存钱、需求下降 ➔ 企业不借钱扩产”的反馈循环。<sup class="cite"><a id="cite-7-2" href="#ref-7" title="IMF (2025-12-12). Reforms to Reduce China’s High Household Savings.">[7]</a><a id="cite-8-3" href="#ref-8" title="IMF (2026-02-18). 2025 Article IV Consultation with China.">[8]</a><a id="cite-9-2" href="#ref-9" title="Fisher, I. (1933). The Debt-Deflation Theory of Great Depressions. Econometrica, 1(4), 337–357.">[9]</a></sup></figcaption>
+    </figure>
+
+    <div class="grid2">
+      <div class="tile blue"><strong>供给侧约束</strong><small>银行资本、流动性、风险偏好、抵押品和信贷配给影响企业能否借到钱。</small></div>
+      <div class="tile red"><strong>需求侧约束</strong><small>未来订单、预期利润、资产负债表与已有债务决定企业是否愿意借钱。</small></div>
+    </div>
+  </section>
+
+  <!-- SECTION 03 -->
+  <section class="section" id="vc">
+    <div class="num">03 · 风险共担</div>
+    <h2>风险投资的本质：承担不确定性，而非承诺保本</h2>
+    <p>银行贷款与风险投资（VC）的底层逻辑截然不同：银行的贷款收益主要来自固定利息，所以厌恶风险；而<strong>风投的股权回报取决于企业未来的成长价值</strong>。对于风投机构而言，绝大多数早期项目其实都会失败，但只要跑出一个高回报的超级赢家，就足以弥补很多失败项目的损失，并取得最终的盈利<sup class="cite"><a id="cite-11-1" href="#ref-11" title="Cochrane, J. H. (2001). The Risk and Return of Venture Capital. NBER Working Paper 8066；期刊版发表于 Journal of Financial Economics, 75(1), 3–52 (2005).">[11]</a></sup>。</p>
+
+    <!-- 纵向双框对比图：银行贷款收益 vs 风投股权回报 -->
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">逻辑对比图 · 银行贷款收益 vs. 风投股权回报</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 245" role="img" aria-label="银行的贷款收益来自于固定利息，风投的股权回报取决于企业未来价值，靠少数超级赢家覆盖多数失败">
+          <!-- 纵向框 1（上方）：银行贷款收益 -->
+          <rect x="20" y="14" width="820" height="96" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+          <rect x="40" y="30" width="175" height="64" rx="10" fill="#1e3a8a"/>
+          <text x="127" y="58" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">🏦 银行贷款收益</text>
+          <text x="127" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#bfdbfe">核心来源：固定利息</text>
+
+          <text x="242" y="68" text-anchor="middle" font-size="22" font-weight="800" fill="#2563eb">➔</text>
+
+          <rect x="268" y="28" width="552" height="68" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+          <text x="288" y="54" font-size="14" font-weight="800" fill="#1e3a8a">天花板封顶（只赚 3%–5% 利差），地板无限大（倒闭就亏光 100% 本金）</text>
+          <text x="288" y="78" font-size="12.5" fill="#475569">因此银行天然厌恶风险，要求十拿九稳、必须有房产抵押兜底，绝不容忍高失败率。</text>
+
+          <!-- 纵向框 2（下方）：风投股权回报 -->
+          <rect x="20" y="128" width="820" height="104" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <rect x="40" y="144" width="175" height="72" rx="10" fill="#065f46"/>
+          <text x="127" y="174" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">🚀 风投股权回报</text>
+          <text x="127" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#a7f3d0">核心来源：企业价值</text>
+
+          <text x="242" y="186" text-anchor="middle" font-size="22" font-weight="800" fill="#047857">➔</text>
+
+          <rect x="268" y="142" width="552" height="76" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+          <text x="288" y="168" font-size="14" font-weight="800" fill="#065f46">地板封底（最多亏光本金），天花板无限高（跑出独角兽可翻几十上百倍）</text>
+          <text x="288" y="191" font-size="12.5" fill="#334155">对风投而言，绝大多数项目都会失败，但<tspan font-weight="700">一个高回报项目就能弥补很多失败项目的损失，实现最终盈利</tspan>。</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 漫画剧场 6：VC 幂律法则漫画 -->
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑥ 风险投资的“幂律法则”：投十家死九家，靠一家翻百倍</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 220" role="img" aria-label="风投投资10家公司，9家失败归零，1家独角兽百倍回报覆盖全部亏损并实现风险共担">
+          <rect x="12" y="12" width="836" height="196" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+          <text x="430" y="38" text-anchor="middle" font-size="14.5" font-weight="800" fill="#0f172a">每家投入 100 万（总投入 1,000 万）：真正的 VC 如何面对高失败率？</text>
+
+          <g transform="translate(28, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18">🪦</text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">01号</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">归零</text></g>
+          <g transform="translate(90, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18"></text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">02号</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">归零</text></g>
+          <g transform="translate(152, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18"></text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">03号</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">归零</text></g>
+          <g transform="translate(214, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18"></text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">04~08</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">全归零</text></g>
+          <g transform="translate(276, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18"></text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">09号</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">归零</text></g>
+
+          <text x="352" y="100" text-anchor="middle" font-size="24" font-weight="800" fill="#64748b">+</text>
+
+          <g transform="translate(375, 50)">
+            <rect x="0" y="0" width="190" height="86" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+            <text x="34" y="52" text-anchor="middle" font-size="34">🚀</text>
+            <text x="122" y="34" text-anchor="middle" font-size="14" font-weight="800" fill="#065f46">10号 · 独角兽</text>
+            <text x="122" y="55" text-anchor="middle" font-size="15" font-weight="800" fill="#047857">100 倍回报！</text>
+            <text x="122" y="74" text-anchor="middle" font-size="13" fill="#047857">单项目收回 10,000 万</text>
+          </g>
+
+          <text x="588" y="100" text-anchor="middle" font-size="24" font-weight="800" fill="#64748b">=</text>
+
+          <g transform="translate(610, 50)">
+            <rect x="0" y="0" width="220" height="86" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+            <text x="110" y="32" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">组合总毛回报：10.0×</text>
+            <text x="110" y="54" text-anchor="middle" font-size="12" fill="#334155">1家成功轻松覆盖9家亏损</text>
+            <text x="110" y="73" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">其余9位创始人清白离场</text>
+          </g>
+
+          <rect x="28" y="150" width="802" height="42" rx="8" fill="#e2e8f0"/>
+          <text x="429" y="175" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">核心逻辑：股权投资的本质是“共担不确定性”——只要创始人没有欺诈，失败由投资人组合收益吸收，而非逼创始人卖房赔钱。</text>
+        </svg>
+      </div>
+    </div>
+
+    <h3>资金源头切换：为什么创投风格发生了变化？</h3>
+    <div class="tablewrap">
+      <table role="table">
+        <thead role="rowgroup">
+          <tr role="row"><th scope="col">对比维度</th><th scope="col">🚀 2012—2019 黄金期（美元基金主导）</th><th scope="col">🔒 近年格局（国资与引导基金主导）</th></tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell" data-label="对比维度"><b>出资人（LP）来源</b></td><td role="cell" data-label="🚀 2012—2019 黄金期（美元基金主导）">海外大学捐赠基金、养老金、家族办公室（长周期耐心资本）</td><td role="cell" data-label="🔒 近年格局（国资与引导基金主导）">地方国资平台与政府引导基金（人民币基金主力）</td></tr>
+          <tr role="row"><td role="cell" data-label="对比维度"><b>考核与问责逻辑</b></td><td role="cell" data-label="🚀 2012—2019 黄金期（美元基金主导）">按整个基金组合算总账，容忍高比例早期项目归零</td><td role="cell" data-label="🔒 近年格局（国资与引导基金主导）">背负“国有资产保值增值、防止流失”铁律，审计问责压力大</td></tr>
+          <tr role="row"><td role="cell" data-label="对比维度"><b>退出通道与条款</b></td><td role="cell" data-label="🚀 2012—2019 黄金期（美元基金主导）">VIE 架构赴美/港股顺畅 IPO；较少要求个人无限回购</td><td role="cell" data-label="🔒 近年格局（国资与引导基金主导）">境内外 IPO 节奏收紧；普遍加入创始人个人连带回购条款</td></tr>
+          <tr role="row"><td role="cell" data-label="对比维度"><b>生态结果</b></td><td role="cell" data-label="🚀 2012—2019 黄金期（美元基金主导）">孵化出美团、滴滴、字节等巨头；失败止步于公司破产</td><td role="cell" data-label="🔒 近年格局（国资与引导基金主导）">股权异化为“明股实债”，商业失败直接转化为创始人个人终身债务</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>回购条款到底怎么回事？一张漫画看懂“从头再来”与“终身债务”</h3>
+    <p>对赌、回购权、优先清算权与个人担保是不同概念。正常股权投资也可以设保护条款；但一旦签下<strong>创始人个人连带回购</strong>，股权投资就变成了年化 8%–12% 利息的债务<sup class="cite"><a id="cite-14-1" href="#ref-14" title="最高人民法院（2019）. 全国法院民商事审判工作会议纪要（法〔2019〕254号）.">[14]</a></sup>：</p>
+
+    <!-- 漫画剧场 7：创业失败后的天壤之别（马斯克式硬核重启 vs 街头落魄背债） -->
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑦ 创业失败后，有没有“个人连带回购”的天壤之别</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 315" role="img" aria-label="情况A正常股权投资创业失败后个人债务零元露出肌肉从头再来火箭升空，情况B签了个人连带回购后触发回购变成终身债务落魄流浪">
+          <!-- 情况 A：硬核重启、火箭升空 -->
+          <rect x="18" y="14" width="402" height="236" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2.2"/>
+          <text x="219" y="40" text-anchor="middle" font-size="15" font-weight="800" fill="#065f46">情况 A：正常股权投资（公司有限责任）</text>
+          <line x1="34" y1="52" x2="404" y2="52" stroke="#a7f3d0"/>
+
+          <!-- 左侧动作角色：双臂鼓劲硬核创业者 -->
+          <g transform="translate(36, 66)">
+            <circle cx="48" cy="24" r="17" fill="#fde68a" stroke="#065f46" stroke-width="2"/>
+            <path d="M32 18 Q48 4 64 18" fill="#1e293b"/>
+            <circle cx="42" cy="22" r="2" fill="#065f46"/><circle cx="54" cy="22" r="2" fill="#065f46"/>
+            <path d="M41 30 Q48 36 55 30" stroke="#065f46" stroke-width="2.2" fill="none"/>
+            <path d="M26 52 Q12 46 16 32 Q24 30 30 44" fill="#fde68a" stroke="#065f46" stroke-width="2"/>
+            <path d="M70 52 Q84 46 80 32 Q72 30 66 44" fill="#fde68a" stroke="#065f46" stroke-width="2"/>
+            <rect x="28" y="44" width="40" height="44" rx="8" fill="#047857"/>
+            <text x="48" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">重启!</text>
+            <text x="96" y="42" font-size="26">🚀</text>
+          </g>
+
+          <text x="275" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#065f46">第1次火箭炸了？债务：0 元！</text>
+          <text x="275" y="106" text-anchor="middle" font-size="12" fill="#334155">公司依法破产清算，不波及个人家庭</text>
+          <text x="275" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">卸下包袱从头再来 ➔ 直到第4次发射升空！</text>
+
+          <rect x="34" y="168" width="370" height="66" rx="8" fill="#d1fae5"/>
+          <text x="219" y="192" text-anchor="middle" font-size="12.5" font-weight="800" fill="#064e3b">制度保护防火墙：</text>
+          <text x="219" y="213" text-anchor="middle" font-size="12" fill="#065f46">允许“失败一次不毁一生”，才能孕育颠覆性巨头</text>
+
+          <!-- 情况 B：触发回购、街头背债 -->
+          <rect x="440" y="14" width="402" height="236" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="2.2"/>
+          <text x="641" y="40" text-anchor="middle" font-size="15" font-weight="800" fill="#9f1239">情况 B：签了“个人连带回购”（明股实债）</text>
+          <line x1="456" y1="52" x2="826" y2="52" stroke="#fecdd3"/>
+
+          <!-- 左侧动作角色：背负铁球 -->
+          <g transform="translate(458, 66)">
+            <circle cx="44" cy="26" r="17" fill="#e2e8f0" stroke="#9f1239" stroke-width="2"/>
+            <path d="M27 20 L34 10 L42 16 L50 8 L58 18" stroke="#475569" stroke-width="2" fill="none"/>
+            <path d="M37 24 L41 26 M51 24 L47 26" stroke="#9f1239" stroke-width="2"/>
+            <path d="M38 35 Q44 29 50 35" stroke="#9f1239" stroke-width="2" fill="none"/>
+            <rect x="28" y="46" width="32" height="42" rx="6" fill="#94a3b8"/>
+            <line x1="60" y1="82" x2="82" y2="82" stroke="#1e293b" stroke-width="3"/>
+            <circle cx="102" cy="78" r="23" fill="#1e293b"/>
+            <text x="102" y="82" text-anchor="middle" font-size="13" font-weight="800" fill="#fbbf24">终身债</text>
+          </g>
+
+          <text x="698" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#9f1239">未按期上市 = 瞬间触发回购！</text>
+          <text x="698" y="106" text-anchor="middle" font-size="12" fill="#334155">创始人须掏个人家底连本带息赔偿</text>
+          <text x="698" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="#be123c">卖房还债、账户冻结，瞬间变“失信背债人”</text>
+
+          <rect x="456" y="168" width="370" height="66" rx="8" fill="#ffe4e6"/>
+          <text x="641" y="192" text-anchor="middle" font-size="12.5" font-weight="800" fill="#881337">穿透防火墙后果：</text>
+          <text x="641" y="213" text-anchor="middle" font-size="12" fill="#9f1239">一次失败就彻底出局，再无东山再起的机会</text>
+
+          <!-- 底部总结对比条（亮色高对比卡片，彻底告别黑框） -->
+          <rect x="18" y="262" width="824" height="44" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+          <text x="430" y="289" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a">
+            对比结论：情况 A 更容易孕育出伟大的成功企业 —— 因为高风险的硬核创新，从来不可能保证一次就成功！
+          </text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 统计对比图 1：国资参与度两种不同分母对比 -->
+    <div class="viz">
+      <span class="tag">真实行业统计图 · 两种不同分母对比</span>
+      <h3>中国一级市场国资参与度统计对比（2024 年）</h3>
+      <div class="brow">
+        <span class="funding-share-label">国资管理人募资</span>
+        <div class="bartrack"><div class="bar orangebar state-manager-share"><span class="bar-value">70.0%</span></div></div>
+        <div class="barlabel">占人民币新募基金总规模 70.0%（2024前三季度）</div>
+      </div>
+      <div class="brow">
+        <span class="funding-share-label">国资 LP 认缴出资</span>
+        <div class="bartrack"><div class="bar orangebar state-lp-share"><span class="bar-value">81.2%</span></div></div>
+        <div class="barlabel">占统计覆盖 LP 认缴出资总额 81.2%（2024上半年）</div>
+      </div>
+      <details class="figure-note"><summary>口径与依据</summary><div>来源：清科倪正东公开披露（2024-12）。注意两项统计的时段与分母不同（前者分母为人民币基金总规模，后者为统计覆盖的 LP 认缴总额），不可直接相加。<sup class="cite"><a id="cite-13-1" href="#ref-13" title="清科倪正东（2024-12-10）. 一级市场亟需更好的流动性（新浪财经报道）.">[13]</a></sup></div></details>
+    </div>
+
+    <!-- 统计对比图 2：短期 vs 长周期考核 -->
+    <figure class="viz">
+      <span class="tag">考核机制对比图 · 期限决定风险偏好</span>
+      <h3>短期单项目考核 vs. 长周期组合考核</h3>
+      <div class="assessment-chart">
+        <div>
+          <div class="assessment-labels">
+            <span class="short-term-label">短期 / 单项目考核（3–5年，怕单笔亏损）</span>
+            <span class="short-term-label">早期试错容忍度：极低（约 10%）</span>
+          </div>
+          <div class="bartrack assessment-track">
+            <div class="short-term-tolerance"></div>
+            <div class="bar-value short-term-remainder" aria-hidden="true">90%</div>
+          </div>
+          <div class="barlabel">试错</div>
+          <div class="barlabel">90% 精力用于保本、签回购、投临近上市成熟项目</div>
+        </div>
+        <div>
+          <div class="assessment-labels">
+            <span class="long-term-label">长周期 / 组合考核（10–20年耐心资本）</span>
+            <span class="long-term-label">早期试错容忍度：高（允许组合内试错）</span>
+          </div>
+          <div class="bartrack assessment-track">
+            <div class="bar-value long-term-tolerance" aria-hidden="true">70%+</div>
+            <div class="long-term-remainder"></div>
+          </div>
+          <div class="barlabel">70%+ 投向种子期、初创期硬科技，算总账不纠结单笔成败</div>
+          <div class="barlabel">成熟期配置</div>
+        </div>
+      </div>
+      <figcaption>2024、2025年国务院办公厅创投及政府投资基金政策明确要求建立长周期与全生命周期组合评价机制。<sup class="cite"><a id="cite-23-1" href="#ref-23" title="国务院办公厅（2024）. 促进创业投资高质量发展的若干政策措施（国办发〔2024〕31号）.">[23]</a><a id="cite-24-1" href="#ref-24" title="国务院办公厅（2025）. 关于促进政府投资基金高质量发展的指导意见.">[24]</a></sup></figcaption>
+    </figure>
+  </section>
+
+  <!-- SECTION 04 -->
+  <section class="section" id="exit">
+    <div class="num">04 · 退出与出清</div>
+    <h2>为什么破产保护与并购退出对创业至关重要？</h2>
+    <p><strong>为什么企业破产重整与个人债务豁免制度如此重要？</strong> 因为真正的科技创新九死一生。如果制度能包容创业失败、允许诚实失败者依法卸下重负重新开始，最聪明的人才才敢投身硬核创新。商业社会就像一个会新陈代谢的有机体——只有“造血、吸收、排泄”三个循环不断动态运转，整个经济体才有源源不断的生命力<sup class="cite"><a id="cite-19-1" href="#ref-19" title="AFSA. Consequences of bankruptcy.">[19]</a><a id="cite-21-1" href="#ref-21" title="深圳市人大常委会（2020）. 深圳经济特区个人破产条例.">[21]</a></sup>。</p>
+
+    <!-- 漫画剧场 8：生物有机体新陈代谢漫画（细胞喂营养 -> 强壮手臂 -> 排泄代谢废物） -->
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑧ 商业经济是一个“新陈代谢”的有机体：动态变化才有生命力</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 235" role="img" aria-label="造血系统给细胞输送营养，吸收融合系统让小细胞并购变成强壮手臂，排泄系统把坏死代谢废物清理出去">
+          <!-- 1. 造血系统：给细胞喂营养 -->
+          <rect x="16" y="14" width="252" height="162" rx="14" fill="#edf4ff" stroke="#245cab" stroke-width="2"/>
+          <!-- 细胞 + 营养滴管卡通 -->
+          <circle cx="72" cy="76" r="24" fill="#bfdbfe" stroke="#245cab" stroke-width="2.5"/>
+          <circle cx="72" cy="76" r="9" fill="#245cab"/>
+          <path d="M42 42 L56 56" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="58" cy="58" r="3.5" fill="#f59e0b"/>
+          <text x="178" y="48" text-anchor="middle" font-size="15" font-weight="800" fill="#10243c">① 造血系统</text>
+          <text x="178" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#245cab">给新生细胞输送营养</text>
+          <text x="178" y="92" text-anchor="middle" font-size="12" fill="#334155">信贷与风投把资金精准</text>
+          <text x="178" y="110" text-anchor="middle" font-size="12" fill="#334155">喂给初创细胞，助力生长</text>
+          <rect x="32" y="132" width="220" height="30" rx="8" fill="#dbeafe"/>
+          <text x="142" y="151" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">营养充足 · 细胞分裂萌芽</text>
+
+          <text x="286" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#64748b">➔</text>
+
+          <!-- 2. 吸收与融合（并购）：细胞长成强壮手臂 -->
+          <rect x="304" y="14" width="252" height="162" rx="14" fill="#eaf8f5" stroke="#087e72" stroke-width="2"/>
+          <!-- 小细胞融合成强壮手臂肌肉 -->
+          <text x="364" y="86" text-anchor="middle" font-size="40">💪</text>
+          <text x="470" y="48" text-anchor="middle" font-size="15" font-weight="800" fill="#064e3b">② 吸收与融合</text>
+          <text x="470" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#087e72">小细胞长成强壮手臂</text>
+          <text x="470" y="92" text-anchor="middle" font-size="12" fill="#334155">大厂通过并购吸收小团队</text>
+          <text x="470" y="110" text-anchor="middle" font-size="12" fill="#334155">技术融入平台，体面变现</text>
+          <rect x="320" y="132" width="220" height="30" rx="8" fill="#d1fae5"/>
+          <text x="430" y="151" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">优胜聚合 · 肌体越来越强</text>
+
+          <text x="574" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#64748b">➔</text>
+
+          <!-- 3. 排泄与清理（破产）：代谢废物排泄出去 -->
+          <rect x="592" y="14" width="252" height="162" rx="14" fill="#fff6e8" stroke="#9b5d10" stroke-width="2"/>
+          <text x="650" y="86" text-anchor="middle" font-size="38">♻️</text>
+          <text x="758" y="48" text-anchor="middle" font-size="15" font-weight="800" fill="#78350f">③ 排泄与清理</text>
+          <text x="758" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="var(--green)">代谢废物及时排出体外</text>
+          <text x="758" y="92" text-anchor="middle" font-size="12" fill="#334155">坏死僵尸企业依法破产清算</text>
+          <text x="758" y="110" text-anchor="middle" font-size="12" fill="#334155">释放土地、信贷与人才再生</text>
+          <rect x="608" y="132" width="220" height="30" rx="8" fill="#fef3c7"/>
+          <text x="718" y="151" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">排出毒素 · 肌体轻装上阵</text>
+
+          <!-- 底部动态有机体结语（亮色高对比卡片，告别黑框） -->
+          <rect x="16" y="188" width="828" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+          <text x="430" y="212" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">
+            有机体法则：如果只吃不排（只放贷不出清），代谢废物就会堆积成“毒素”，拖垮整个商业生命体！
+          </text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="viz">
+      <span class="tag">实际统计 · 2024年中国股权投资市场</span>
+      <h3>2024 年中国股权投资退出案例结构：IPO 案例占 36.1%</h3>
+      <div class="grid2">
+        <div><small>退出案例总量</small><span class="metric">3,696 笔</span></div>
+        <div><small>被投企业 IPO 案例</small><span class="metric">1,333 笔</span></div>
+      </div>
+      <div class="exit-composition">
+        <div class="bar-value ipo-exit-share" aria-hidden="true">36.1%</div>
+        <div class="bar-value other-exit-share" aria-hidden="true">63.9%</div>
+      </div>
+      <div class="barlabel">IPO 案例 36.1%</div>
+      <div class="barlabel">其他退出（并购/股权转让/回购等 2,363 笔）63.9%</div>
+      <details class="figure-note"><summary>口径与依据</summary><div>来源：清科研究 2024 年股权投资市场数据精华版（覆盖 VC/PE，按退出案例数量统计，非回收金额）。<sup class="cite"><a id="cite-12-1" href="#ref-12" title="清科研究（2025-01-22）. 冬日将尽，期待春归：2024年股权投资数据精华版（新浪财经转载）.">[12]</a></sup></div></details>
+    </div>
+
+    <!-- 美、澳、中三地对比（列表化排版 + 明确包容性与退出机制核心差异） -->
+    <div class="note">
+      核心制度差异提示： 相比中国，<strong>美国和澳大利亚在制度设计上对商业失败具有更强的包容性，并拥有更成熟的并购与破产退出机制</strong>——大厂习惯通过收购小团队整合技术，同时完善的个人破产免债制度让“诚实而不幸”的创业者能依法卸下包袱、重新再来。
+    </div>
+
+    <div class="grid3">
+      <div class="tile green">
+        <strong>🇺🇸 美国：高包容度 + 并购主导退出</strong>
+        <ul class="exit-comparison-list">
+          <li><strong>退出机制：</strong>PitchBook/NVCA 数据显示，多数退出事件通过产业并购（M&amp;A）完成，大厂收购初创团队已成常态<sup class="cite"><a id="cite-15-1" href="#ref-15" title="PitchBook &amp; NVCA. Venture Monitor（报告入口）.">[15]</a></sup>；</li>
+          <li><strong>失败包容：</strong>完善的个人破产免债制度把失败视作经验勋章，鼓励多次连续创业。</li>
+        </ul>
+      </div>
+      <div class="tile green">
+        <strong>🇦🇺 澳大利亚：3年零1天重置 + 全球化</strong>
+        <ul class="exit-comparison-list">
+          <li><strong>退出机制：</strong>本土市场池塘小，逼出极高资本效率（孕育 Canva、Atlassian），以并购与赴美/本土上市为主<sup class="cite"><a id="cite-16-1" href="#ref-16" title="Australian Investment Council. Australia Venture &amp; Startup Report 2026.">[16]</a></sup>；</li>
+          <li>失败包容：《联邦破产法》规定标准破产期 <strong>3 年零 1 天</strong>，期满无担保商业债务自动解除。</li>
+        </ul>
+      </div>
+      <div class="tile orange">
+        <strong>🇨🇳 中国：传统重 IPO · 正在补齐退出短板</strong>
+        <ul class="exit-comparison-list">
+          <li><strong>退出机制：</strong>过去高度依赖公开上市（IPO），上市公司顾虑商誉减值，国资股东担忧低价并购被质疑“资产流失”<sup class="cite"><a id="cite-12-2" href="#ref-12" title="清科研究（2025-01-22）. 冬日将尽，期待春归：2024年股权投资数据精华版（新浪财经转载）.">[12]</a></sup>；</li>
+          <li><strong>失败包容：</strong>全国统一《个人破产法》尚未出台，创始人连带担保普遍面临长期追索。</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>漫画全解：美、澳、中在企业重整、个人债务、担保与防欺诈上的制度博弈</h3>
+    <!-- ⑨ 美澳中破产、个人债务、担保与防欺诈生动动作漫画（全图解故事版） -->
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑨ 美、澳、中四大核心环节动作对比漫画</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 194" role="img" aria-label="美澳中对比：企业重整控制权">
+          <!-- ================= 第 1 幕：企业重整控制权 ================= -->
+          <rect x="12" y="10" width="836" height="174" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+          <rect x="24" y="22" width="110" height="150" rx="10" fill="#334155"/>
+          <text x="79" y="70" text-anchor="middle" font-size="28">🚢</text>
+          <text x="79" y="102" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">① 企业重整</text>
+          <text x="79" y="124" text-anchor="middle" font-size="13" fill="#94a3b8">船漏水了</text>
+          <text x="79" y="142" text-anchor="middle" font-size="13" fill="#94a3b8">谁来掌舵？</text>
+
+          <!-- 美国 DIP -->
+          <rect x="146" y="22" width="224" height="150" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+          <text x="258" y="45" text-anchor="middle" font-size="13.5" font-weight="800" fill="#334155">美国 Chapter 11</text>
+          <circle cx="192" cy="88" r="22" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+          <text x="192" y="96" text-anchor="middle" font-size="24">🧑‍✈️</text>
+          <rect x="220" y="62" width="140" height="59" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="290" y="83" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">“船长别走继续开！”</text>
+          <text x="290" y="101" text-anchor="middle" font-size="13" fill="#475569"><tspan x="290" y="100">冻结讨债 +</tspan><tspan x="290" y="116"> 原班人马留任</tspan></text>
+          <rect x="160" y="126" width="196" height="32" rx="6" fill="#e2e8f0"/>
+          <text x="258" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">多数决强制削债 + 债转股复活</text>
+
+          <!-- 澳洲 VA -->
+          <rect x="382" y="22" width="224" height="150" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.6"/>
+          <text x="494" y="45" text-anchor="middle" font-size="13.5" font-weight="800" fill="#065f46">澳洲自愿托管 (VA)</text>
+          <circle cx="428" cy="88" r="22" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+          <text x="428" y="96" text-anchor="middle" font-size="24"></text>
+          <rect x="457" y="64" width="138" height="46" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+          <text x="526" y="83" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">“董事靠边我接管！”</text>
+          <text x="526" y="101" text-anchor="middle" font-size="13" fill="#047857">持牌会计师火速进场</text>
+          <rect x="396" y="126" width="196" height="32" rx="6" fill="#d1fae5"/>
+          <text x="494" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">几周内敲定重组或整体打包卖</text>
+
+          <!-- 中国 -->
+          <rect x="618" y="22" width="218" height="150" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1.6"/>
+          <text x="727" y="45" text-anchor="middle" font-size="13.5" font-weight="800" fill="#92400e">中国重整实践</text>
+          <circle cx="662" cy="88" r="22" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <text x="662" y="96" text-anchor="middle" font-size="24"></text>
+          <rect x="694" y="64" width="128" height="46" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+          <text x="758" y="83" text-anchor="middle" font-size="13" font-weight="800" fill="#92400e">“府院联动多方协”</text>
+          <text x="758" y="101" text-anchor="middle" font-size="13" fill="#b45309">税务社保清算流程长</text>
+          <rect x="632" y="126" width="190" height="32" rx="6" fill="#fef3c7"/>
+          <text x="727" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">保就业考量易变“假重整”</text>
+        </svg>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 194 860 186" role="img" aria-label="美澳中对比：个人债务免责">
+          <!-- ================= 第 2 幕：个人债务免责（纯图画动作版） ================= -->
+          <rect x="12" y="196" width="836" height="178" rx="14" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+          <rect x="24" y="208" width="110" height="154" rx="10" fill="#065f46"/>
+          <text x="79" y="256" text-anchor="middle" font-size="28">⏰</text>
+          <text x="79" y="288" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">② 个人债务</text>
+          <text x="79" y="310" text-anchor="middle" font-size="13" fill="#a7f3d0">失败破产后</text>
+          <text x="79" y="328" text-anchor="middle" font-size="13" fill="#a7f3d0">背债多久？</text>
+
+          <!-- 美国：清盘旧账 -> 轻装出发 -->
+          <rect x="146" y="208" width="224" height="154" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+          <text x="258" y="231" text-anchor="middle" font-size="13.5" font-weight="800" fill="#334155">美国个人破产</text>
+          <!-- 漫画动作：撕掉旧账单 + 奔跑小人 -->
+          <rect x="161" y="246" width="60" height="56" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="191" y="274" text-anchor="middle" font-size="22"></text>
+          <line x1="172" y1="286" x2="210" y2="254" stroke="#e11d48" stroke-width="3"/>
+          <text x="191" y="296" text-anchor="middle" font-size="13" font-weight="800" fill="#475569">清盘免债</text>
+          <text x="234" y="278" text-anchor="middle" font-size="18" font-weight="800" fill="#475569">➔</text>
+          <rect x="250" y="246" width="104" height="56" rx="8" fill="#e2e8f0"/>
+          <text x="275" y="280" text-anchor="middle" font-size="24"></text>
+          <text x="320" y="272" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">债务清零</text>
+          <text x="320" y="288" text-anchor="middle" font-size="13" fill="#1d4ed8">再次创业</text>
+          <rect x="160" y="314" width="196" height="34" rx="6" fill="#f1f5f9"/>
+          <text x="258" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">留基本生活资产，余债依法免除</text>
+
+          <!-- 澳洲：3年零1天沙漏 -> 解锁重生 -->
+          <rect x="382" y="208" width="224" height="154" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.6"/>
+          <text x="494" y="231" text-anchor="middle" font-size="13.5" font-weight="800" fill="#065f46">澳洲 3年零1天</text>
+          <!-- 漫画动作：沙漏计时 + 剪断锁链 -->
+          <rect x="398" y="246" width="66" height="56" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+          <text x="431" y="274" text-anchor="middle" font-size="22"></text>
+          <text x="431" y="296" text-anchor="middle" font-size="13" font-weight="800" fill="#047857">3年零1天</text>
+          <text x="476" y="278" text-anchor="middle" font-size="18" font-weight="800" fill="#047857">➔</text>
+          <rect x="488" y="246" width="104" height="56" rx="8" fill="#d1fae5"/>
+          <text x="513" y="280" text-anchor="middle" font-size="24">🕊️</text>
+          <text x="558" y="272" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">自动解套</text>
+          <text x="558" y="288" text-anchor="middle" font-size="13" fill="#047857">回归职场</text>
+          <rect x="396" y="314" width="196" height="34" rx="6" fill="#ecfdf5"/>
+          <text x="494" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">期满强制免债，防止人才躺平</text>
+
+          <!-- 中国：局部试点绿芽 vs 多数背石头 -->
+          <rect x="618" y="208" width="218" height="154" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1.6"/>
+          <text x="727" y="231" text-anchor="middle" font-size="13.5" font-weight="800" fill="#92400e">中国局部试点中</text>
+          <rect x="632" y="246" width="88" height="56" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+          <text x="676" y="274" text-anchor="middle" font-size="22"></text>
+          <text x="676" y="296" text-anchor="middle" font-size="13" font-weight="800" fill="#047857">深厦江浙试点</text>
+          <rect x="730" y="246" width="92" height="56" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="776" y="274" text-anchor="middle" font-size="22"></text>
+          <text x="776" y="296" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">全国尚待立法</text>
+          <rect x="632" y="314" width="190" height="34" rx="6" fill="#fffbeb"/>
+          <text x="727" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e"><tspan x="727" y="328">试点跑通免债，</tspan><tspan x="727" y="344">多数地区仍终身追</tspan></text>
+        </svg>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 380 860 186" role="img" aria-label="美澳中对比：个人担保">
+          <!-- ================= 第 3 幕：个人担保责任对比（纯图画动作版） ================= -->
+          <rect x="12" y="386" width="836" height="174" rx="14" fill="#fffbeb" stroke="#fbbf24" stroke-width="2"/>
+          <rect x="24" y="398" width="110" height="150" rx="10" fill="#92400e"/>
+          <text x="79" y="446" text-anchor="middle" font-size="28">🛡️</text>
+          <text x="79" y="478" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">③ 个人担保</text>
+          <text x="79" y="500" text-anchor="middle" font-size="13" fill="#fde68a">公司倒闭了</text>
+          <text x="79" y="518" text-anchor="middle" font-size="13" fill="#fde68a">担保算谁的？</text>
+
+          <!-- 美澳双层逃生舱 -->
+          <rect x="146" y="398" width="338" height="150" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.6"/>
+          <text x="315" y="421" text-anchor="middle" font-size="13.5" font-weight="800" fill="#065f46">美澳：有“第二道逃生舱”</text>
+          <!-- 漫画图示：第1层公司破产 -> 第2层个人破产 -> 安全着陆 -->
+          <rect x="162" y="434" width="84" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="204" y="462" text-anchor="middle" font-size="22"></text>
+          <text x="204" y="484" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">1.公司破产</text>
+          <text x="256" y="468" text-anchor="middle" font-size="16" font-weight="800" fill="#047857">➔</text>
+          <rect x="266" y="434" width="94" height="60" rx="8" fill="#ecfdf5" stroke="#10b981"/>
+          <text x="313" y="462" text-anchor="middle" font-size="22"></text>
+          <text x="313" y="484" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">2.启动个人破产</text>
+          <text x="370" y="468" text-anchor="middle" font-size="16" font-weight="800" fill="#047857">➔</text>
+          <rect x="380" y="434" width="88" height="60" rx="8" fill="#d1fae5"/>
+          <text x="424" y="462" text-anchor="middle" font-size="22">🔓</text>
+          <text x="424" y="484" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">担保债豁免</text>
+          <rect x="162" y="504" width="306" height="32" rx="6" fill="#ecfdf5"/>
+          <text x="315" y="524" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">公司倒闭不自动免担保，但可走个人破产豁免</text>
+
+          <!-- 中国：铁链锁人 -> 2026剪断铁链 -->
+          <rect x="498" y="398" width="338" height="150" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1.6"/>
+          <text x="667" y="421" text-anchor="middle" font-size="13.5" font-weight="800" fill="#92400e">中国：铁链锁身 ➔ 2026 修法破冰</text>
+          <rect x="514" y="434" width="128" height="70" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="578" y="462" text-anchor="middle" font-size="22"></text>
+          <text x="578" y="484" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c"><tspan x="578" y="483">过去：连带担保</tspan><tspan x="578" y="499">背一辈子</tspan></text>
+          <text x="656" y="468" text-anchor="middle" font-size="16" font-weight="800" fill="#92400e">➔</text>
+          <rect x="670" y="434" width="150" height="70" rx="8" fill="#fffbeb" stroke="#fbbf24" stroke-width="1.8"/>
+          <text x="745" y="462" text-anchor="middle" font-size="22"></text>
+          <text x="745" y="484" text-anchor="middle" font-size="13" font-weight="800" fill="#92400e"><tspan x="745" y="483">2026二审：</tspan><tspan x="745" y="499">关联债务一并清</tspan></text>
+          <rect x="514" y="509" width="306" height="29" rx="6" fill="#fffbeb"/>
+          <text x="667" y="528" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">《企业破产法》修订草案正打通自然人连带清理</text>
+        </svg>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 566 860 194" role="img" aria-label="美澳中对比：防欺诈雷达">
+          <!-- ================= 第 4 幕：防欺诈雷达（纯图画动作版） ================= -->
+          <rect x="12" y="572" width="836" height="178" rx="14" fill="#fff1f2" stroke="#fda4af" stroke-width="2"/>
+          <rect x="24" y="584" width="110" height="154" rx="10" fill="#9f1239"/>
+          <text x="79" y="632" text-anchor="middle" font-size="28">🔍</text>
+          <text x="79" y="664" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">④ 防欺诈</text>
+          <text x="79" y="686" text-anchor="middle" font-size="13" fill="#fecdd3">如何防老赖</text>
+          <text x="79" y="704" text-anchor="middle" font-size="13" fill="#fecdd3">假破产逃债？</text>
+
+          <!-- 美澳 X光透视 + 进监狱 -->
+          <rect x="146" y="584" width="338" height="154" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+          <text x="315" y="607" text-anchor="middle" font-size="13.5" font-weight="800" fill="#334155">美澳：税务X光穿透 + 重刑坐牢</text>
+          <rect x="162" y="620" width="96" height="62" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="210" y="648" text-anchor="middle" font-size="22"></text>
+          <text x="210" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">亲友代持查来源</text>
+          <text x="268" y="655" text-anchor="middle" font-size="16" font-weight="800" fill="#475569">➔</text>
+          <rect x="278" y="620" width="86" height="62" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="321" y="648" text-anchor="middle" font-size="22"></text>
+          <text x="321" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">回溯追回资产</text>
+          <text x="374" y="655" text-anchor="middle" font-size="16" font-weight="800" fill="#be123c">➔</text>
+          <rect x="384" y="620" width="84" height="62" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="426" y="648" text-anchor="middle" font-size="22">🚔</text>
+          <text x="426" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">隐匿直接判刑</text>
+          <rect x="162" y="692" width="306" height="34" rx="6" fill="#f1f5f9"/>
+          <text x="315" y="713" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">撒谎藏钱 = 联邦重罪，高威慑筛掉职业老赖</text>
+
+          <!-- 中国：本人名下秒冻结 vs 假离婚代持躲猫猫 -->
+          <rect x="498" y="584" width="338" height="154" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.6"/>
+          <text x="667" y="607" text-anchor="middle" font-size="13.5" font-weight="800" fill="#9f1239">中国：本人名下秒冻 · 亲友代持难穿透</text>
+          <rect x="514" y="620" width="136" height="62" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+          <text x="582" y="648" text-anchor="middle" font-size="22"></text>
+          <text x="582" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">本人实名资产秒冻结</text>
+          <text x="664" y="655" text-anchor="middle" font-size="15" font-weight="800" fill="#be123c">VS</text>
+          <rect x="678" y="620" width="142" height="62" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="749" y="648" text-anchor="middle" font-size="22"></text>
+          <text x="749" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">假离婚/代持开豪车</text>
+          <rect x="514" y="692" width="306" height="34" rx="6" fill="#fff1f2"/>
+          <text x="667" y="713" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239"><tspan x="667" y="706">须先堵住代持与拒执罪漏洞，</tspan><tspan x="667" y="722">才敢全面放开个人破产</tspan></text>
+        </svg>
+      </div>
+      <details class="figure-note"><summary>口径与依据</summary><div>制度依据：美国法典第11编第11章<sup class="cite"><a id="cite-17-1" href="#ref-17" title="United States Courts. Chapter 11 – Bankruptcy Basics.">[17]</a><a id="cite-20-1" href="#ref-20" title="United States Courts. Process – Bankruptcy Basics.">[20]</a></sup>、澳大利亚《公司法》与《联邦破产法》<sup class="cite"><a id="cite-18-1" href="#ref-18" title="ASIC. Voluntary administration: A guide for creditors.">[18]</a><a id="cite-19-2" href="#ref-19" title="AFSA. Consequences of bankruptcy.">[19]</a><a id="cite-33-1" href="#ref-33" title="AFSA. End of bankruptcy discharge enquiries.">[33]</a></sup>，以及深圳、厦门地方个人破产条例与《企业破产法（修订草案）》<sup class="cite"><a id="cite-21-2" href="#ref-21" title="深圳市人大常委会（2020）. 深圳经济特区个人破产条例.">[21]</a><a id="cite-22-1" href="#ref-22" title="厦门市人大常委会（2025）. 厦门经济特区个人破产保护条例.">[22]</a><a id="cite-27-1" href="#ref-27" title="新华社（2026-08-25）. 企业破产法修订草案提请二次审议.">[27]</a></sup>。</div></details>
+    </div>
+
+    <h3>退出并不是越快越好：按存续价值分类处置</h3>
+    <div class="grid2">
+      <div class="tile green"><strong>暂时缺现金、业务可行</strong><small>提供短期流动性支持或合理展期。</small></div>
+      <div class="tile green"><strong>业务可行、负债过重</strong><small>通过债务重整、债转股或引进战略投资人轻装上阵。</small></div>
+      <div class="tile green"><strong>独立经营困难、资产有价值</strong><small>推动产业并购或整体业务出售，同时注意反垄断审查。</small></div>
+      <div class="tile red"><strong>持续不可行或存在欺诈</strong><small>依法破产清算，必要时追究欺诈责任，维护公平分配。</small></div>
+    </div>
+    <p>有序识别损失与区分存续价值，比简单要求所有困境企业立即破产更合理。集中清算可能引起资产抛售、失业与新的金融冲击；无限延迟则可能维持低效率。<sup class="cite"><a id="cite-5-2" href="#ref-5" title="Caballero, R. J., Hoshi, T. &amp; Kashyap, A. K. (2008). Zombie Lending and Depressed Restructuring in Japan. American Economic Review, 98(5), 1943–1977.">[5]</a><a id="cite-8-4" href="#ref-8" title="IMF (2026-02-18). 2025 Article IV Consultation with China.">[8]</a><a id="cite-9-3" href="#ref-9" title="Fisher, I. (1933). The Debt-Deflation Theory of Great Depressions. Econometrica, 1(4), 337–357.">[9]</a><a id="cite-19-3" href="#ref-19" title="AFSA. Consequences of bankruptcy.">[19]</a><a id="cite-21-3" href="#ref-21" title="深圳市人大常委会（2020）. 深圳经济特区个人破产条例.">[21]</a><a id="cite-22-2" href="#ref-22" title="厦门市人大常委会（2025）. 厦门经济特区个人破产保护条例.">[22]</a></sup></p>
+  </section>
+
+  <!-- SECTION 05 -->
+  <section class="section" id="policy">
+    <div class="num">05 · 制度演进</div>
+    <h2>中国正在修补哪些环节？</h2>
+    <p>以下将已施行法律、地方立法、政策文件及立法草案分别标注。政策目标不等于最终实施效果，地方试点经验也不直接外推全国（资料截至 2026 年 12 月 8 日可核实的公开进展）。</p>
+
+    <div class="grid2">
+      <div class="tile blue"><span class="tag">政策文件</span><strong>信用评价：创新积分制 2.0</strong><small>利用研发与专利等创新相关信息辅助融资评价；不等于专利积分自动转换为无条件信用贷款。<sup class="cite"><a id="cite-25-1" href="#ref-25" title="科技部办公厅（2025）. “创新积分制”工作指引（2.0版）（全国试行版）.">[25]</a></sup></small></div>
+      <div class="tile green"><span class="tag">政策文件</span><strong>国资基金：组合与全生命周期考核</strong><small>容忍正常投资风险，不简单以单个项目或单一年度盈亏考核。<sup class="cite"><a id="cite-23-2" href="#ref-23" title="国务院办公厅（2024）. 促进创业投资高质量发展的若干政策措施（国办发〔2024〕31号）.">[23]</a><a id="cite-24-2" href="#ref-24" title="国务院办公厅（2025）. 关于促进政府投资基金高质量发展的指导意见.">[24]</a></sup></small></div>
+      <div class="tile orange"><span class="tag">政策文件</span><strong>并购：拓宽资本退出方式</strong><small>证监会推动市场化并购重组；不等于取消所有创投对赌或无条件放宽并购。<sup class="cite"><a id="cite-26-1" href="#ref-26" title="中国证监会（2024）. 关于深化上市公司并购重组市场改革的意见.">[26]</a></sup></small></div>
+      <div class="tile red"><span class="tag">立法草案</span><strong>破产：关联自然人债务清理</strong><small>2026年8月修订草案进入二审，涉及相关个人债务清理；尚未正式施行，也不能等同于全国统一个人破产法。<sup class="cite"><a id="cite-27-2" href="#ref-27" title="新华社（2026-08-25）. 企业破产法修订草案提请二次审议.">[27]</a></sup></small></div>
+    </div>
+
+    <h3>改革演进时间线</h3>
+    <div class="timeline">
+      <div class="event enacted"><b>2021.03.01 · 已施行 / 地方</b>深圳经济特区个人破产条例。<sup class="cite"><a id="cite-21-4" href="#ref-21" title="深圳市人大常委会（2020）. 深圳经济特区个人破产条例.">[21]</a></sup></div>
+      <div class="event policy"><b>2024.06 · 政策</b>国务院办公厅发布《促进创业投资高质量发展的若干政策措施》（创投十七条）。<sup class="cite"><a id="cite-23-3" href="#ref-23" title="国务院办公厅（2024）. 促进创业投资高质量发展的若干政策措施（国办发〔2024〕31号）.">[23]</a></sup></div>
+      <div class="event policy"><b>2024.08 · 政策</b>国家金融监督管理总局发布《关于普惠信贷尽职免责工作的通知》。<sup class="cite"><a id="cite-10-2" href="#ref-10" title="国家金融监督管理总局（2024）. 关于普惠信贷尽职免责工作的通知（金规〔2024〕11号）.">[10]</a></sup></div>
+      <div class="event policy"><b>2024.09 · 政策</b>证监会发布《关于深化上市公司并购重组市场改革的意见》（并购六条）。<sup class="cite"><a id="cite-26-2" href="#ref-26" title="中国证监会（2024）. 关于深化上市公司并购重组市场改革的意见.">[26]</a></sup></div>
+      <div class="event policy"><b>2025.01 · 政策</b>国务院办公厅发布《关于促进政府投资基金高质量发展的指导意见》。<sup class="cite"><a id="cite-24-3" href="#ref-24" title="国务院办公厅（2025）. 关于促进政府投资基金高质量发展的指导意见.">[24]</a></sup></div>
+      <div class="event enacted"><b>2025.05.20 · 已施行 / 全国</b>《中华人民共和国民营经济促进法》正式施行（4月30日通过）。<sup class="cite"><a id="cite-28-1" href="#ref-28" title="中华人民共和国民营经济促进法（2025）. 国家统计局转载全文.">[28]</a></sup></div>
+      <div class="event policy"><b>2025.09 · 立法与政策</b>《企业破产法（修订草案）》首次审议；人社部发布《企业实施竞业限制合规指引》政策解读。<sup class="cite"><a id="cite-27-3" href="#ref-27" title="新华社（2026-08-25）. 企业破产法修订草案提请二次审议.">[27]</a><a id="cite-29-1" href="#ref-29" title="人力资源社会保障部（2025）. 企业实施竞业限制合规指引政策解读.">[29]</a></sup></div>
+      <div class="event enacted"><b>2025.11.01 · 已施行 / 地方</b>《厦门经济特区个人破产保护条例》正式施行（8月26日通过）。<sup class="cite"><a id="cite-22-3" href="#ref-22" title="厦门市人大常委会（2025）. 厦门经济特区个人破产保护条例.">[22]</a></sup></div>
+      <div class="event process"><b>2025.12.26 · 基金启动</b>国家创业投资引导基金在京启动。<sup class="cite"><a id="cite-30-1" href="#ref-30" title="国家发展改革委（2025-12-26）. 国家创业投资引导基金启动仪式在京举行.">[30]</a></sup></div>
+      <div class="event process"><b>2026.08.01 · 委托审查</b>新增辽宁等省级市场监管部门承接部分经营者集中简易案件审查。<sup class="cite"><a id="cite-31-1" href="#ref-31" title="市场监管总局（2026）. 关于进一步完善经营者集中委托审查制度的公告.">[31]</a><a id="cite-32-1" href="#ref-32" title="市场监管总局（2026-11-30）. 辽宁高效承接东北三省部分经营者集中简易案件审查.">[32]</a></sup></div>
+      <div class="event process"><b>2026.08.25 · 立法审议</b>《企业破产法（修订草案）》提请全国人大常委会二次审议。<sup class="cite"><a id="cite-27-4" href="#ref-27" title="新华社（2026-08-25）. 企业破产法修订草案提请二次审议.">[27]</a></sup></div>
+    </div>
+
+    <h3>东北地区：一个可核实的制度实践</h3>
+    <p>辽宁自 2026 年 8 月起受托承接东北三省部分经营者集中简易案件反垄断审查，市场监管总局于 11 月公布了相关阶段性实践情况。<sup class="cite"><a id="cite-31-2" href="#ref-31" title="市场监管总局（2026）. 关于进一步完善经营者集中委托审查制度的公告.">[31]</a><a id="cite-32-2" href="#ref-32" title="市场监管总局（2026-11-30）. 辽宁高效承接东北三省部分经营者集中简易案件审查.">[32]</a></sup> 这说明区域并购审查流程正在就近提速，但审查机制变化本身不能直接等同于整体创新与资本效率已经全面改善。</p>
+    <div class="note"><b>如何判断改革是否有效？</b> 需持续观察小微与科技贷款获得率、基金全周期实际回收与退出时间、重整成功率、创业者再创业率及债权回收率等实证指标，而非仅凭政策出台下结论。</div>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section class="section end">
+    <div class="eyebrow">结语 · 让资本承担与收益相匹配的风险</div>
+    <h2>好的金融制度，不是消灭失败，而是管理失败。</h2>
+    <p>让价格尽可能反映风险，让融资适配企业现金流与创新周期，让投资者与创业者公平分担不确定性，让有价值的企业获得重组机会，让无法持续的企业有序退出，并让符合条件的诚实债务人依法重新开始。</p>
+    <p>金融生态的改善既要靠信用配置、资本市场和破产制度，也离不开总需求、社会保障、市场竞争、产权保护与宏观金融稳定。这是一套互相影响的机制，而非单一原因解释一切。</p>
+  </section>
+
+  <!-- REFERENCES -->
+  <section class="section" id="refs">
+    <div class="num">06 · 证据索引</div>
+    <h2>参考文献与官方资料</h2>
+    <p>编号与正文上标一一对应。点击编号可跳转，点击文献链接可访问原始发布机构、期刊入口或明确标注的转载来源。</p>
+    <details>
+      <summary>关于本次修订与证据边界说明</summary>
+      <p>本版保留「信用配置—宏观反馈—风险共担—退出出清—制度演进」完整逻辑框架与全部 33 项可核查参考文献；对跨国退出比例、日本主要银行不良率主体范围、控制权差异及立法审议时态做了精准限定，并将核心机制转化为直观漫画与统计对比图。</p>
+    </details>
+    <ol class="refs">
+      <li id="ref-1"><div class="refcat">[01] 理论</div><div class="rt">McLeay, M., Radia, A. &amp; Thomas, R. (2014). Money creation in the modern economy. Bank of England Quarterly Bulletin.</div><div class="muted">商业银行贷款创造存款、还贷消灭存款及其约束。</div><a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-1-1">↩ 返回正文</a></li>
+      <li id="ref-2"><div class="refcat">[02] 理论</div><div class="rt">Hayek, F. A. (1945). The Use of Knowledge in Society. American Economic Review, 35(4), 519–530.</div><div class="muted">价格信号与分散信息。</div><a href="https://www.jstor.org/stable/1809376" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-2-1">↩ 返回正文</a></li>
+      <li id="ref-3"><div class="refcat">[03] 理论</div><div class="rt">Stiglitz, J. E. &amp; Weiss, A. (1981). Credit Rationing in Markets with Imperfect Information. American Economic Review, 71(3), 393–410.</div><div class="muted">信息不对称与信贷配给。</div><a href="https://ideas.repec.org/a/aea/aecrev/v71y1981i3p393-410.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-3-1">↩ 返回正文</a></li>
+      <li id="ref-4"><div class="refcat">[04] 理论</div><div class="rt">Kornai, J., Maskin, E. &amp; Roland, G. (2003). Understanding the Soft Budget Constraint. Journal of Economic Literature, 41(4), 1095–1136.</div><div class="muted">软预算约束及救助预期。</div><a href="https://doi.org/10.1257/002205103771799999" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-4-1">↩ 返回正文</a></li>
+      <li id="ref-5"><div class="refcat">[05] 实证</div><div class="rt">Caballero, R. J., Hoshi, T. &amp; Kashyap, A. K. (2008). Zombie Lending and Depressed Restructuring in Japan. American Economic Review, 98(5), 1943–1977.</div><div class="muted">日本僵尸信贷与健康企业投资受抑实证研究。</div><a href="https://www.nber.org/papers/w12129" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-5-2">↩ 返回正文</a></li>
+      <li id="ref-6"><div class="refcat">[06] 官方</div><div class="rt">日本金融厅（2005-05-25）. Statement by the Minister for Financial Services.</div><div class="muted">主要银行不良债权率 8.4% → 2.9%。</div><a href="https://www.fsa.go.jp/en/announce/state/20050525-1e.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-6-1">↩ 返回正文</a></li>
+      <li id="ref-7"><div class="refcat">[07] 研究</div><div class="rt">IMF (2025-12-12). Reforms to Reduce China’s High Household Savings.</div><div class="muted">预防性储蓄与结构、周期因素。</div><a href="https://www.imf.org/en/publications/wp/issues/2025/12/12/reforms-to-reduce-chinas-high-household-savings-572507" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-7-1">↩ 返回正文</a></li>
+      <li id="ref-8"><div class="refcat">[08] 官方研究</div><div class="rt">IMF (2026-02-18). 2025 Article IV Consultation with China.</div><div class="muted">内需、房地产调整、地方债务与政策建议。</div><a href="https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-8-2">↩ 返回正文</a></li>
+      <li id="ref-9"><div class="refcat">[09] 理论</div><div class="rt">Fisher, I. (1933). The Debt-Deflation Theory of Great Depressions. Econometrica, 1(4), 337–357.</div><div class="muted">债务通缩机制。</div><a href="https://doi.org/10.2307/1401100" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-9-1">↩ 返回正文</a></li>
+      <li id="ref-10"><div class="refcat">[10] 政策</div><div class="rt">国家金融监督管理总局（2024）. 关于普惠信贷尽职免责工作的通知（金规〔2024〕11号）.</div><div class="muted">尽职认定及免责、追责规则。</div><a href="https://www.nfra.gov.cn/cn/view/pages/governmentDetail.html?docId=1173314&amp;generaltype=1" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-10-2">↩ 返回正文</a></li>
+      <li id="ref-11"><div class="refcat">[11] 实证</div><div class="rt">Cochrane, J. H. (2001). The Risk and Return of Venture Capital. NBER Working Paper 8066；期刊版发表于 Journal of Financial Economics, 75(1), 3–52 (2005).</div><div class="muted">风投回报的高度不确定性及样本选择偏差。</div><a href="https://www.nber.org/papers/w8066" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-11-1">↩ 返回正文</a></li>
+      <li id="ref-12"><div class="refcat">[12] 行业数据</div><div class="rt">清科研究（2025-01-22）. 冬日将尽，期待春归：2024年股权投资数据精华版（新浪财经转载）.</div><div class="muted">2024 年退出 3,696 笔，其中被投企业 IPO 案例 1,333 笔。</div><a href="https://finance.sina.com.cn/money/smjj/2025-01-22/doc-inefvuvv7571818.shtml" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-12-2">↩ 返回正文</a></li>
+      <li id="ref-13"><div class="refcat">[13] 行业数据</div><div class="rt">清科倪正东（2024-12-10）. 一级市场亟需更好的流动性（新浪财经报道）.</div><div class="muted">国资背景管理人募资与国资背景 LP 认缴额的不同口径。</div><a href="https://finance.sina.com.cn/jjxw/2024-12-10/doc-incyypap4869957.shtml" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-13-1">↩ 返回正文</a></li>
+      <li id="ref-14"><div class="refcat">[14] 司法</div><div class="rt">最高人民法院（2019）. 全国法院民商事审判工作会议纪要（法〔2019〕254号）.</div><div class="muted">对赌协议及实际履行条件；应结合现行法律与具体合同。</div><a href="https://www.court.gov.cn/zixun/xiangqing/199691.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-14-1">↩ 返回正文</a></li>
+      <li id="ref-15"><div class="refcat">[15] 行业数据</div><div class="rt">PitchBook &amp; NVCA. Venture Monitor（报告入口）.</div><div class="muted">美国创投退出笔数与金额，须按年度与分类比较。</div><a href="https://nvca.org/research/pitchbook-nvca-venture-monitor/" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-15-1">↩ 返回正文</a></li>
+      <li id="ref-16"><div class="refcat">[16] 行业数据</div><div class="rt">Australian Investment Council. Australia Venture &amp; Startup Report 2026.</div><div class="muted">澳大利亚创投退出市场及并购价值。</div><a href="https://investmentcouncil.com.au/site/Insights/Member-Content/venture-startup-report-2026.aspx?WebsiteKey=94048862-5e22-4103-8cf8-84cba7830692" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-16-1">↩ 返回正文</a></li>
+      <li id="ref-17"><div class="refcat">[17] 司法</div><div class="rt">United States Courts. Chapter 11 – Bankruptcy Basics.</div><div class="muted">自动中止、DIP、计划确认。</div><a href="https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-11-bankruptcy-basics" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-17-1">↩ 返回正文</a></li>
+      <li id="ref-18"><div class="refcat">[18] 监管</div><div class="rt">ASIC. Voluntary administration: A guide for creditors.</div><div class="muted">澳大利亚自愿托管及债权人选择。</div><a href="https://www.asic.gov.au/regulatory-resources/insolvency/insolvency-for-creditors/voluntary-administration-a-guide-for-creditors" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-18-1">↩ 返回正文</a></li>
+      <li id="ref-19"><div class="refcat">[19] 监管</div><div class="rt">AFSA. Consequences of bankruptcy.</div><div class="muted">标准破产期限、财产与收入责任、免责范围。</div><a href="https://www.afsa.gov.au/i-cant-pay-my-debts/bankruptcy/consequences-bankruptcy" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-19-1">↩ 返回正文</a></li>
+      <li id="ref-20"><div class="refcat">[20] 司法</div><div class="rt">United States Courts. Process – Bankruptcy Basics.</div><div class="muted">美国不同个人与企业破产程序。</div><a href="https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/process-bankruptcy-basics" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-20-1">↩ 返回正文</a></li>
+      <li id="ref-21"><div class="refcat">[21] 地方立法</div><div class="rt">深圳市人大常委会（2020）. 深圳经济特区个人破产条例.</div><div class="muted">2021-03-01 施行。</div><a href="https://www.sz.gov.cn/zfgb/2020/gb1179/content/post_8352031.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-21-1">↩ 返回正文</a></li>
+      <li id="ref-22"><div class="refcat">[22] 地方立法</div><div class="rt">厦门市人大常委会（2025）. 厦门经济特区个人破产保护条例.</div><div class="muted">2025-11-01 施行。</div><a href="https://www.xmrd.gov.cn/xwzx/qwfb/202508/t20250827_361860.htm" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-22-2">↩ 返回正文</a></li>
+      <li id="ref-23"><div class="refcat">[23] 政策</div><div class="rt">国务院办公厅（2024）. 促进创业投资高质量发展的若干政策措施（国办发〔2024〕31号）.</div><div class="muted">募投管退全链条政策。</div><a href="https://www.mee.gov.cn/zcwj/gwywj/202406/t20240620_1076246.shtml" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-23-1">↩ 返回正文</a></li>
+      <li id="ref-24"><div class="refcat">[24] 政策</div><div class="rt">国务院办公厅（2025）. 关于促进政府投资基金高质量发展的指导意见.</div><div class="muted">全生命周期考核、容忍正常投资风险。</div><a href="https://app.www.gov.cn/govdata/gov/202501/07/523418/article.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-24-1">↩ 返回正文</a></li>
+      <li id="ref-25"><div class="refcat">[25] 政策</div><div class="rt">科技部办公厅（2025）. “创新积分制”工作指引（2.0版）（全国试行版）.</div><div class="muted">创新数据辅助企业融资评价。</div><a href="https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2025/202510/t20251029_195079.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-25-1">↩ 返回正文</a></li>
+      <li id="ref-26"><div class="refcat">[26] 政策</div><div class="rt">中国证监会（2024）. 关于深化上市公司并购重组市场改革的意见.</div><div class="muted">并购改革与市场化方向。</div><a href="https://www.csrc.gov.cn/csrc/c100028/c7508366/content.shtml" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-26-1">↩ 返回正文</a></li>
+      <li id="ref-27"><div class="refcat">[27] 立法动态</div><div class="rt">新华社（2026-08-25）. 企业破产法修订草案提请二次审议.</div><div class="muted">二审进程；非已生效法律。</div><a href="https://www.xinhuanet.com/20260825/9c02cdacfa2947ddad0d19e46b596fd3/c.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-27-2">↩ 返回正文</a></li>
+      <li id="ref-28"><div class="refcat">[28] 法律</div><div class="rt">中华人民共和国民营经济促进法（2025）. 国家统计局转载全文.</div><div class="muted">2025-05-20 施行，公平竞争与权益保护。</div><a href="https://www.stats.gov.cn/gk/tjfg/xgfxfg/202506/t20250609_1960123.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-28-1">↩ 返回正文</a></li>
+      <li id="ref-29"><div class="refcat">[29] 政策</div><div class="rt">人力资源社会保障部（2025）. 企业实施竞业限制合规指引政策解读.</div><div class="muted">竞业限制前提、范围与补偿。</div><a href="https://chinajob.mohrss.gov.cn/h5/c/2025-09-26/452707.shtml" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-29-1">↩ 返回正文</a></li>
+      <li id="ref-30"><div class="refcat">[30] 政策</div><div class="rt">国家发展改革委（2025-12-26）. 国家创业投资引导基金启动仪式在京举行.</div><div class="muted">早期基金与耐心资本目标。</div><a href="https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251226_1402664.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-30-1">↩ 返回正文</a></li>
+      <li id="ref-31"><div class="refcat">[31] 政策</div><div class="rt">市场监管总局（2026）. 关于进一步完善经营者集中委托审查制度的公告.</div><div class="muted">自2026-08-01起新增辽宁等委托审查部门。</div><a href="https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fldzfes/art/2026/art_3313cec141e54a9a93c39b93ba4621ef.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-31-1">↩ 返回正文</a></li>
+      <li id="ref-32"><div class="refcat">[32] 政策实践</div><div class="rt">市场监管总局（2026-11-30）. 辽宁高效承接东北三省部分经营者集中简易案件审查.</div><div class="muted">区域实施情况，不等于整体并购活跃度或因果效果。</div><a href="https://www.samr.gov.cn/xw/df/art/2026/art_7aada6645dd54205918d3a422bd54bad.html" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-32-1">↩ 返回正文</a></li>
+      <li id="ref-33"><div class="refcat">[33] 监管</div><div class="rt">AFSA. End of bankruptcy discharge enquiries.</div><div class="muted">一般期限与异议导致延期。</div><a href="https://www.afsa.gov.au/currently-bankrupt/bankruptcy-overview/end-bankruptcy-discharge-enquiries" target="_blank" rel="noopener noreferrer">访问文献 / 官方来源 ↗</a> <a class="backlink" href="#cite-33-1">↩ 返回正文</a></li>
+    </ol>
+    <p class="footnote">版本：2026-12-08 · 本文为经济学科普与制度比较，不构成法律或投资建议。政策与法律状态应以发布机关后续正式文件为准。</p>
+  </section>
+
+</main>
+</body>
+</html>
