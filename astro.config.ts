@@ -27,7 +27,10 @@ export default defineConfig({
 	integrations: [
 		expressiveCode(expressiveCodeOptions),
 		icon(),
-		sitemap({ filter: (page) => !page.endsWith("/admin/") }),
+		sitemap({
+			filter: (page) =>
+				!page.endsWith("/admin/") && !page.endsWith("/series/china-money-innovation/"),
+		}),
 		mdx(),
 		robotsTxt({ policy: [{ userAgent: "*", allow: "/", disallow: ["/admin/", "/cms/"] }] }),
 		webmanifest({

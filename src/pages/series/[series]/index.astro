@@ -26,7 +26,7 @@ const { posts, series } = Astro.props as Props;
 <PageLayout
 	meta={{
 		description: `All posts in the ${seriesDisplayName(series)} series.`,
-		title: series,
+		title: seriesDisplayName(series),
 	}}
 >
 	<nav class="mb-8" aria-label="Breadcrumbs">
