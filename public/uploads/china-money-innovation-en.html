@@ -1,0 +1,1064 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plenty of Money, Little for Innovation: Why China's Capital Gets Stuck</title>
+<style>
+:root{--ink:#1b2b40;--muted:#53677b;--blue:#245cab;--green:#087e72;--orange:#9b5d10;--red:#a83b43;--paper:#f3f6fa;--line:#dbe4ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 "Segoe UI",Inter,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:1000px;margin:auto;padding:20px 20px 60px}
+h1,h2,h3,p{margin:0 0 14px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.25;letter-spacing:-.03em}
+h2{font-size:clamp(21px,3vw,28px);line-height:1.35}
+h3{font-size:18.5px;line-height:1.45;margin-top:24px}
+p{max-width:36em}a{color:var(--blue);text-underline-offset:3px}
+button{font:inherit;border:1px solid #a6b9d2;background:#fff;color:var(--blue);border-radius:20px;padding:5px 12px;cursor:pointer;font-size:13px;font-weight:600}
+button:hover{background:#edf4ff}button[aria-pressed=true]{background:var(--blue);color:#fff}
+.hero{background:linear-gradient(135deg,#10243c,#173e6b);color:#fff;border-radius:22px;padding:clamp(20px,4.5vw,42px);box-shadow:0 10px 28px rgba(16,36,60,.14)}
+.hero p{color:#dce8f6}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;color:#95cde9;margin-bottom:10px}
+.lede{font-size:18px;font-weight:500}.hero .grid3{margin-top:20px}
+.hero .tile{background:#ffffff14;border-color:#ffffff30;color:#fff}.hero .tile small{color:#d3e5f4}
+.nav{position:sticky;top:0;z-index:10;background:#f3f6faf2;backdrop-filter:blur(10px);display:flex;gap:8px;overflow:auto;white-space:nowrap;padding:11px 0;border-bottom:1px solid var(--line)}
+.nav a{font-size:13px;text-decoration:none;padding:5px 12px;background:#fff;border:1px solid var(--line);border-radius:20px;font-weight:600}
+.nav a:hover{background:#edf4ff}
+.section{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,34px);margin-top:22px;box-shadow:0 4px 16px #233e5c08}
+.num{font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--blue);margin-bottom:6px}
+.muted,figcaption,small{color:var(--muted);font-size:13px}
+.grid2,.grid3{display:grid;gap:14px;margin:16px 0}
+.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile{border:1px solid var(--line);background:#f8fafc;border-radius:12px;padding:14px;min-width:0}
+.tile strong{display:block;line-height:1.45;margin-bottom:5px}.tile small{display:block;line-height:1.6}
+.blue{background:#edf4ff;border-color:#c7daf6}.green{background:#eaf8f5;border-color:#c5e8df}.orange{background:#fff6e8;border-color:#f1d8a7}.red{background:#fff1f0;border-color:#efcdcf}
+.note{border-left:4px solid var(--blue);padding:12px 16px;background:#eff5fb;border-radius:0 10px 10px 0;margin:16px 0}
+.note p:last-child{margin-bottom:0}
+.tag{display:inline-block;border:1px solid #cbd8e8;border-radius:20px;padding:2px 10px;font-size:11px;font-weight:700;color:var(--muted);background:#fff;margin-bottom:8px}
+.viz{background:#f8fafc;border:1px solid var(--line);border-radius:14px;margin:18px 0;padding:16px}
+.viz h3{margin-top:0;font-size:16.5px}
+.comic-panel{background:#fff;border:2px solid #cbd8e8;border-radius:14px;padding:15px;margin:18px 0;box-shadow:0 3px 10px rgba(27,43,64,.04)}
+.comic-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px}
+.comic-badge{background:#1b2b40;color:#fff;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:6px;letter-spacing:.04em}
+.swipe-hint{display:none;font-size:12px;color:var(--blue);font-weight:600}
+.svgwrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px}
+.svgwrap + .svgwrap{margin-top:8px}
+.comic-svg{display:block;width:100%;min-width:680px;height:auto;font-family:inherit}
+svg text:not([fill]){fill:var(--ink)}
+.cite{line-height:0;vertical-align:super}
+.cite a{position:relative;display:inline-block;min-width:24px;font-size:12px;line-height:1;text-align:center;text-decoration:none;padding:0 3px;color:#195ba7;font-weight:700}
+.cite a::before{content:"";position:absolute;inset:-6px 0}
+.cite a:target,.cite a:focus-visible{background:#fff2cf;outline:2px solid currentColor}
+.metric{font-size:clamp(21px,3.8vw,30px);line-height:1.25;font-weight:800;display:block;font-variant-numeric:tabular-nums}
+.bartrack{height:20px;background:#e3eaf2;border-radius:6px;overflow:hidden;margin:6px 0}
+.bar{height:100%;background:#2b64b5}.bar.greenbar{background:var(--green)}.bar.orangebar{background:var(--orange)}.bar.redbar{background:#a83b43}
+.brow{display:grid;grid-template-columns:125px minmax(0,1fr);gap:10px;align-items:center;margin:9px 0}
+.brow .bartrack{margin:0}
+.bar-value{height:100%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;white-space:nowrap}
+.barlabel{font-size:13px;color:var(--muted);margin:4px 0}
+.brow .barlabel{grid-column:1/-1;margin:0}
+.timeline{border-left:2px solid #b8cde2;padding-left:22px;margin-left:9px}
+.event{position:relative;margin:0 0 16px}.event:before{content:'';position:absolute;left:-29px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--status-color);border:2px solid #fff}
+.event.enacted{--status-color:var(--green)}
+.event.policy{--status-color:var(--blue)}
+.event.process{--status-color:var(--orange)}
+.event b{display:block;color:var(--status-color);font-size:13.5px}
+.tablewrap{overflow:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.65}
+th,td{border-bottom:1px solid var(--line);padding:12px;vertical-align:top;text-align:left}
+th{background:#edf3fa;font-weight:800}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:700}
+.figure-note{margin-top:8px;padding:8px 0 0;color:var(--muted);font-size:13px}
+.figure-note summary{width:fit-content}
+.figure-note[open] summary{margin-bottom:4px}
+.refs .backlink{display:inline-block;margin-inline-start:12px}
+.refs{list-style:none;padding:0;margin:0}.refs li{padding:12px 0;border-top:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}
+.refs .rt{font-weight:700}.refs a{font-weight:600}.refs li:target{background:#fff2cf}
+.refcat{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.05em}
+.end{background:#102a46;color:#fff}.end p{color:#dce7f3}
+.footnote{font-size:12px;color:var(--muted)}
+@media(max-width:680px){.swipe-hint{display:inline-block}}
+@media(max-width:620px){
+  html{scroll-padding-top:106px}
+  main{padding:10px 10px 30px}
+  .nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));white-space:normal}
+  .nav a{text-align:center;padding-inline:4px}
+  .grid2,.grid3{grid-template-columns:minmax(0,1fr)}
+  .brow{grid-template-columns:minmax(0,1fr);gap:4px;font-size:12px}
+  .tablewrap table,.tablewrap tbody,.tablewrap td{display:block}
+  .tablewrap thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .tablewrap tbody tr{display:block;margin-bottom:12px;border:1px solid var(--line);border-radius:12px;background:#f8fafc}
+  .tablewrap td{padding:8px 12px;overflow-wrap:anywhere}
+  .tablewrap td:last-child{border-bottom:0}
+  .tablewrap td::before{content:attr(data-label);display:block;color:var(--muted);font-size:12px;font-weight:700}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+.hero-comic{background:#fff;color:#1b2b40;margin-top:20px;border:none}
+.long-term-label{color:#087e72}
+.short-term-label{color:#a83b43}
+.assessment-chart{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.exit-composition{display:flex;height:34px;border-radius:6px;overflow:hidden;color:#fff;font-size:12px;font-weight:700}
+.assessment-labels{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:4px}
+.funding-share-label{font-size:12.5px;font-weight:700}
+.assessment-track{height:24px;display:flex}
+.mechanism-list{margin:0 0 14px;padding-left:22px;max-width:76ch;color:var(--ink)}
+.mechanism-list-spaced{margin:0 0 16px;padding-left:22px;max-width:76ch;color:var(--ink)}
+.exit-comparison-list{margin:6px 0 0;padding-left:18px;font-size:13px;color:#334155;line-height:1.65}
+.hero-tile-link{text-decoration:none;display:block}
+.short-term-tolerance{width:10%;background:#be123c}
+.npl-bar-2005{width:29%}
+.long-term-remainder{width:30%;background:#a7f3d0}
+.ipo-exit-share{width:36.066%;background:var(--orange)}
+.other-exit-share{width:63.934%;background:#53677b}
+.state-manager-share{width:70%}
+.long-term-tolerance{width:70%;background:#047857}
+.state-lp-share{width:81.2%}
+.npl-bar-2002{width:84%}
+.short-term-remainder{width:90%;background:#fecdd3;color:#9f1239}
+</style>
+</head>
+<body>
+<main>
+
+  <header class="hero">
+    <div class="eyebrow">Macro Finance × Institutional Economics</div>
+    <h1>Plenty of Money, Little for Innovation: Why China's Capital Gets Stuck</h1>
+    <p class="lede">China's financing bottleneck, idle capital and institutional reform</p>
+    <p>Why doesn't growth in the total quantity of money and deposits necessarily deliver innovation, investment, and jobs? The answer is not merely that "money is stuck": financing demand, risk pricing, capital maturity, and exit mechanisms all interact.</p>
+
+    <div class="comic-panel hero-comic">
+      <div class="comic-header">
+        <span class="comic-badge">The Money Blockage Puzzle</span>
+        <span class="swipe-hint">👉 On mobile, swipe left or right to view the full chart</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 326" role="img" aria-label="Huge deposits sit idle in bank accounts while private firms cannot get long-term money, stuck across three institutional chains: credit pricing, risk sharing, and exits &amp; clearouts">
+          <defs>
+            <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#245cab"/></marker>
+            <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#a83b43"/></marker>
+          </defs>
+
+          <rect x="20" y="14" width="360" height="144" rx="14" fill="#edf4ff" stroke="#245cab" stroke-width="2"/>
+          <rect x="42" y="36" width="84" height="72" rx="10" fill="#245cab"/>
+          <circle cx="84" cy="72" r="22" fill="#dbeafe" stroke="#fff" stroke-width="2.5"/>
+          <text x="84" y="79" text-anchor="middle" font-size="20" font-weight="800" fill="#10243c">¥</text>
+          <rect x="102" y="90" width="38" height="14" rx="3" fill="#087e72"/>
+          <rect x="106" y="82" width="38" height="14" rx="3" fill="#148a79"/>
+          <text x="248" y="52" text-anchor="middle" font-size="16" font-weight="800" fill="#10243c">Banks sit on huge deposits</text>
+          <text x="248" y="76" text-anchor="middle" font-size="13" fill="#334155">Precautionary saving piles up</text>
+          <text x="248" y="96" text-anchor="middle" font-size="13" fill="#334155">Banks look liquid on paper</text>
+          <rect x="165" y="112" width="166" height="26" rx="13" fill="#245cab"/>
+          <text x="248" y="129" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Money bags bulging</text>
+
+          <rect x="415" y="24" width="30" height="124" rx="6" fill="#fff1f0" stroke="#a83b43" stroke-width="2" stroke-dasharray="5,3"/>
+          <text x="430" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#a83b43">NO</text>
+          <text x="430" y="94" text-anchor="middle" font-size="13" font-weight="800" fill="#a83b43">GO</text>
+          <text x="430" y="114" text-anchor="middle" font-size="13" font-weight="800" fill="#a83b43">!</text>
+
+          <rect x="480" y="14" width="360" height="144" rx="14" fill="#fff6e8" stroke="#9b5d10" stroke-width="2"/>
+          <path d="M505 108 L505 66 L528 53 L528 66 L552 53 L552 66 L575 53 L575 108 Z" fill="#9b5d10"/>
+          <rect x="518" y="80" width="14" height="14" fill="#fff6e8"/>
+          <rect x="546" y="80" width="14" height="14" fill="#fff6e8"/>
+          <circle cx="602" cy="70" r="13" fill="#fcd34d" stroke="#9b5d10" stroke-width="2"/>
+          <path d="M597 74 Q602 69 607 74" stroke="#9b5d10" stroke-width="2" fill="none"/>
+          <path d="M588 108 C588 90 616 90 616 108" fill="#d97706"/>
+          <text x="722" y="52" text-anchor="middle" font-size="16" font-weight="800" fill="#78350f">No long-term money</text>
+          <text x="722" y="76" text-anchor="middle" font-size="13" fill="#334155">No adequate property collateral</text>
+          <text x="722" y="96" text-anchor="middle" font-size="13" fill="#334155">Sudden withdrawal fear curbs R&amp;D</text>
+          <rect x="640" y="112" width="164" height="26" rx="13" fill="#9b5d10"/>
+          <text x="722" y="129" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Innovation: thirsty</text>
+
+          <path d="M200 160 L200 182 L410 182" stroke="#245cab" stroke-width="2.2" fill="none" marker-end="url(#m-blue)"/>
+          <path d="M660 160 L660 182 L450 182" stroke="#a83b43" stroke-width="2.2" fill="none" marker-end="url(#m-red)"/>
+
+          <rect x="20" y="192" width="820" height="120" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+          <text x="430" y="218" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">The money didn't vanish — it got amplified and stuck in three institutional chains:</text>
+
+          <rect x="42" y="232" width="226" height="66" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+          <text x="155" y="257" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">① Credit pricing</text>
+          <text x="155" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Implicit guarantee + rescue</text>
+          <text x="155" y="291" text-anchor="middle" font-size="13" font-weight="600" fill="#2563eb">Distorted rate signals</text>
+
+          <text x="292" y="272" text-anchor="middle" font-size="22" font-weight="800" fill="#2563eb">➔</text>
+
+          <rect x="317" y="232" width="226" height="66" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="430" y="257" text-anchor="middle" font-size="15" font-weight="800" fill="#92400e">② Risk Sharing</text>
+          <text x="430" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">VC turns into a 'pawnshop',</text>
+          <text x="430" y="291" text-anchor="middle" font-size="13" font-weight="600" fill="#b45309">founders: personal buybacks</text>
+
+          <text x="567" y="272" text-anchor="middle" font-size="22" font-weight="800" fill="#2563eb">➔</text>
+
+          <rect x="592" y="232" width="226" height="66" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="705" y="257" text-anchor="middle" font-size="15" font-weight="800" fill="#9f1239">③ Exits &amp; Restructuring</text>
+          <text x="705" y="276" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Narrow M&amp;A, hard discharge</text>
+          <text x="705" y="291" text-anchor="middle" font-size="13" font-weight="600" fill="#be123c">Money &amp; talent not recycled</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="grid3">
+      <a href="#money" class="tile hero-tile-link"><strong>01 / Credit Allocation</strong><small>Why does bank credit favor collateral and implicit backstops?</small></a>
+      <a href="#macro" class="tile hero-tile-link"><strong>02 / Macro Feedback</strong><small>Deposits are plentiful — so why are investment and consumption still weak?</small></a>
+      <a href="#vc" class="tile hero-tile-link"><strong>03 / Risk Sharing</strong><small>How did venture capital turn into a "pawnshop" with personal joint-liability buybacks?</small></a>
+      <a href="#exit" class="tile hero-tile-link"><strong>04 / Exits &amp; Restructuring</strong><small>How can winners cash out gracefully and losers restart under the law?</small></a>
+      <a href="#policy" class="tile hero-tile-link"><strong>05 / Institutional Reform</strong><small>What weak links is China mending in 2024–2026?</small></a>
+      <a href="#refs" class="tile hero-tile-link"><strong>06 / Evidence Index</strong><small>33 theoretical studies, official data, and legislative references</small></a>
+    </div>
+    <p class="footnote">Sources verified as of December 8, 2026 · Numbered links jump to the reference list at the end · Charts strictly distinguish real data from mechanism/teaching illustrations</p>
+  </header>
+
+  <nav class="nav" aria-label="Section navigation">
+    <a href="#money">01 Credit Allocation</a>
+    <a href="#macro">02 Macro Feedback</a>
+    <a href="#vc">03 Risk Sharing</a>
+    <a href="#exit">04 Exits &amp; Restructuring</a>
+    <a href="#policy">05 Institutional Reform</a>
+    <a href="#refs">06 Evidence Index</a>
+  </nav>
+
+  <section class="section" id="money">
+    <div class="num">01 · Credit Allocation</div>
+    <h2>The foundation of modern finance is credit, not physical collateral</h2>
+    <p>The foundation on which a modern financial system allocates resources across time and space is not bricks and mortgageable property, but <strong>credit — credit that can be computed and priced</strong><sup class="cite"><a id="cite-1-1" href="#ref-1" title="McLeay, M., Radia, A. &amp; Thomas, R. (2014). Money creation in the modern economy. Bank of England Quarterly Bulletin.">[1]</a></sup>. In a market economy, the price of money (the interest rate) serves as a traffic light: it compresses a project's default risk, expected return, and the scarcity of funds into a single intuitive number, steering money to wherever it is most efficient<sup class="cite"><a id="cite-2-1" href="#ref-2" title="Hayek, F. A. (1945). The Use of Knowledge in Society. American Economic Review, 35(4), 519–530.">[2]</a><a id="cite-3-1" href="#ref-3" title="Stiglitz, J. E. &amp; Weiss, A. (1981). Credit Rationing in Markets with Imperfect Information. American Economic Review, 71(3), 393–410.">[3]</a></sup>.</p>
+    <p>Yet if the market broadly assumes that SOEs, local government financing vehicles (LGFVs), or certain financial institutions <strong>will not default — and that if they do, someone will step in to "clean up the mess" (an implicit bailout)</strong>, risk never enters credit pricing and the price signal immediately distorts. The result: money no longer flows to wherever it is most efficient, but to whoever has the strongest backing<sup class="cite"><a id="cite-4-1" href="#ref-4" title="Kornai, J., Maskin, E. &amp; Roland, G. (2003). Understanding the Soft Budget Constraint. Journal of Economic Literature, 41(4), 1095–1136.">[4]</a></sup>.</p>
+
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">① The loan officer's soul-searching choice among three options</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 325" role="img" aria-label="Comic of a bank loan officer weighing three options: loans to backstopped platforms, unsecured credit to private firms, and collateral-only lending">
+          <rect x="18" y="82" width="185" height="165" rx="14" fill="#edf4ff" stroke="#245cab" stroke-width="2"/>
+          <circle cx="110" cy="123" r="20" fill="#fde68a" stroke="#1b2b40" stroke-width="2"/>
+          <circle cx="103" cy="120" r="2.2" fill="#1b2b40"/><circle cx="117" cy="120" r="2.2" fill="#1b2b40"/>
+          <path d="M104 130 Q110 134 116 130" stroke="#1b2b40" stroke-width="1.8" fill="none"/>
+          <path d="M82 175 C82 149 138 149 138 175 Z" fill="#245cab"/>
+          <polygon points="110,149 106,169 110,175 114,169" fill="#e11d48"/>
+          <text x="110" y="199" text-anchor="middle" font-size="15" font-weight="800" fill="#10243c">Branch loan officer</text>
+          <text x="110" y="219" text-anchor="middle" font-size="13" fill="#475569">"Do well: small bonus,"</text>
+          <text x="110" y="235" text-anchor="middle" font-size="13" fill="#a83b43" font-weight="700">"Fail: lose your job!"</text>
+
+          <path d="M203 132 L270 60" stroke="#245cab" stroke-width="2.5" fill="none" marker-end="url(#m-blue)"/>
+          <path d="M203 165 L270 165" stroke="#a83b43" stroke-width="2.5" fill="none" marker-end="url(#m-red)"/>
+          <path d="M203 198 L270 270" stroke="#087e72" stroke-width="2.5" fill="none"/>
+
+          <rect x="278" y="14" width="562" height="86" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.8"/>
+          <rect x="294" y="28" width="94" height="24" rx="6" fill="#245cab"/>
+          <text x="341" y="44" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">A: Govt</text>
+          <text x="405" y="45" font-size="14" font-weight="700" fill="#1e3a8a">Lend to platforms with implicit state backing</text>
+          <text x="294" y="72" font-size="13" fill="#334155">➔ Bad debt? Seen as "systemic/policy" — safe, but breeds inefficient debt.</text>
+
+          <rect x="278" y="120" width="562" height="86" rx="12" fill="#fff1f0" stroke="#fda4af" stroke-width="1.8"/>
+          <rect x="294" y="134" width="94" height="24" rx="6" fill="#a83b43"/>
+          <text x="341" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">B: Private</text>
+          <text x="405" y="151" font-size="14" font-weight="700" fill="#881337">Unsecured pure-credit loans to private startups</text>
+          <text x="294" y="180" font-size="13" fill="#334155">➔ Bad debt? Severe penalties and audit blame — despite 2024 exemption rules.</text>
+
+          <rect x="278" y="226" width="562" height="86" rx="12" fill="#eaf8f5" stroke="#5eead4" stroke-width="2"/>
+          <rect x="294" y="240" width="94" height="24" rx="6" fill="#087e72"/>
+          <text x="341" y="256" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">C: Job-safe</text>
+          <text x="405" y="257" font-size="14" font-weight="700" fill="#065f46">"Pawnshop mentality": only full collateral counts</text>
+          <text x="294" y="286" font-size="13" fill="#064e3b" font-weight="600">➔ Result: safe, micro-rational, but locks out asset-light innovators.</text>
+        </svg>
+      </div>
+      <details class="figure-note"><summary>Scope and sources</summary><div>Note: incentive asymmetry is a mechanism hypothesis explaining why banks prefer collateral. In 2024, the National Financial Regulatory Administration (NFRA) issued the Notice on Due-Diligence Exemption for Inclusive Credit Lending (《关于普惠信贷尽职免责工作的通知》), which spells out the circumstances for due-diligence exemption from liability; whether the reform works depends on how branch-level performance reviews actually change.<sup class="cite"><a id="cite-8-1" href="#ref-8" title="IMF (2026-02-18). 2025 Article IV Consultation with China.">[8]</a><a id="cite-10-1" href="#ref-10" title="National Financial Regulatory Administration (NFRA) (2024). 《关于普惠信贷尽职免责工作的通知》（金规〔2024〕11号）. (Notice on Due-Diligence Exemption for Inclusive Credit Lending, NFRA Regulation [2024] No. 11.)">[10]</a></sup></div></details>
+    </div>
+
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">② Three more "rational actors" in the market</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 235" role="img" aria-label="Comic of micro-level behavior: private business owners, zombie firms, local governance, and ordinary depositors">
+          <rect x="15" y="15" width="265" height="205" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
+          <circle cx="62" cy="54" r="16" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+          <rect x="44" y="34" width="36" height="8" rx="3" fill="#d97706"/>
+          <text x="165" y="50" text-anchor="middle" font-size="15" font-weight="800" fill="#92400e">Private business owner</text>
+          <text x="165" y="69" text-anchor="middle" font-size="13" fill="#b45309">"One-yr loans; no R&amp;D"</text>
+          <line x1="32" y1="84" x2="262" y2="84" stroke="#fde68a"/>
+          <text x="32" y="108" font-size="13" fill="#334155">• Pledges home for 1-year loans</text>
+          <text x="32" y="131" font-size="13" fill="#334155">• Dreads sudden loan withdrawal</text>
+          <text x="32" y="154" font-size="13" fill="#334155">• Forced to cut 5–10-year deep R&amp;D</text>
+          <rect x="32" y="172" width="230" height="32" rx="6" fill="#fef3c7"/>
+          <text x="147" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">Rational: quick-in, quick-out</text>
+
+          <rect x="298" y="15" width="265" height="205" rx="12" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.8"/>
+          <rect x="332" y="34" width="24" height="34" rx="4" fill="#ffe4e6" stroke="#be123c" stroke-width="2"/>
+          <line x1="344" y1="68" x2="344" y2="78" stroke="#be123c" stroke-width="2"/>
+          <text x="452" y="50" text-anchor="middle" font-size="15" font-weight="800" fill="#9f1239">Inefficient zombie firm</text>
+          <text x="452" y="69" text-anchor="middle" font-size="13" fill="#be123c">"Rollover life, dumping prices"</text>
+          <line x1="315" y1="84" x2="545" y2="84" stroke="#fecdd3"/>
+          <text x="315" y="108" font-size="13" fill="#334155">• Insolvent: new loans repay old</text>
+          <text x="315" y="131" font-size="13" fill="#334155">• Sells below cost to pay interest</text>
+          <text x="315" y="154" font-size="13" fill="#334155">• Drags sound peers to price wars</text>
+          <rect x="315" y="172" width="230" height="32" rx="6" fill="#ffe4e6"/>
+          <text x="430" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">Result: hogs credit &amp; profit</text>
+
+          <rect x="580" y="15" width="265" height="205" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+          <circle cx="626" cy="54" r="16" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+          <text x="626" y="59" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">¥</text>
+          <text x="735" y="50" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">Localities &amp; depositors</text>
+          <text x="735" y="69" text-anchor="middle" font-size="13" fill="#2563eb">Tenure &amp; defensive saving</text>
+          <line x1="597" y1="84" x2="827" y2="84" stroke="#bfdbfe"/>
+          <text x="597" y="108" font-size="13" fill="#334155">• Local: infra now, debt later</text>
+          <text x="597" y="131" font-size="13" fill="#334155">• Health/pension tight; assets dip</text>
+          <text x="597" y="154" font-size="13" fill="#334155">• Rate cuts → hoard term deposits</text>
+          <rect x="597" y="172" width="230" height="32" rx="6" fill="#dbeafe"/>
+          <text x="712" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">Result: saving up, demand down</text>
+        </svg>
+      </div>
+    </div>
+
+    <h3>Lessons from Japan: the cost of delaying recognition of nonperforming loans, and the "forced liquidation"</h3>
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">③ The "three-act play" of Japan's 1990s banks</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 215" role="img" aria-label="Three stages of Japan's 1990s banks: rolling over loans and holding on, the 1997–1998 crisis eruption, and the 2002–2005 Program for Financial Revival's forced clearout">
+          <rect x="15" y="15" width="255" height="185" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+          <text x="142" y="42" text-anchor="middle" font-size="14" font-weight="800" fill="#9f1239">Act I: 1991–1996 Hold On</text>
+          <line x1="30" y1="54" x2="255" y2="54" stroke="#fecdd3"/>
+          <text x="30" y="78" font-size="13" fill="#334155">• Bubble burst, stocks/land halved</text>
+          <text x="30" y="100" font-size="13" fill="#334155">• Write-offs may breach capital</text>
+          <text x="30" y="122" font-size="13" fill="#334155">• Roll over zombies, spread cost</text>
+          <rect x="30" y="142" width="225" height="42" rx="8" fill="#ffe4e6"/>
+          <text x="142" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">Trader riding paper losses</text>
+          <text x="142" y="176" text-anchor="middle" font-size="13" fill="#be123c">Wait for rebound, sink deeper</text>
+
+          <text x="285" y="112" text-anchor="middle" font-size="22" font-weight="800" fill="#64748b">➔</text>
+
+          <rect x="302" y="15" width="255" height="185" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="429" y="42" text-anchor="middle" font-size="14" font-weight="800" fill="#92400e">Act II: 1997–98 Margin Gone</text>
+          <line x1="317" y1="54" x2="542" y2="54" stroke="#fde68a"/>
+          <text x="317" y="78" font-size="13" fill="#334155">• Rebound never came; crisis hits</text>
+          <text x="317" y="100" font-size="13" fill="#334155">• Yamaichi &amp; Takushoku Bank fail</text>
+          <text x="317" y="122" font-size="13" fill="#334155">• Punitive "Japan premium"</text>
+          <rect x="317" y="142" width="225" height="42" rx="8" fill="#fef3c7"/>
+          <text x="429" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">Forced use of public funds</text>
+          <text x="429" y="176" text-anchor="middle" font-size="13" fill="#b45309">Independent FSA carved out</text>
+
+          <text x="572" y="112" text-anchor="middle" font-size="22" font-weight="800" fill="#64748b">➔</text>
+
+          <rect x="590" y="15" width="255" height="185" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="717" y="42" text-anchor="middle" font-size="14" font-weight="800" fill="#065f46">Act III: 2002–2005 Surgery</text>
+          <line x1="605" y1="54" x2="830" y2="54" stroke="#a7f3d0"/>
+          <text x="605" y="78" font-size="13" fill="#334155">• Koizumi, Takenaka: revival plan</text>
+          <text x="605" y="100" font-size="13" fill="#334155">• DCF exposes the cooked books</text>
+          <text x="605" y="122" font-size="13" fill="#334155">• IRCJ formed to carve up zombies</text>
+          <rect x="605" y="142" width="225" height="42" rx="8" fill="#d1fae5"/>
+          <text x="717" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">Major banks NPL 8.4% → 2.9%</text>
+          <text x="717" y="176" text-anchor="middle" font-size="13" fill="#047857">Clearout done, bleeding stops</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="viz">
+      <span class="tag">Actual historical data · Japan's Financial Services Agency (FSA)</span>
+      <h3>Change in the nonperforming-loan ratio of Japan's major banks</h3>
+      <div class="brow"><span>2002.03</span><div class="bartrack"><div class="bar redbar npl-bar-2002"><span class="bar-value">8.4%</span></div></div></div>
+      <div class="brow"><span>2005.03</span><div class="bartrack"><div class="bar greenbar npl-bar-2005"><span class="bar-value">2.9%</span></div></div></div>
+      <details class="figure-note"><summary>Methodology and sources</summary><div>Bars are drawn on a common 0–10% scale. This covers only Japan's 11 major banks; regional banks took longer to clean up.<sup class="cite"><a id="cite-6-1" href="#ref-6" title="Japan's Financial Services Agency (FSA) (2005-05-25). Statement by the Minister for Financial Services.">[6]</a></sup></div></details>
+    </div>
+
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">④ Zombie credit crowds out healthy firms &amp; the four-dimension test of price wars</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 260" role="img" aria-label="Banks channel rolled-over loans into zombie firms while healthy private firms are starved of funds, and a brace on the right lists the four dimensions of the price-war test">
+          <rect x="12" y="12" width="430" height="226" rx="14" fill="#fff1f2" stroke="#fda4af" stroke-width="2"/>
+          <text x="227" y="37" text-anchor="middle" font-size="14.5" font-weight="800" fill="#9f1239">Money feeds zombies; healthy firms starve</text>
+
+          <rect x="28" y="64" width="90" height="72" rx="10" fill="#245cab"/>
+          <polygon points="24,64 73,44 122,64" fill="#1e3a8a"/>
+          <text x="73" y="106" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">Banks</text>
+
+          <path d="M122 86 L236 74" stroke="#e11d48" stroke-width="3" fill="none" marker-end="url(#m-red)"/>
+          <rect x="134" y="54" width="92" height="22" rx="6" fill="#ffe4e6" stroke="#f43f5e"/>
+          <text x="180" y="69" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">Rolled ¥¥¥</text>
+
+          <rect x="242" y="48" width="190" height="68" rx="10" fill="#ffffff" stroke="#fb7185" stroke-width="1.8"/>
+          <text x="272" y="88" text-anchor="middle" font-size="30">🧟</text>
+          <text x="358" y="74" text-anchor="middle" font-size="13" font-weight="800" fill="#881337">Unviable zombies</text>
+          <text x="358" y="94" text-anchor="middle" font-size="13" fill="#475569">Dead but not buried</text>
+
+          <path d="M122 118 L236 160" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="5,4" fill="none"/>
+          <circle cx="178" cy="139" r="11" fill="#64748b"/>
+          <text x="178" y="143" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">✕</text>
+
+          <rect x="242" y="130" width="190" height="72" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.8"/>
+          <text x="272" y="172" text-anchor="middle" font-size="30">😭</text>
+          <text x="358" y="156" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">Innovative firms</text>
+          <text x="358" y="176" text-anchor="middle" font-size="13" fill="#475569">Starved of funds</text>
+          <text x="227" y="224" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">Result: credit misallocation drags down overall TFP</text>
+
+          <rect x="458" y="12" width="390" height="236" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+          <text x="653" y="37" text-anchor="middle" font-size="14.5" font-weight="800" fill="#0f172a">Causality: the four-dimension price-war test</text>
+
+          <rect x="472" y="94" width="90" height="66" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2"/>
+          <text x="517" y="122" text-anchor="middle" font-size="14.5" font-weight="800" fill="#1e3a8a">Sector</text>
+          <text x="517" y="143" text-anchor="middle" font-size="14.5" font-weight="800" fill="#2563eb">Price war</text>
+
+          <path d="M 594 52 C 578 52, 578 64, 578 78 L 578 112 C 578 122, 570 127, 565 127 C 570 127, 578 132, 578 142 L 578 176 C 578 190, 578 202, 594 202" stroke="#2563eb" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+
+          <rect x="602" y="46" width="234" height="33" rx="7" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+          <text x="612" y="67" font-size="13" fill="#1e3a8a"><tspan font-weight="800">① Demand side: </tspan>weak demand</text>
+
+          <rect x="602" y="86" width="234" height="33" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+          <text x="612" y="107" font-size="13" fill="#065f46"><tspan font-weight="800">② Supply: </tspan>capacity exit lags</text>
+
+          <rect x="602" y="126" width="234" height="33" rx="7" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+          <text x="612" y="147" font-size="13" fill="#92400e"><tspan font-weight="800">③ Competition: </tspan>copycat tech</text>
+
+          <rect x="602" y="166" width="234" height="33" rx="7" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+          <text x="612" y="187" font-size="13" fill="#9f1239"><tspan font-weight="800">④ System: </tspan>subsidy + rollover</text>
+
+          <text x="653" y="224" text-anchor="middle" font-size="13" font-weight="600" fill="#475569"><tspan x="653" y="222">Price wars: not all zombies; </tspan><tspan x="653" y="239">check data</tspan></text>
+        </svg>
+      </div>
+      <details class="figure-note"><summary>Methodology and sources</summary><div>Empirical basis: Caballero, Hoshi &amp; Kashyap (2008), the classic test of zombie lending in Japan.<sup class="cite"><a id="cite-5-1" href="#ref-5" title="Caballero, R. J., Hoshi, T. &amp; Kashyap, A. K. (2008). Zombie Lending and Depressed Restructuring in Japan. American Economic Review, 98(5), 1943–1977.">[5]</a></sup></div></details>
+    </div>
+  </section>
+
+  <section class="section" id="macro">
+    <div class="num">02 · Macro Feedback</div>
+    <h2>With plenty of money, why can investment and consumption still be weak?</h2>
+    <p>Whether households dare to spend depends on what they expect from "tomorrow":<sup class="cite"><a id="cite-7-1" href="#ref-7" title="IMF (2025-12-12). Reforms to Reduce China’s High Household Savings.">[7]</a></sup></p>
+    <ul class="mechanism-list">
+      <li><strong>If they expect to earn more tomorrow: </strong>steady income-growth expectations mean they dare to spend today;</li>
+      <li><strong>If health care and retirement are covered without saving: </strong>a solid social safety net removes the need for excessive precautionary saving, so they still spend;</li>
+      <li><strong>Conversely: </strong>as long as people fear that tomorrow's income will shrink and life will turn unstable, they clutch their wallets and save desperately for a rainy day.</li>
+    </ul>
+    <p>Firms' financing and expansion troubles work the same way — in essence, three forces hitting the brakes at once:<sup class="cite"><a id="cite-8-2" href="#ref-8" title="IMF (2026-02-18). 2025 Article IV Consultation with China.">[8]</a><a id="cite-9-1" href="#ref-9" title="Fisher, I. (1933). The Debt-Deflation Theory of Great Depressions. Econometrica, 1(4), 337–357.">[9]</a></sup></p>
+    <ul class="mechanism-list-spaced">
+      <li><strong>Credit supply tightens: </strong>fewer financial institutions willing to lend, higher risk-control thresholds;</li>
+      <li><strong>Profit expectations fall: </strong>firms expect to earn less next period than this one, so borrowing to expand doesn't pay;</li>
+      <li><strong>Effective demand is insufficient: </strong>households prefer saving, fewer buyers are in the market, and firms lack any incentive to expand.</li>
+    </ul>
+
+    <figure class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑤ Why is everyone saving while firms won't borrow?</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 275" role="img" aria-label="A comic on how households' expected income and health and retirement security drive their willingness to spend, plus the three reasons firms struggle to finance">
+          <rect x="14" y="14" width="405" height="247" rx="14" fill="#edf4ff" stroke="#245cab" stroke-width="2"/>
+          <text x="216" y="40" text-anchor="middle" font-size="15" font-weight="800" fill="#10243c">Spending hinges on expectations for "tomorrow"</text>
+
+          <rect x="30" y="54" width="373" height="88" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+          <circle cx="68" cy="96" r="18" fill="#fde68a" stroke="#065f46" stroke-width="2"/>
+          <circle cx="62" cy="92" r="2.2" fill="#065f46"/><circle cx="74" cy="92" r="2.2" fill="#065f46"/>
+          <path d="M60 100 Q68 109 76 100" stroke="#065f46" stroke-width="2.2" fill="none"/>
+          <path d="M88 86 L102 74 M92 92 L106 86" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="242" y="82" text-anchor="middle" font-size="13.5" font-weight="800" fill="#065f46">More income / care &amp; pension covered</text>
+          <text x="242" y="104" text-anchor="middle" font-size="13" fill="#334155">No anxious saving ➔ spend freely today!</text>
+          <rect x="142" y="114" width="200" height="20" rx="10" fill="#047857"/>
+          <text x="242" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Spending up · cycle runs</text>
+
+          <rect x="30" y="154" width="373" height="92" rx="10" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.6"/>
+          <circle cx="68" cy="198" r="18" fill="#fde68a" stroke="#9f1239" stroke-width="2"/>
+          <path d="M61 195 L66 197 M75 195 L70 197" stroke="#9f1239" stroke-width="2"/>
+          <path d="M61 206 Q68 200 75 206" stroke="#9f1239" stroke-width="2" fill="none"/>
+          <rect x="92" y="186" width="22" height="24" rx="4" fill="#245cab"/>
+          <text x="103" y="202" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">$</text>
+          <text x="246" y="182" text-anchor="middle" font-size="13.5" font-weight="800" fill="#9f1239">Worry: income shrinks, life unstable</text>
+          <text x="246" y="204" text-anchor="middle" font-size="13" fill="#334155">Fear no safety net ➔ clutch wallets, save</text>
+          <rect x="146" y="216" width="200" height="20" rx="10" fill="#be123c"/>
+          <text x="246" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Saving up · demand down</text>
+
+          <rect x="438" y="14" width="408" height="247" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+          <text x="642" y="40" text-anchor="middle" font-size="15" font-weight="800" fill="#92400e">Three brakes on firm financing &amp; expansion</text>
+
+          <rect x="454" y="54" width="376" height="58" rx="10" fill="#ffffff" stroke="#fbbf24" stroke-width="1.6"/>
+          <text x="484" y="90" text-anchor="middle" font-size="24">🏦</text>
+          <text x="665" y="78" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a">① Fewer lenders (credit tightening)</text>
+          <text x="665" y="99" text-anchor="middle" font-size="13" fill="#475569">Bank risk controls tighten; credit supply shrinks</text>
+
+          <rect x="454" y="122" width="376" height="58" rx="10" fill="#ffffff" stroke="#fbbf24" stroke-width="1.6"/>
+          <text x="484" y="158" text-anchor="middle" font-size="24">📉</text>
+          <text x="665" y="146" text-anchor="middle" font-size="13.5" font-weight="800" fill="#b45309">② Profits expected to fall (earn less)</text>
+          <text x="665" y="167" text-anchor="middle" font-size="13" fill="#475569">Returns won't beat interest; firms deleverage</text>
+
+          <rect x="454" y="190" width="376" height="58" rx="10" fill="#ffffff" stroke="#fbbf24" stroke-width="1.6"/>
+          <text x="484" y="226" text-anchor="middle" font-size="24">🛒</text>
+          <text x="665" y="214" text-anchor="middle" font-size="13.5" font-weight="800" fill="#be123c">③ Effective demand falls (fewer buyers)</text>
+          <text x="665" y="235" text-anchor="middle" font-size="13" fill="#475569">Households save, not spend; orders dry up</text>
+        </svg>
+      </div>
+      <figcaption>Core logic: weak saving and weak credit are mutually reinforcing, forming a feedback loop: "expectations weaken ➔ households save and demand falls ➔ firms stop borrowing to expand".<sup class="cite"><a id="cite-7-2" href="#ref-7" title="IMF (2025-12-12). Reforms to Reduce China’s High Household Savings.">[7]</a><a id="cite-8-3" href="#ref-8" title="IMF (2026-02-18). 2025 Article IV Consultation with China.">[8]</a><a id="cite-9-2" href="#ref-9" title="Fisher, I. (1933). The Debt-Deflation Theory of Great Depressions. Econometrica, 1(4), 337–357.">[9]</a></sup></figcaption>
+    </figure>
+
+    <div class="grid2">
+      <div class="tile blue"><strong>Supply-side constraints</strong><small>bank capital, liquidity, risk appetite, collateral and credit rationing shape whether a firm can borrow.</small></div>
+      <div class="tile red"><strong>Demand-side constraints</strong><small>future orders, expected profits, balance sheets and existing debt determine whether a firm wants to borrow.</small></div>
+    </div>
+  </section>
+
+  <section class="section" id="vc">
+    <div class="num">03 · Risk Sharing</div>
+    <h2>The essence of venture capital (VC): bearing uncertainty, not promising principal protection</h2>
+    <p>Bank lending and venture capital (VC) rest on entirely different logic: a bank's loan returns come mainly from fixed interest, so it is risk-averse; whereas <strong>a VC's equity returns depend on the future growth value of the companies it backs</strong>. For a VC fund, the vast majority of early-stage projects will in fact fail, but a single high-return super winner is enough to make up for many failed investments and deliver an ultimate profit<sup class="cite"><a id="cite-11-1" href="#ref-11" title="Cochrane, J. H. (2001). The Risk and Return of Venture Capital. NBER Working Paper 8066; journal version published in Journal of Financial Economics, 75(1), 3–52 (2005).">[11]</a></sup>.</p>
+
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">Logic comparison · Bank loan returns vs. VC equity returns</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 245" role="img" aria-label="A bank's loan returns come from fixed interest; a VC's equity returns depend on a company's future value, with a few super winners covering many failures">
+          <rect x="20" y="14" width="820" height="96" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+          <rect x="40" y="30" width="175" height="64" rx="10" fill="#1e3a8a"/>
+          <text x="127" y="58" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">🏦 Loan returns</text>
+          <text x="127" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#bfdbfe">Core: fixed interest</text>
+
+          <text x="242" y="68" text-anchor="middle" font-size="22" font-weight="800" fill="#2563eb">➔</text>
+
+          <rect x="268" y="28" width="552" height="68" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+          <text x="288" y="54" font-size="14" font-weight="800" fill="#1e3a8a">Capped ceiling (3%–5% spread), no floor (default = 100% loss)</text>
+          <text x="288" y="78" font-size="13" fill="#475569">So banks are inherently risk-averse: they want near-certainty and collateral.</text>
+
+          <rect x="20" y="128" width="820" height="104" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <rect x="40" y="144" width="175" height="72" rx="10" fill="#065f46"/>
+          <text x="127" y="174" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">🚀 VC returns</text>
+          <text x="127" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#a7f3d0">Core: company value</text>
+
+          <text x="242" y="186" text-anchor="middle" font-size="22" font-weight="800" fill="#047857">➔</text>
+
+          <rect x="268" y="142" width="552" height="76" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+          <text x="288" y="168" font-size="14" font-weight="800" fill="#065f46">Floor capped (lose principal at most), unicorn upside 10–100x</text>
+          <text x="288" y="191" font-size="13" fill="#334155">Most VC projects fail; <tspan font-weight="700">one big winner pays for all, with profit</tspan>.</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑥ The power-law rule of venture capital: nine out of ten investments die, one returns a hundredfold</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 220" role="img" aria-label="A VC invests in 10 companies; 9 fail and go to zero, while 1 unicorn returns a hundredfold, covering all losses and sharing the risk">
+          <rect x="12" y="12" width="836" height="196" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+          <text x="430" y="38" text-anchor="middle" font-size="14.5" font-weight="800" fill="#0f172a">1M per company (10M total): how real VCs live with high failure rates</text>
+
+          <g transform="translate(28, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18">🪦</text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">No.01</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">Zero</text></g>
+          <g transform="translate(90, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18"></text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">No.02</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">Zero</text></g>
+          <g transform="translate(152, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18"></text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">No.03</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">Zero</text></g>
+          <g transform="translate(214, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18"></text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">04~08</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">All 0</text></g>
+          <g transform="translate(276, 56)"><rect x="0" y="0" width="54" height="74" rx="8" fill="#ffe4e6" stroke="#fda4af"/><text x="27" y="28" text-anchor="middle" font-size="18"></text><text x="27" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239">No.09</text><text x="27" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">Zero</text></g>
+
+          <text x="352" y="100" text-anchor="middle" font-size="24" font-weight="800" fill="#64748b">+</text>
+
+          <g transform="translate(375, 50)">
+            <rect x="0" y="0" width="190" height="86" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+            <text x="34" y="52" text-anchor="middle" font-size="34">🚀</text>
+            <text x="122" y="34" text-anchor="middle" font-size="14" font-weight="800" fill="#065f46">No.10 · Unicorn</text>
+            <text x="122" y="55" text-anchor="middle" font-size="15" font-weight="800" fill="#047857">100× return!</text>
+            <text x="122" y="74" text-anchor="middle" font-size="13" fill="#047857">1 deal pays 100M</text>
+          </g>
+
+          <text x="588" y="100" text-anchor="middle" font-size="24" font-weight="800" fill="#64748b">=</text>
+
+          <g transform="translate(610, 50)">
+            <rect x="0" y="0" width="220" height="86" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+            <text x="110" y="32" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">Total gross return: 10.0×</text>
+            <text x="110" y="54" text-anchor="middle" font-size="13" fill="#334155">One win easily covers nine losses</text>
+            <text x="110" y="73" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">The other 9 founders exit clean</text>
+          </g>
+
+          <rect x="28" y="150" width="802" height="42" rx="8" fill="#e2e8f0"/>
+          <text x="429" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Core logic: equity means "sharing uncertainty" — absent fraud, the portfolio absorbs losses, not the founder's home.</text>
+        </svg>
+      </div>
+    </div>
+
+    <h3>A switch at the source of funds: why has VC style changed?</h3>
+    <div class="tablewrap">
+      <table role="table">
+        <thead role="rowgroup">
+          <tr role="row"><th scope="col">Dimension</th><th scope="col">🚀 2012–2019 golden era (USD-fund dominated)</th><th scope="col">🔒 Recent landscape (state capital &amp; guidance funds dominate)</th></tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr role="row"><td role="cell" data-label="Dimension"><b>Source of LPs</b></td><td role="cell" data-label="🚀 2012–2019 golden era (USD-fund dominated)">Overseas university endowments, pensions, family offices (long-horizon patient capital)</td><td role="cell" data-label="🔒 Recent landscape (state capital &amp; guidance funds dominate)">Local state-owned capital platforms and government guidance funds — the backbone of RMB funds</td></tr>
+          <tr role="row"><td role="cell" data-label="Dimension"><b>Evaluation and accountability logic</b></td><td role="cell" data-label="🚀 2012–2019 golden era (USD-fund dominated)">Judged on the whole fund portfolio; tolerates a large share of early bets going to zero</td><td role="cell" data-label="🔒 Recent landscape (state capital &amp; guidance funds dominate)">Bound by the iron rule of preserving and growing state assets and preventing their loss; heavy audit and accountability pressure</td></tr>
+          <tr role="row"><td role="cell" data-label="Dimension"><b>Exit channels and terms</b></td><td role="cell" data-label="🚀 2012–2019 golden era (USD-fund dominated)">Smooth US/HK IPOs via VIE structures; personal unlimited buybacks rarely demanded</td><td role="cell" data-label="🔒 Recent landscape (state capital &amp; guidance funds dominate)">Domestic and overseas IPO pace tightened; founder personal joint-liability buyback clauses now standard</td></tr>
+          <tr role="row"><td role="cell" data-label="Dimension"><b>Ecosystem outcome</b></td><td role="cell" data-label="🚀 2012–2019 golden era (USD-fund dominated)">Incubated giants like Meituan, Didi and ByteDance; failures stopped at company bankruptcy</td><td role="cell" data-label="🔒 Recent landscape (state capital &amp; guidance funds dominate)">Equity degraded into "equity in name, debt in substance"; business failure turns directly into the founder's personal debt for life</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>What exactly is a buyback clause? One comic on the difference between "starting over" and "debt for life"</h3>
+    <p>Valuation adjustments, buyback rights, liquidation preferences and personal guarantees are different things. Normal equity investment can include protective clauses; but once a <strong>founder's personal joint-liability buyback</strong> is signed, the equity investment becomes debt bearing <sup class="cite"><a id="cite-14-1" href="#ref-14" title="Supreme People's Court (2019). 《全国法院民商事审判工作会议纪要》（法〔2019〕254号）. (Minutes of the National Court Work Conference on Civil and Commercial Trials, Fa [2019] No. 254.)">[14]</a></sup>8%–12% annual interest:</p>
+
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑦ After a startup fails, whether or not there is a "personal joint-liability buyback" makes all the difference</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 315" role="img" aria-label="Case A, normal equity investment: after failure, personal debt is zero, shows muscle, starts over, rocket launches; Case B, after signing a personal joint-liability buyback, the buyback is triggered and becomes debt for life, destitute and adrift">
+          <rect x="18" y="14" width="402" height="236" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2.2"/>
+          <text x="219" y="40" text-anchor="middle" font-size="15" font-weight="800" fill="#065f46">Case A: normal equity (limited liability)</text>
+          <line x1="34" y1="52" x2="404" y2="52" stroke="#a7f3d0"/>
+
+          <g transform="translate(36, 66)">
+            <circle cx="48" cy="24" r="17" fill="#fde68a" stroke="#065f46" stroke-width="2"/>
+            <path d="M32 18 Q48 4 64 18" fill="#1e293b"/>
+            <circle cx="42" cy="22" r="2" fill="#065f46"/><circle cx="54" cy="22" r="2" fill="#065f46"/>
+            <path d="M41 30 Q48 36 55 30" stroke="#065f46" stroke-width="2.2" fill="none"/>
+            <path d="M26 52 Q12 46 16 32 Q24 30 30 44" fill="#fde68a" stroke="#065f46" stroke-width="2"/>
+            <path d="M70 52 Q84 46 80 32 Q72 30 66 44" fill="#fde68a" stroke="#065f46" stroke-width="2"/>
+            <rect x="28" y="44" width="40" height="44" rx="8" fill="#047857"/>
+            <text x="48" y="70" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">Go!</text>
+            <text x="96" y="42" font-size="26">🚀</text>
+          </g>
+
+          <text x="275" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#065f46">Rocket #1 blew up? Debt: 0!</text>
+          <text x="275" y="106" text-anchor="middle" font-size="13" fill="#334155">Company liquidated; family safe</text>
+          <text x="275" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="#047857">Start over ➔ 4th launch reaches orbit!</text>
+
+          <rect x="34" y="168" width="370" height="66" rx="8" fill="#d1fae5"/>
+          <text x="219" y="192" text-anchor="middle" font-size="13" font-weight="800" fill="#064e3b">Institutional firewall:</text>
+          <text x="219" y="213" text-anchor="middle" font-size="13" fill="#065f46">"Fail once, not for life" is what breeds giants</text>
+
+          <rect x="440" y="14" width="402" height="236" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="2.2"/>
+          <text x="641" y="40" text-anchor="middle" font-size="15" font-weight="800" fill="#9f1239">Case B: signed a "personal joint-liability buyback"</text>
+          <line x1="456" y1="52" x2="826" y2="52" stroke="#fecdd3"/>
+
+          <g transform="translate(458, 66)">
+            <circle cx="44" cy="26" r="17" fill="#e2e8f0" stroke="#9f1239" stroke-width="2"/>
+            <path d="M27 20 L34 10 L42 16 L50 8 L58 18" stroke="#475569" stroke-width="2" fill="none"/>
+            <path d="M37 24 L41 26 M51 24 L47 26" stroke="#9f1239" stroke-width="2"/>
+            <path d="M38 35 Q44 29 50 35" stroke="#9f1239" stroke-width="2" fill="none"/>
+            <rect x="28" y="46" width="32" height="42" rx="6" fill="#94a3b8"/>
+            <line x1="60" y1="82" x2="82" y2="82" stroke="#1e293b" stroke-width="3"/>
+            <circle cx="102" cy="78" r="23" fill="#1e293b"/>
+            <text x="102" y="82" text-anchor="middle" font-size="13" font-weight="800" fill="#fbbf24">DEBT</text>
+          </g>
+
+          <text x="698" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#9f1239">No IPO in time = buyback triggered!</text>
+          <text x="698" y="106" text-anchor="middle" font-size="13" fill="#334155">Founder pays principal + interest personally</text>
+          <text x="698" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="#be123c">Home sold, blacklisted</text>
+
+          <rect x="456" y="168" width="370" height="66" rx="8" fill="#ffe4e6"/>
+          <text x="641" y="192" text-anchor="middle" font-size="13" font-weight="800" fill="#881337">Firewall breached, consequences:</text>
+          <text x="641" y="213" text-anchor="middle" font-size="13" fill="#9f1239">One failure wipes you out; no comeback ever</text>
+
+          <rect x="18" y="262" width="824" height="44" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+          <text x="430" y="289" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e3a8a">
+            Takeaway: Case A is likelier to breed great companies — high-risk deep innovation never succeeds on the first try!
+          </text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="viz">
+      <span class="tag">Real industry statistics · two different denominators compared</span>
+      <h3>State capital participation in China's primary market (2024)</h3>
+      <div class="brow">
+        <span class="funding-share-label">Fundraising by state-owned managers</span>
+        <div class="bartrack"><div class="bar orangebar state-manager-share"><span class="bar-value">70.0%</span></div></div>
+        <div class="barlabel">70.0% of total new RMB funds raised (first three quarters of 2024)</div>
+      </div>
+      <div class="brow">
+        <span class="funding-share-label">State LP capital commitments</span>
+        <div class="bartrack"><div class="bar orangebar state-lp-share"><span class="bar-value">81.2%</span></div></div>
+        <div class="barlabel">81.2% of LP commitments covered by the statistics (first half of 2024)</div>
+      </div>
+      <details class="figure-note"><summary>Definitions and sources</summary><div>Source: public disclosure by Zero2IPO's Ni Zhengdong (2024-12). Note that the two statistics differ in period and denominator (the former over total RMB funds; the latter over LP commitments covered by the statistics) and cannot be added together.<sup class="cite"><a id="cite-13-1" href="#ref-13" title="Ni Zhengdong of Zero2IPO (2024-12-10). 《一级市场亟需更好的流动性》 (The Primary Market Urgently Needs Better Liquidity) (Sina Finance report).">[13]</a></sup></div></details>
+    </div>
+
+    <figure class="viz">
+      <span class="tag">Evaluation-mechanism comparison · horizon shapes risk appetite</span>
+      <h3>Short-term single-deal evaluation vs. long-horizon portfolio evaluation</h3>
+      <div class="assessment-chart">
+        <div>
+          <div class="assessment-labels">
+            <span class="short-term-label">Short-term / single-deal evaluation (3–5 years, fears any single loss)</span>
+            <span class="short-term-label">Tolerance for early trial and error: very low (~10%)</span>
+          </div>
+          <div class="bartrack assessment-track">
+            <div class="short-term-tolerance"></div>
+            <div class="bar-value short-term-remainder" aria-hidden="true">90%</div>
+          </div>
+          <div class="barlabel">Trial and error</div>
+          <div class="barlabel">90% of effort on capital preservation, buyback clauses, and late-stage deals near IPO</div>
+        </div>
+        <div>
+          <div class="assessment-labels">
+            <span class="long-term-label">Long-horizon / portfolio evaluation (10–20 years, patient capital)</span>
+            <span class="long-term-label">Tolerance for early trial and error: high (trial and error allowed within the portfolio)</span>
+          </div>
+          <div class="bartrack assessment-track">
+            <div class="bar-value long-term-tolerance" aria-hidden="true">70%+</div>
+            <div class="long-term-remainder"></div>
+          </div>
+          <div class="barlabel">70%+ goes to seed and early-stage hard-tech; judged on the whole book, not single deals</div>
+          <div class="barlabel">Late-stage allocation</div>
+        </div>
+      </div>
+      <figcaption>In 2024 and 2025, the General Office of the State Council's VC and government investment fund policies explicitly required long-horizon, whole-fund-life-cycle portfolio evaluation mechanisms.<sup class="cite"><a id="cite-23-1" href="#ref-23" title="General Office of the State Council (2024). 《促进创业投资高质量发展的若干政策措施》（国办发〔2024〕31号）. (Policy Measures for High-Quality Development of Venture Capital, Guo Ban Fa [2024] No. 31.)">[23]</a><a id="cite-24-1" href="#ref-24" title="General Office of the State Council (2025). 《关于促进政府投资基金高质量发展的指导意见》. (Guiding Opinions on High-Quality Development of Government Investment Funds.)">[24]</a></sup></figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="exit">
+    <div class="num">04 · Exits &amp; Restructuring</div>
+    <h2>Why do bankruptcy protection and M&amp;A exits matter so much for startups?</h2>
+    <p><strong>Why do corporate bankruptcy reorganization and personal debt discharge matter so much?</strong> Because real tech innovation is one survives out of ten attempts. Only if the system can absorb startup failure — letting honest failed founders legally lay down the burden and start again — will the smartest talent dare to pursue deep innovation. A commercial society is like a living organism with a metabolism: only when the circulation of "blood-making, absorption and waste removal" keeps running dynamically does the whole economy stay alive<sup class="cite"><a id="cite-19-1" href="#ref-19" title="AFSA. Consequences of bankruptcy.">[19]</a><a id="cite-21-1" href="#ref-21" title="Shenzhen Municipal People's Congress Standing Committee (2020). 《深圳经济特区个人破产条例》. (Shenzhen Special Economic Zone Personal Bankruptcy Regulation.)">[21]</a></sup>.</p>
+
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑧ A market economy is an organism with a "metabolism": it stays alive only by constantly renewing itself</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 235" role="img" aria-label="The blood-making system feeds nutrients to cells, the absorption-and-merger system lets small cells combine into strong arms, and the waste-removal system flushes out dead tissue and metabolic waste">
+          <rect x="16" y="14" width="252" height="162" rx="14" fill="#edf4ff" stroke="#245cab" stroke-width="2"/>
+          <circle cx="72" cy="76" r="24" fill="#bfdbfe" stroke="#245cab" stroke-width="2.5"/>
+          <circle cx="72" cy="76" r="9" fill="#245cab"/>
+          <path d="M42 42 L56 56" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="58" cy="58" r="3.5" fill="#f59e0b"/>
+          <text x="178" y="48" text-anchor="middle" font-size="15" font-weight="800" fill="#10243c">① Blood-making</text>
+          <text x="178" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#245cab">Feeds new cells nutrients</text>
+          <text x="178" y="92" text-anchor="middle" font-size="13" fill="#334155">Credit &amp; VC channel funds</text>
+          <text x="178" y="110" text-anchor="middle" font-size="13" fill="#334155">to startups, fueling growth</text>
+          <rect x="32" y="132" width="220" height="30" rx="8" fill="#dbeafe"/>
+          <text x="142" y="151" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">Nutrients abundant · cells divide</text>
+
+          <text x="286" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#64748b">➔</text>
+
+          <rect x="304" y="14" width="252" height="162" rx="14" fill="#eaf8f5" stroke="#087e72" stroke-width="2"/>
+          <text x="364" y="86" text-anchor="middle" font-size="40">💪</text>
+          <text x="470" y="48" text-anchor="middle" font-size="15" font-weight="800" fill="#064e3b">② Merging &amp; fusion</text>
+          <text x="470" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#087e72">Cells grow strong arms</text>
+          <text x="470" y="92" text-anchor="middle" font-size="13" fill="#334155">Big firms absorb teams</text>
+          <text x="470" y="110" text-anchor="middle" font-size="13" fill="#334155">Tech merged, monetized</text>
+          <rect x="320" y="132" width="220" height="30" rx="8" fill="#d1fae5"/>
+          <text x="430" y="151" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">Winners merge in, body stronger</text>
+
+          <text x="574" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#64748b">➔</text>
+
+          <rect x="592" y="14" width="252" height="162" rx="14" fill="#fff6e8" stroke="#9b5d10" stroke-width="2"/>
+          <text x="650" y="86" text-anchor="middle" font-size="38">♻️</text>
+          <text x="758" y="48" text-anchor="middle" font-size="15" font-weight="800" fill="#78350f">③ Waste removal</text>
+          <text x="758" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="var(--green)">Waste flushed out in time</text>
+          <text x="758" y="92" text-anchor="middle" font-size="13" fill="#334155">Zombies wound up by law</text>
+          <text x="758" y="110" text-anchor="middle" font-size="13" fill="#334155">Land, credit, talent freed</text>
+          <rect x="608" y="132" width="220" height="30" rx="8" fill="#fef3c7"/>
+          <text x="718" y="151" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">Toxins out · body travels light</text>
+
+          <rect x="16" y="188" width="828" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+          <text x="430" y="212" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">
+            Organism rule: eat without excreting (lend without clearing) and waste piles up as toxins, dragging the whole business down!
+          </text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="viz">
+      <span class="tag">Actual statistics · China's equity investment market, 2024</span>
+      <h3>Structure of China's equity investment exits in 2024: IPOs account for 36.1% of exit cases</h3>
+      <div class="grid2">
+        <div><small>Total exit cases</small><span class="metric">3,696</span></div>
+        <div><small>IPO exits of portfolio companies</small><span class="metric">1,333</span></div>
+      </div>
+      <div class="exit-composition">
+        <div class="bar-value ipo-exit-share" aria-hidden="true">36.1%</div>
+        <div class="bar-value other-exit-share" aria-hidden="true">63.9%</div>
+      </div>
+      <div class="barlabel">IPO cases 36.1%</div>
+      <div class="barlabel">Other exits (M&amp;A/share transfers/buybacks etc., 2,363 cases) 63.9%</div>
+      <details class="figure-note"><summary>Data basis</summary><div>Source: Zero2IPO Research, 2024 equity investment market data digest (covering VC/PE, counted by number of exit cases, not by capital recovered).<sup class="cite"><a id="cite-12-1" href="#ref-12" title="Zero2IPO Research (2025-01-22). 《冬日将尽，期待春归：2024年股权投资数据精华版》 (Winter Ending, Spring Awaited: 2024 Equity Investment Data Highlights) (republished by Sina Finance).">[12]</a></sup></div></details>
+    </div>
+
+    <div class="note">
+      Key institutional difference: compared with China, <strong>the US and Australia are institutionally more tolerant of business failure, with more mature M&amp;A and bankruptcy exit mechanisms</strong>—big firms routinely acquire small teams to absorb their technology, while well-established personal bankruptcy discharge lets "honest but unfortunate" founders legally shed the burden and start again.
+    </div>
+
+    <div class="grid3">
+      <div class="tile green">
+        <strong>🇺🇸 US: high tolerance + M&amp;A-driven exits</strong>
+        <ul class="exit-comparison-list">
+          <li><strong>Exit mechanism: </strong>PitchBook/NVCA data show most exits happen through corporate M&A; big firms acquiring startup teams is the norm<sup class="cite"><a id="cite-15-1" href="#ref-15" title="PitchBook &amp; NVCA. Venture Monitor (report portal).">[15]</a></sup>;</li>
+          <li><strong>Tolerance of failure: </strong>a mature personal bankruptcy discharge system treats failure as a badge of experience and encourages repeated, serial entrepreneurship.</li>
+        </ul>
+      </div>
+      <div class="tile green">
+        <strong>🇦🇺 Australia: three-years-and-one-day reset + going global</strong>
+        <ul class="exit-comparison-list">
+          <li><strong>Exit mechanism: </strong>a small domestic pond forces extreme capital efficiency (it incubated Canva and Atlassian), with exits mainly via M&amp;A and US or local listings<sup class="cite"><a id="cite-16-1" href="#ref-16" title="Australian Investment Council. Australia Venture &amp; Startup Report 2026.">[16]</a></sup>;</li>
+          <li>Tolerance of failure: under the Bankruptcy Act, the standard bankruptcy period is <strong>three years and one day</strong>, after which unsecured business debts are automatically discharged.</li>
+        </ul>
+      </div>
+      <div class="tile orange">
+        <strong>🇨🇳 China: IPO-heavy tradition · exit gaps now being filled</strong>
+        <ul class="exit-comparison-list">
+          <li><strong>Exit mechanism: </strong>historically over-reliant on IPOs; listed companies fear goodwill impairment, and state shareholders worry that a low-priced acquisition will be questioned as "loss of state assets"<sup class="cite"><a id="cite-12-2" href="#ref-12" title="Zero2IPO Research (2025-01-22). 《冬日将尽，期待春归：2024年股权投资数据精华版》 (Winter Ending, Spring Awaited: 2024 Equity Investment Data Highlights) (republished by Sina Finance).">[12]</a></sup>;</li>
+          <li><strong>Tolerance of failure: </strong>no unified national personal bankruptcy law yet; founders with joint guarantees face long-term pursuit of their debts.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Full comic breakdown: how the US, Australia and China square off on corporate reorganization, personal debt, guarantees and fraud prevention</h3>
+    <div class="comic-panel">
+      <div class="comic-header">
+        <span class="comic-badge">⑨ A comic comparison of the US, Australia and China across four core stages</span>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 0 860 194" role="img" aria-label="US, Australia, China compared: control in corporate reorganization">
+          <rect x="12" y="10" width="836" height="174" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+          <rect x="24" y="22" width="110" height="150" rx="10" fill="#334155"/>
+          <text x="79" y="70" text-anchor="middle" font-size="28">🚢</text>
+          <text x="79" y="102" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">① Reorg</text>
+          <text x="79" y="124" text-anchor="middle" font-size="13" fill="#94a3b8">The ship leaks</text>
+          <text x="79" y="142" text-anchor="middle" font-size="13" fill="#94a3b8">Who steers?</text>
+
+          <rect x="146" y="22" width="224" height="150" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+          <text x="258" y="45" text-anchor="middle" font-size="13.5" font-weight="800" fill="#334155">US: Chapter 11</text>
+          <circle cx="192" cy="88" r="22" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+          <text x="192" y="96" text-anchor="middle" font-size="24">🧑‍✈️</text>
+          <rect x="220" y="62" width="140" height="59" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="290" y="83" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">"Stay, Captain!"</text>
+          <text x="290" y="101" text-anchor="middle" font-size="13" fill="#475569"><tspan x="290" y="100">Debts frozen +</tspan><tspan x="290" y="116"> old crew stays on</tspan></text>
+          <rect x="160" y="126" width="196" height="32" rx="6" fill="#e2e8f0"/>
+          <text x="258" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Cramdown + equity swap</text>
+
+          <rect x="382" y="22" width="224" height="150" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.6"/>
+          <text x="494" y="45" text-anchor="middle" font-size="13.5" font-weight="800" fill="#065f46">Australia: VA</text>
+          <circle cx="428" cy="88" r="22" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+          <text x="428" y="96" text-anchor="middle" font-size="24"></text>
+          <rect x="457" y="64" width="138" height="46" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+          <text x="526" y="83" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">"Directors out!"</text>
+          <text x="526" y="101" text-anchor="middle" font-size="13" fill="#047857">CPA steps in fast</text>
+          <rect x="396" y="126" width="196" height="32" rx="6" fill="#d1fae5"/>
+          <text x="494" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">Restructure or sell in weeks</text>
+
+          <rect x="618" y="22" width="218" height="150" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1.6"/>
+          <text x="727" y="45" text-anchor="middle" font-size="13.5" font-weight="800" fill="#92400e">China: reorganization</text>
+          <circle cx="662" cy="88" r="22" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <text x="662" y="96" text-anchor="middle" font-size="24"></text>
+          <rect x="694" y="64" width="128" height="46" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+          <text x="758" y="83" text-anchor="middle" font-size="13" font-weight="800" fill="#92400e">"Govt + courts"</text>
+          <text x="758" y="101" text-anchor="middle" font-size="13" fill="#b45309">Tax/social slow</text>
+          <rect x="632" y="126" width="190" height="32" rx="6" fill="#fef3c7"/>
+          <text x="727" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">Jobs-first → sham reorg</text>
+        </svg>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 194 860 186" role="img" aria-label="US, Australia, China compared: personal debt discharge">
+          <rect x="12" y="196" width="836" height="178" rx="14" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+          <rect x="24" y="208" width="110" height="154" rx="10" fill="#065f46"/>
+          <text x="79" y="256" text-anchor="middle" font-size="28">⏰</text>
+          <text x="79" y="288" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">② Debt</text>
+          <text x="79" y="310" text-anchor="middle" font-size="13" fill="#a7f3d0">After failing</text>
+          <text x="79" y="328" text-anchor="middle" font-size="13" fill="#a7f3d0">How long owed?</text>
+
+          <rect x="146" y="208" width="224" height="154" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+          <text x="258" y="231" text-anchor="middle" font-size="13.5" font-weight="800" fill="#334155">US: personal bankruptcy</text>
+          <rect x="161" y="246" width="60" height="56" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="191" y="274" text-anchor="middle" font-size="22"></text>
+          <line x1="172" y1="286" x2="210" y2="254" stroke="#e11d48" stroke-width="3"/>
+          <text x="191" y="296" text-anchor="middle" font-size="13" font-weight="800" fill="#475569">Settled</text>
+          <text x="234" y="278" text-anchor="middle" font-size="18" font-weight="800" fill="#475569">➔</text>
+          <rect x="250" y="246" width="104" height="56" rx="8" fill="#e2e8f0"/>
+          <text x="275" y="280" text-anchor="middle" font-size="24"></text>
+          <text x="320" y="272" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">Zeroed</text>
+          <text x="320" y="288" text-anchor="middle" font-size="13" fill="#1d4ed8">Retry</text>
+          <rect x="160" y="314" width="196" height="34" rx="6" fill="#f1f5f9"/>
+          <text x="258" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Basics kept, rest discharged</text>
+
+          <rect x="382" y="208" width="224" height="154" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.6"/>
+          <text x="494" y="231" text-anchor="middle" font-size="13.5" font-weight="800" fill="#065f46">Australia: 3 years, 1 day</text>
+          <rect x="398" y="246" width="66" height="56" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+          <text x="431" y="274" text-anchor="middle" font-size="22"></text>
+          <text x="431" y="296" text-anchor="middle" font-size="13" font-weight="800" fill="#047857">3y+1d</text>
+          <text x="476" y="278" text-anchor="middle" font-size="18" font-weight="800" fill="#047857">➔</text>
+          <rect x="488" y="246" width="104" height="56" rx="8" fill="#d1fae5"/>
+          <text x="513" y="280" text-anchor="middle" font-size="24">🕊️</text>
+          <text x="558" y="272" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">Freed</text>
+          <text x="558" y="288" text-anchor="middle" font-size="13" fill="#047857">To work</text>
+          <rect x="396" y="314" width="196" height="34" rx="6" fill="#ecfdf5"/>
+          <text x="494" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">Term discharge stops idling</text>
+
+          <rect x="618" y="208" width="218" height="154" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1.6"/>
+          <text x="727" y="231" text-anchor="middle" font-size="13.5" font-weight="800" fill="#92400e">China: local pilots</text>
+          <rect x="632" y="246" width="88" height="56" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+          <text x="676" y="274" text-anchor="middle" font-size="22"></text>
+          <text x="676" y="296" text-anchor="middle" font-size="13" font-weight="800" fill="#047857">Pilot cities</text>
+          <rect x="730" y="246" width="92" height="56" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="776" y="274" text-anchor="middle" font-size="22"></text>
+          <text x="776" y="296" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">No law yet</text>
+          <rect x="632" y="314" width="190" height="34" rx="6" fill="#fffbeb"/>
+          <text x="727" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e"><tspan x="727" y="328">Pilots discharge;</tspan><tspan x="727" y="344">most still pursue for life</tspan></text>
+        </svg>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 380 860 186" role="img" aria-label="US, Australia, China compared: personal guarantees">
+          <rect x="12" y="386" width="836" height="174" rx="14" fill="#fffbeb" stroke="#fbbf24" stroke-width="2"/>
+          <rect x="24" y="398" width="110" height="150" rx="10" fill="#92400e"/>
+          <text x="79" y="446" text-anchor="middle" font-size="28">🛡️</text>
+          <text x="79" y="478" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">③ Guarantee</text>
+          <text x="79" y="500" text-anchor="middle" font-size="13" fill="#fde68a">Company fails</text>
+          <text x="79" y="518" text-anchor="middle" font-size="13" fill="#fde68a">Whose debt is it?</text>
+
+          <rect x="146" y="398" width="338" height="150" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.6"/>
+          <text x="315" y="421" text-anchor="middle" font-size="13.5" font-weight="800" fill="#065f46">US &amp; Australia: a "second escape hatch"</text>
+          <rect x="162" y="434" width="84" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="204" y="462" text-anchor="middle" font-size="22"></text>
+          <text x="204" y="484" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">1. Folds</text>
+          <text x="256" y="468" text-anchor="middle" font-size="16" font-weight="800" fill="#047857">➔</text>
+          <rect x="266" y="434" width="94" height="60" rx="8" fill="#ecfdf5" stroke="#10b981"/>
+          <text x="313" y="462" text-anchor="middle" font-size="22"></text>
+          <text x="313" y="484" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">2. Files</text>
+          <text x="370" y="468" text-anchor="middle" font-size="16" font-weight="800" fill="#047857">➔</text>
+          <rect x="380" y="434" width="88" height="60" rx="8" fill="#d1fae5"/>
+          <text x="424" y="462" text-anchor="middle" font-size="22">🔓</text>
+          <text x="424" y="484" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">Discharged</text>
+          <rect x="162" y="504" width="306" height="32" rx="6" fill="#ecfdf5"/>
+          <text x="315" y="524" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">Not automatic — personal bankruptcy can</text>
+
+          <rect x="498" y="398" width="338" height="150" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="1.6"/>
+          <text x="667" y="421" text-anchor="middle" font-size="13.5" font-weight="800" fill="#92400e">China: chained ➔ 2026 reform breaks the ice</text>
+          <rect x="514" y="434" width="128" height="70" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="578" y="462" text-anchor="middle" font-size="22"></text>
+          <text x="578" y="484" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c"><tspan x="578" y="483">Past: guarantee</tspan><tspan x="578" y="499">for life</tspan></text>
+          <text x="656" y="468" text-anchor="middle" font-size="16" font-weight="800" fill="#92400e">➔</text>
+          <rect x="670" y="434" width="150" height="70" rx="8" fill="#fffbeb" stroke="#fbbf24" stroke-width="1.8"/>
+          <text x="745" y="462" text-anchor="middle" font-size="22"></text>
+          <text x="745" y="484" text-anchor="middle" font-size="13" font-weight="800" fill="#92400e"><tspan x="745" y="483">2026 2nd reading:</tspan><tspan x="745" y="499">related debt wiped</tspan></text>
+          <rect x="514" y="509" width="306" height="29" rx="6" fill="#fffbeb"/>
+          <text x="667" y="528" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">Bankruptcy Law draft covers joint debts</text>
+        </svg>
+      </div>
+      <div class="svgwrap">
+        <svg class="comic-svg" viewBox="0 566 860 194" role="img" aria-label="US, Australia, China compared: anti-fraud radar">
+          <rect x="12" y="572" width="836" height="178" rx="14" fill="#fff1f2" stroke="#fda4af" stroke-width="2"/>
+          <rect x="24" y="584" width="110" height="154" rx="10" fill="#9f1239"/>
+          <text x="79" y="632" text-anchor="middle" font-size="28">🔍</text>
+          <text x="79" y="664" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">④ Fraud</text>
+          <text x="79" y="686" text-anchor="middle" font-size="13" fill="#fecdd3">How to stop</text>
+          <text x="79" y="704" text-anchor="middle" font-size="13" fill="#fecdd3">Debt dodging?</text>
+
+          <rect x="146" y="584" width="338" height="154" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+          <text x="315" y="607" text-anchor="middle" font-size="13.5" font-weight="800" fill="#334155">US &amp; Australia: tax X-rays + prison time</text>
+          <rect x="162" y="620" width="96" height="62" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="210" y="648" text-anchor="middle" font-size="22"></text>
+          <text x="210" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">Proxy audit</text>
+          <text x="268" y="655" text-anchor="middle" font-size="16" font-weight="800" fill="#475569">➔</text>
+          <rect x="278" y="620" width="86" height="62" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+          <text x="321" y="648" text-anchor="middle" font-size="22"></text>
+          <text x="321" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#334155">Clawback</text>
+          <text x="374" y="655" text-anchor="middle" font-size="16" font-weight="800" fill="#be123c">➔</text>
+          <rect x="384" y="620" width="84" height="62" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="426" y="648" text-anchor="middle" font-size="22">🚔</text>
+          <text x="426" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">Hide = jail</text>
+          <rect x="162" y="692" width="306" height="34" rx="6" fill="#f1f5f9"/>
+          <text x="315" y="713" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Lying = felony; weeds out deadbeats</text>
+
+          <rect x="498" y="584" width="338" height="154" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.6"/>
+          <text x="667" y="607" text-anchor="middle" font-size="13.5" font-weight="800" fill="#9f1239">China: instant freeze; proxies opaque</text>
+          <rect x="514" y="620" width="136" height="62" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+          <text x="582" y="648" text-anchor="middle" font-size="22"></text>
+          <text x="582" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">Frozen instantly</text>
+          <text x="664" y="655" text-anchor="middle" font-size="15" font-weight="800" fill="#be123c">VS</text>
+          <rect x="678" y="620" width="142" height="62" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="749" y="648" text-anchor="middle" font-size="22"></text>
+          <text x="749" y="670" text-anchor="middle" font-size="13" font-weight="800" fill="#be123c">Sham divorce + cars</text>
+          <rect x="514" y="692" width="306" height="34" rx="6" fill="#fff1f2"/>
+          <text x="667" y="713" text-anchor="middle" font-size="13" font-weight="700" fill="#9f1239"><tspan x="667" y="706">Close nominee and evasion loopholes</tspan><tspan x="667" y="722">before full personal bankruptcy</tspan></text>
+        </svg>
+      </div>
+      <details class="figure-note"><summary>Institutional basis</summary><div>Institutional basis: Chapter 11 of Title 11 of the United States Code<sup class="cite"><a id="cite-17-1" href="#ref-17" title="United States Courts. Chapter 11 – Bankruptcy Basics.">[17]</a><a id="cite-20-1" href="#ref-20" title="United States Courts. Process – Bankruptcy Basics.">[20]</a></sup>, Australia's Corporations Act and Bankruptcy Act<sup class="cite"><a id="cite-18-1" href="#ref-18" title="ASIC. Voluntary administration: A guide for creditors.">[18]</a><a id="cite-19-2" href="#ref-19" title="AFSA. Consequences of bankruptcy.">[19]</a><a id="cite-33-1" href="#ref-33" title="AFSA. End of bankruptcy discharge enquiries.">[33]</a></sup>, plus Shenzhen and Xiamen's local personal bankruptcy regulations and the draft revision to the Enterprise Bankruptcy Law (《企业破产法（修订草案）》)<sup class="cite"><a id="cite-21-2" href="#ref-21" title="Shenzhen Municipal People's Congress Standing Committee (2020). 《深圳经济特区个人破产条例》. (Shenzhen Special Economic Zone Personal Bankruptcy Regulation.)">[21]</a><a id="cite-22-1" href="#ref-22" title="Xiamen Municipal People's Congress Standing Committee (2025). 《厦门经济特区个人破产保护条例》. (Xiamen Special Economic Zone Personal Bankruptcy Protection Regulation.)">[22]</a><a id="cite-27-1" href="#ref-27" title="Xinhua News Agency (2026-08-25). 《企业破产法修订草案提请二次审议》. (Draft Revision to the Enterprise Bankruptcy Law Submitted for Second Review.)">[27]</a></sup>.</div></details>
+    </div>
+
+    <h3>Faster exits aren't always better: sort cases by going-concern value</h3>
+    <div class="grid2">
+      <div class="tile green"><strong>Cash-strapped but viable</strong><small>—provide short-term liquidity support or a reasonable loan extension.</small></div>
+      <div class="tile green"><strong>Viable but overleveraged</strong><small>—restructure the debt, swap debt for equity, or bring in a strategic investor to lighten the load.</small></div>
+      <div class="tile green"><strong>Hard to run alone, assets valuable</strong><small>—push an industry M&amp;A deal or sale of the whole business, mindful of antitrust review.</small></div>
+      <div class="tile red"><strong>Persistently unviable or fraudulent</strong><small>enter bankruptcy liquidation under the law, with fraud liability pursued where necessary to protect fair distribution.</small></div>
+    </div>
+    <p>Orderly loss recognition and distinguishing what still has going-concern value is more reasonable than simply forcing every distressed firm into immediate bankruptcy. Concentrated liquidation can trigger asset fire-sales, unemployment and fresh financial shocks; indefinite delay can entrench inefficiency.<sup class="cite"><a id="cite-5-2" href="#ref-5" title="Caballero, R. J., Hoshi, T. &amp; Kashyap, A. K. (2008). Zombie Lending and Depressed Restructuring in Japan. American Economic Review, 98(5), 1943–1977.">[5]</a><a id="cite-8-4" href="#ref-8" title="IMF (2026-02-18). 2025 Article IV Consultation with China.">[8]</a><a id="cite-9-3" href="#ref-9" title="Fisher, I. (1933). The Debt-Deflation Theory of Great Depressions. Econometrica, 1(4), 337–357.">[9]</a><a id="cite-19-3" href="#ref-19" title="AFSA. Consequences of bankruptcy.">[19]</a><a id="cite-21-3" href="#ref-21" title="Shenzhen Municipal People's Congress Standing Committee (2020). 《深圳经济特区个人破产条例》. (Shenzhen Special Economic Zone Personal Bankruptcy Regulation.)">[21]</a><a id="cite-22-2" href="#ref-22" title="Xiamen Municipal People's Congress Standing Committee (2025). 《厦门经济特区个人破产保护条例》. (Xiamen Special Economic Zone Personal Bankruptcy Protection Regulation.)">[22]</a></sup></p>
+  </section>
+
+  <section class="section" id="policy">
+    <div class="num">05 · Institutional Reform</div>
+    <h2>Which links is China fixing?</h2>
+    <p>Below, enacted laws, local legislation, policy documents and legislative drafts are labeled separately. Policy goals do not equal final implementation outcomes, and local pilot experience does not extrapolate directly to the whole country (based on public progress verifiable as of December 8, 2026).</p>
+
+    <div class="grid2">
+      <div class="tile blue"><span class="tag">Policy document</span><strong>Credit assessment: the innovation score system (创新积分制) 2.0</strong><small>uses innovation-related data such as R&amp;D and patents to support financing assessments; it does not mean patent scores automatically convert into unconditional credit lines.<sup class="cite"><a id="cite-25-1" href="#ref-25" title="General Office of the Ministry of Science and Technology (2025). 《“创新积分制”工作指引（2.0版）（全国试行版）》. (Work Guidelines on the Innovation Score System, Version 2.0, National Trial Edition.)">[25]</a></sup></small></div>
+      <div class="tile green"><span class="tag">Policy document</span><strong>State-owned funds: portfolio and whole-fund-life-cycle evaluation</strong><small>tolerating normal investment risk, rather than judging funds by single projects or single-year gains and losses.<sup class="cite"><a id="cite-23-2" href="#ref-23" title="General Office of the State Council (2024). 《促进创业投资高质量发展的若干政策措施》（国办发〔2024〕31号）. (Policy Measures for High-Quality Development of Venture Capital, Guo Ban Fa [2024] No. 31.)">[23]</a><a id="cite-24-2" href="#ref-24" title="General Office of the State Council (2025). 《关于促进政府投资基金高质量发展的指导意见》. (Guiding Opinions on High-Quality Development of Government Investment Funds.)">[24]</a></sup></small></div>
+      <div class="tile orange"><span class="tag">Policy document</span><strong>M&amp;A: widening capital exit channels</strong><small>the CSRC is promoting market-based M&amp;A and restructuring; this does not mean canceling all VC bet-on clauses or loosening merger review unconditionally.<sup class="cite"><a id="cite-26-1" href="#ref-26" title="China Securities Regulatory Commission (CSRC) (2024). 《关于深化上市公司并购重组市场改革的意见》. (Opinions on Deepening Reform of the Listed-Company M&amp;A Market.)">[26]</a></sup></small></div>
+      <div class="tile red"><span class="tag">Draft legislation</span><strong>Bankruptcy: debt cleanup for connected individuals</strong><small>in August 2026 the draft revision to the Enterprise Bankruptcy Law entered second review, covering debt cleanup for related individuals; it is not yet in force, nor is it equivalent to a unified national personal bankruptcy law.<sup class="cite"><a id="cite-27-2" href="#ref-27" title="Xinhua News Agency (2026-08-25). 《企业破产法修订草案提请二次审议》. (Draft Revision to the Enterprise Bankruptcy Law Submitted for Second Review.)">[27]</a></sup></small></div>
+    </div>
+
+    <h3>Reform timeline</h3>
+    <div class="timeline">
+      <div class="event enacted"><b>2021.03.01 · In force / local</b>Shenzhen Special Economic Zone Personal Bankruptcy Regulation (《深圳经济特区个人破产条例》).<sup class="cite"><a id="cite-21-4" href="#ref-21" title="Shenzhen Municipal People's Congress Standing Committee (2020). 《深圳经济特区个人破产条例》. (Shenzhen Special Economic Zone Personal Bankruptcy Regulation.)">[21]</a></sup></div>
+      <div class="event policy"><b>2024.06 · Policy</b>The General Office of the State Council issued the Policy Measures for High-Quality Development of Venture Capital (《促进创业投资高质量发展的若干政策措施》), the 17 VC measures (创投十七条).<sup class="cite"><a id="cite-23-3" href="#ref-23" title="General Office of the State Council (2024). 《促进创业投资高质量发展的若干政策措施》（国办发〔2024〕31号）. (Policy Measures for High-Quality Development of Venture Capital, Guo Ban Fa [2024] No. 31.)">[23]</a></sup></div>
+      <div class="event policy"><b>2024.08 · Policy</b>The National Financial Regulatory Administration (NFRA) issued the Notice on Due-Diligence Exemption for Inclusive Credit Lending.<sup class="cite"><a id="cite-10-2" href="#ref-10" title="National Financial Regulatory Administration (NFRA) (2024). 《关于普惠信贷尽职免责工作的通知》（金规〔2024〕11号）. (Notice on Due-Diligence Exemption for Inclusive Credit Lending, NFRA Regulation [2024] No. 11.)">[10]</a></sup></div>
+      <div class="event policy"><b>2024.09 · Policy</b>The CSRC issued the Opinions on Deepening Reform of the Listed-Company M&amp;A Market (《关于深化上市公司并购重组市场改革的意见》), the six M&amp;A measures (并购六条).<sup class="cite"><a id="cite-26-2" href="#ref-26" title="China Securities Regulatory Commission (CSRC) (2024). 《关于深化上市公司并购重组市场改革的意见》. (Opinions on Deepening Reform of the Listed-Company M&amp;A Market.)">[26]</a></sup></div>
+      <div class="event policy"><b>2025.01 · Policy</b>The General Office of the State Council issued the Guiding Opinions on High-Quality Development of Government Investment Funds (《关于促进政府投资基金高质量发展的指导意见》).<sup class="cite"><a id="cite-24-3" href="#ref-24" title="General Office of the State Council (2025). 《关于促进政府投资基金高质量发展的指导意见》. (Guiding Opinions on High-Quality Development of Government Investment Funds.)">[24]</a></sup></div>
+      <div class="event enacted"><b>2025.05.20 · In force / national</b>The Private Economy Promotion Law (《中华人民共和国民营经济促进法》) formally took effect (passed April 30).<sup class="cite"><a id="cite-28-1" href="#ref-28" title="中华人民共和国民营经济促进法 (Private Economy Promotion Law) (2025). Full text reposted by the National Bureau of Statistics.">[28]</a></sup></div>
+      <div class="event policy"><b>2025.09 · Legislation &amp; policy</b>The draft revision to the Enterprise Bankruptcy Law was reviewed for the first time; the Ministry of Human Resources and Social Security released a policy interpretation of the Compliance Guidelines on Non-Compete Clauses for Enterprises (《企业实施竞业限制合规指引》).<sup class="cite"><a id="cite-27-3" href="#ref-27" title="Xinhua News Agency (2026-08-25). 《企业破产法修订草案提请二次审议》. (Draft Revision to the Enterprise Bankruptcy Law Submitted for Second Review.)">[27]</a><a id="cite-29-1" href="#ref-29" title="Ministry of Human Resources and Social Security (2025). 企业实施竞业限制合规指引政策解读 (Policy Interpretation of the Compliance Guidelines on Non-Compete Clauses for Enterprises).">[29]</a></sup></div>
+      <div class="event enacted"><b>2025.11.01 · In force / local</b>The Xiamen Special Economic Zone Personal Bankruptcy Protection Regulation (《厦门经济特区个人破产保护条例》) formally took effect (passed August 26).<sup class="cite"><a id="cite-22-3" href="#ref-22" title="Xiamen Municipal People's Congress Standing Committee (2025). 《厦门经济特区个人破产保护条例》. (Xiamen Special Economic Zone Personal Bankruptcy Protection Regulation.)">[22]</a></sup></div>
+      <div class="event process"><b>2025.12.26 · Fund launch</b>The National Venture Capital Guidance Fund (国家创业投资引导基金) launched in Beijing.<sup class="cite"><a id="cite-30-1" href="#ref-30" title="National Development and Reform Commission (2025-12-26). 国家创业投资引导基金启动仪式在京举行 (Launch Ceremony of the National Venture Capital Guidance Fund Held in Beijing).">[30]</a></sup></div>
+      <div class="event process"><b>2026.08.01 · Delegated review</b>Provincial-level market regulators in Liaoning and other provinces began handling review of some simplified concentration-of-undertakings (经营者集中) cases.<sup class="cite"><a id="cite-31-1" href="#ref-31" title="State Administration for Market Regulation (2026). 关于进一步完善经营者集中委托审查制度的公告 (Announcement on Further Improving the Delegated Review System for Concentrations of Undertakings).">[31]</a><a id="cite-32-1" href="#ref-32" title="State Administration for Market Regulation (2026-11-30). 辽宁高效承接东北三省部分经营者集中简易案件审查 (Liaoning Efficiently Takes Over Review of Simplified Concentration-of-Undertakings Cases in the Three Northeastern Provinces).">[32]</a></sup></div>
+      <div class="event process"><b>2026.08.25 · Legislative review</b>The draft revision to the Enterprise Bankruptcy Law was submitted to the Standing Committee of the National People's Congress for second review.<sup class="cite"><a id="cite-27-4" href="#ref-27" title="Xinhua News Agency (2026-08-25). 《企业破产法修订草案提请二次审议》. (Draft Revision to the Enterprise Bankruptcy Law Submitted for Second Review.)">[27]</a></sup></div>
+    </div>
+
+    <h3>Northeast China: a verifiable institutional practice</h3>
+    <p>Since August 2026, Liaoning has been entrusted with antitrust review of some simplified concentration-of-undertakings cases from the three northeastern provinces, and the State Administration for Market Regulation (SAMR) published interim results in November.<sup class="cite"><a id="cite-31-2" href="#ref-31" title="State Administration for Market Regulation (2026). 关于进一步完善经营者集中委托审查制度的公告 (Announcement on Further Improving the Delegated Review System for Concentrations of Undertakings).">[31]</a><a id="cite-32-2" href="#ref-32" title="State Administration for Market Regulation (2026-11-30). 辽宁高效承接东北三省部分经营者集中简易案件审查 (Liaoning Efficiently Takes Over Review of Simplified Concentration-of-Undertakings Cases in the Three Northeastern Provinces).">[32]</a></sup> This shows regional merger review is speeding up closer to home, but a change in the review mechanism does not by itself mean innovation and capital efficiency have improved across the board.</p>
+    <div class="note"><b>How to judge whether the reforms are working?</b> Keep tracking empirical indicators — access to small-business and tech loans, actual full-cycle fund recovery and exit timelines, reorganization success rates, founder restart rates and creditor recovery rates — rather than drawing conclusions from policy announcements alone.</div>
+  </section>
+
+  <section class="section end">
+    <div class="eyebrow">Conclusion · Let capital bear risks that match its returns</div>
+    <h2>A good financial system does not eliminate failure; it manages it.</h2>
+    <p>Let prices reflect risk as much as possible; let financing match firms' cash flows and innovation cycles; let investors and founders share uncertainty fairly; let firms with value get a chance to reorganize; let firms that cannot survive exit in an orderly way; and let honest debtors who qualify start over under the law.</p>
+    <p>A better financial ecosystem depends not only on Credit Allocation, capital markets and the bankruptcy system, but also on aggregate demand, social security, market competition, property-rights protection and macro-financial stability. This is a set of interacting mechanisms, not a single cause that explains everything.</p>
+  </section>
+
+  <section class="section" id="refs">
+    <div class="num">06 · Evidence Index</div>
+    <h2>References and official sources</h2>
+    <ol class="refs">
+      <li id="ref-1"><div class="refcat">[01] Theory</div><div class="rt">McLeay, M., Radia, A. &amp; Thomas, R. (2014). Money creation in the modern economy. Bank of England Quarterly Bulletin.</div><div class="muted">How commercial banks' loans create deposits, repayment destroys deposits, and the constraints involved.</div><a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy" target="_blank" rel="noopener noreferrer">Access the reference / official source ↗</a> <a class="backlink" href="#cite-1-1">↩ Back to text</a></li>
+      <li id="ref-2"><div class="refcat">[02] Theory</div><div class="rt">Hayek, F. A. (1945). The Use of Knowledge in Society. American Economic Review, 35(4), 519–530.</div><div class="muted">Price signals and dispersed information.</div><a href="https://www.jstor.org/stable/1809376" target="_blank" rel="noopener noreferrer">Access the reference / official source ↗</a> <a class="backlink" href="#cite-2-1">↩ Back to text</a></li>
+      <li id="ref-3"><div class="refcat">[03] Theory</div><div class="rt">Stiglitz, J. E. &amp; Weiss, A. (1981). Credit Rationing in Markets with Imperfect Information. American Economic Review, 71(3), 393–410.</div><div class="muted">Information asymmetry and credit rationing.</div><a href="https://ideas.repec.org/a/aea/aecrev/v71y1981i3p393-410.html" target="_blank" rel="noopener noreferrer">Access the reference / official source ↗</a> <a class="backlink" href="#cite-3-1">↩ Back to text</a></li>
+      <li id="ref-4"><div class="refcat">[04] Theory</div><div class="rt">Kornai, J., Maskin, E. &amp; Roland, G. (2003). Understanding the Soft Budget Constraint. Journal of Economic Literature, 41(4), 1095–1136.</div><div class="muted">The soft budget constraint and bailout expectations.</div><a href="https://doi.org/10.1257/002205103771799999" target="_blank" rel="noopener noreferrer">Access the reference / official source ↗</a> <a class="backlink" href="#cite-4-1">↩ Back to text</a></li>
+      <li id="ref-5"><div class="refcat">[05] Empirical</div><div class="rt">Caballero, R. J., Hoshi, T. &amp; Kashyap, A. K. (2008). Zombie Lending and Depressed Restructuring in Japan. American Economic Review, 98(5), 1943–1977.</div><div class="muted">Empirical studies on Japanese zombie credit and suppressed investment by healthy firms.</div><a href="https://www.nber.org/papers/w12129" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-5-2">↩ Back to text</a></li>
+      <li id="ref-6"><div class="refcat">[06] Official</div><div class="rt">Japan's Financial Services Agency (FSA) (2005-05-25). Statement by the Minister for Financial Services.</div><div class="muted">Major banks' nonperforming-loan ratio: 8.4% → 2.9%.</div><a href="https://www.fsa.go.jp/en/announce/state/20050525-1e.html" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-6-1">↩ Back to text</a></li>
+      <li id="ref-7"><div class="refcat">[07] Research</div><div class="rt">IMF (2025-12-12). Reforms to Reduce China’s High Household Savings.</div><div class="muted">Precautionary saving and structural/cyclical factors.</div><a href="https://www.imf.org/en/publications/wp/issues/2025/12/12/reforms-to-reduce-chinas-high-household-savings-572507" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-7-1">↩ Back to text</a></li>
+      <li id="ref-8"><div class="refcat">[08] Official Research</div><div class="rt">IMF (2026-02-18). 2025 Article IV Consultation with China.</div><div class="muted">Domestic demand, property-market adjustment, local debt, and policy recommendations.</div><a href="https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-8-2">↩ Back to text</a></li>
+      <li id="ref-9"><div class="refcat">[09] Theory</div><div class="rt">Fisher, I. (1933). The Debt-Deflation Theory of Great Depressions. Econometrica, 1(4), 337–357.</div><div class="muted">The debt-deflation mechanism.</div><a href="https://doi.org/10.2307/1401100" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-9-1">↩ Back to text</a></li>
+      <li id="ref-10"><div class="refcat">[10] Policy</div><div class="rt">National Financial Regulatory Administration (NFRA) (2024). 《关于普惠信贷尽职免责工作的通知》（金规〔2024〕11号）. (Notice on Due-Diligence Exemption for Inclusive Credit Lending, NFRA Regulation [2024] No. 11.)</div><div class="muted">Rules for due-diligence recognition, exemption, and accountability.</div><a href="https://www.nfra.gov.cn/cn/view/pages/governmentDetail.html?docId=1173314&amp;generaltype=1" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-10-2">↩ Back to text</a></li>
+      <li id="ref-11"><div class="refcat">[11] Empirical</div><div class="rt">Cochrane, J. H. (2001). The Risk and Return of Venture Capital. NBER Working Paper 8066; journal version published in Journal of Financial Economics, 75(1), 3–52 (2005).</div><div class="muted">High uncertainty of VC returns and sample selection bias.</div><a href="https://www.nber.org/papers/w8066" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-11-1">↩ Back to text</a></li>
+      <li id="ref-12"><div class="refcat">[12] Industry Data</div><div class="rt">Zero2IPO Research (2025-01-22). 《冬日将尽，期待春归：2024年股权投资数据精华版》 (Winter Ending, Spring Awaited: 2024 Equity Investment Data Highlights) (republished by Sina Finance).</div><div class="muted">3,696 exits in 2024, including 1,333 exits via IPOs of portfolio companies.</div><a href="https://finance.sina.com.cn/money/smjj/2025-01-22/doc-inefvuvv7571818.shtml" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-12-2">↩ Back to text</a></li>
+      <li id="ref-13"><div class="refcat">[13] Industry Data</div><div class="rt">Ni Zhengdong of Zero2IPO (2024-12-10). 《一级市场亟需更好的流动性》 (The Primary Market Urgently Needs Better Liquidity) (Sina Finance report).</div><div class="muted">Different statistical definitions for state-backed managers' fundraising versus state-backed LP commitments.</div><a href="https://finance.sina.com.cn/jjxw/2024-12-10/doc-incyypap4869957.shtml" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-13-1">↩ Back to text</a></li>
+      <li id="ref-14"><div class="refcat">[14] Judicial</div><div class="rt">Supreme People's Court (2019). 《全国法院民商事审判工作会议纪要》（法〔2019〕254号）. (Minutes of the National Court Work Conference on Civil and Commercial Trials, Fa [2019] No. 254.)</div><div class="muted">Valuation adjustment agreements (bet-on clauses) and conditions for actual performance; should be read with current law and the specific contract.</div><a href="https://www.court.gov.cn/zixun/xiangqing/199691.html" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-14-1">↩ Back to text</a></li>
+      <li id="ref-15"><div class="refcat">[14] Industry Data</div><div class="rt">PitchBook &amp; NVCA. Venture Monitor (report portal).</div><div class="muted">US venture capital exit counts and values; compare by year and category.</div><a href="https://nvca.org/research/pitchbook-nvca-venture-monitor/" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-15-1">↩ Back to text</a></li>
+      <li id="ref-16"><div class="refcat">[16] Industry Data</div><div class="rt">Australian Investment Council. Australia Venture &amp; Startup Report 2026.</div><div class="muted">Australia's venture capital exit market and M&amp;A values.</div><a href="https://investmentcouncil.com.au/site/Insights/Member-Content/venture-startup-report-2026.aspx?WebsiteKey=94048862-5e22-4103-8cf8-84cba7830692" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-16-1">↩ Back to text</a></li>
+      <li id="ref-17"><div class="refcat">[17] Judicial</div><div class="rt">United States Courts. Chapter 11 – Bankruptcy Basics.</div><div class="muted">Automatic stay, DIP financing, plan confirmation.</div><a href="https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-11-bankruptcy-basics" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-17-1">↩ Back to text</a></li>
+      <li id="ref-18"><div class="refcat">[18] Regulation</div><div class="rt">ASIC. Voluntary administration: A guide for creditors.</div><div class="muted">Australia's voluntary administration (VA) and creditor choice.</div><a href="https://www.asic.gov.au/regulatory-resources/insolvency/insolvency-for-creditors/voluntary-administration-a-guide-for-creditors" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-18-1">↩ Back to text</a></li>
+      <li id="ref-19"><div class="refcat">[19] Regulation</div><div class="rt">AFSA. Consequences of bankruptcy.</div><div class="muted">Standard bankruptcy periods, property and income liability, scope of discharge.</div><a href="https://www.afsa.gov.au/i-cant-pay-my-debts/bankruptcy/consequences-bankruptcy" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-19-1">↩ Back to text</a></li>
+      <li id="ref-20"><div class="refcat">[20] Judicial</div><div class="rt">United States Courts. Process – Bankruptcy Basics.</div><div class="muted">Different personal and corporate bankruptcy procedures in the United States.</div><a href="https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/process-bankruptcy-basics" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-20-1">↩ Back to text</a></li>
+      <li id="ref-21"><div class="refcat">[21] Local Legislation</div><div class="rt">Shenzhen Municipal People's Congress Standing Committee (2020). 《深圳经济特区个人破产条例》. (Shenzhen Special Economic Zone Personal Bankruptcy Regulation.)</div><div class="muted">In force from 2021-03-01.</div><a href="https://www.sz.gov.cn/zfgb/2020/gb1179/content/post_8352031.html" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-21-1">↩ Back to text</a></li>
+      <li id="ref-22"><div class="refcat">[22] Local Legislation</div><div class="rt">Xiamen Municipal People's Congress Standing Committee (2025). 《厦门经济特区个人破产保护条例》. (Xiamen Special Economic Zone Personal Bankruptcy Protection Regulation.)</div><div class="muted">In force from 2025-11-01.</div><a href="https://www.xmrd.gov.cn/xwzx/qwfb/202508/t20250827_361860.htm" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-22-2">↩ Back to text</a></li>
+      <li id="ref-23"><div class="refcat">[23] Policy</div><div class="rt">General Office of the State Council (2024). 《促进创业投资高质量发展的若干政策措施》（国办发〔2024〕31号）. (Policy Measures for High-Quality Development of Venture Capital, Guo Ban Fa [2024] No. 31.)</div><div class="muted">Full-chain policy covering fundraising, investment, management, and exits.</div><a href="https://www.mee.gov.cn/zcwj/gwywj/202406/t20240620_1076246.shtml" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-23-1">↩ Back to text</a></li>
+      <li id="ref-24"><div class="refcat">[24] Policy</div><div class="rt">General Office of the State Council (2025). 《关于促进政府投资基金高质量发展的指导意见》. (Guiding Opinions on High-Quality Development of Government Investment Funds.)</div><div class="muted">Whole-fund-life-cycle evaluation and tolerance for normal investment risks.</div><a href="https://app.www.gov.cn/govdata/gov/202501/07/523418/article.html" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-24-1">↩ Back to text</a></li>
+      <li id="ref-25"><div class="refcat">[25] Policy</div><div class="rt">General Office of the Ministry of Science and Technology (2025). 《“创新积分制”工作指引（2.0版）（全国试行版）》. (Work Guidelines on the Innovation Score System, Version 2.0, National Trial Edition.)</div><div class="muted">Innovation data to support corporate financing evaluation.</div><a href="https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2025/202510/t20251029_195079.html" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-25-1">↩ Back to text</a></li>
+      <li id="ref-26"><div class="refcat">[26] Policy</div><div class="rt">China Securities Regulatory Commission (CSRC) (2024). 《关于深化上市公司并购重组市场改革的意见》. (Opinions on Deepening Reform of the Listed-Company M&amp;A Market.)</div><div class="muted">M&amp;A reform and market-oriented direction.</div><a href="https://www.csrc.gov.cn/csrc/c100028/c7508366/content.shtml" target="_blank" rel="noopener noreferrer">Access literature / official sources ↗</a> <a class="backlink" href="#cite-26-1">↩ Back to text</a></li>
+      <li id="ref-27"><div class="refcat">[27] Legislative Update</div><div class="rt">Xinhua News Agency (2026-08-25). 《企业破产法修订草案提请二次审议》. (Draft Revision to the Enterprise Bankruptcy Law Submitted for Second Review.)</div><div class="muted">Second-reading stage; not yet an enacted law.</div><a href="https://www.xinhuanet.com/20260825/9c02cdacfa2947ddad0d19e46b596fd3/c.html" target="_blank" rel="noopener noreferrer">View source / official source ↗</a> <a class="backlink" href="#cite-27-2">↩ Back to text</a></li>
+      <li id="ref-28"><div class="refcat">[28] Law</div><div class="rt">中华人民共和国民营经济促进法 (Private Economy Promotion Law) (2025). Full text reposted by the National Bureau of Statistics.</div><div class="muted">Effective 2025-05-20; fair competition and rights protection.</div><a href="https://www.stats.gov.cn/gk/tjfg/xgfxfg/202506/t20250609_1960123.html" target="_blank" rel="noopener noreferrer">View source / official source ↗</a> <a class="backlink" href="#cite-28-1">↩ Back to text</a></li>
+      <li id="ref-29"><div class="refcat">[29] Policy</div><div class="rt">Ministry of Human Resources and Social Security (2025). 企业实施竞业限制合规指引政策解读 (Policy Interpretation of the Compliance Guidelines on Non-Compete Clauses for Enterprises).</div><div class="muted">Preconditions, scope, and compensation for non-compete restrictions.</div><a href="https://chinajob.mohrss.gov.cn/h5/c/2025-09-26/452707.shtml" target="_blank" rel="noopener noreferrer">View source / official source ↗</a> <a class="backlink" href="#cite-29-1">↩ Back to text</a></li>
+      <li id="ref-30"><div class="refcat">[30] Policy</div><div class="rt">National Development and Reform Commission (2025-12-26). 国家创业投资引导基金启动仪式在京举行 (Launch Ceremony of the National Venture Capital Guidance Fund Held in Beijing).</div><div class="muted">Early-stage fund and patient capital goals.</div><a href="https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251226_1402664.html" target="_blank" rel="noopener noreferrer">View source / official source ↗</a> <a class="backlink" href="#cite-30-1">↩ Back to text</a></li>
+      <li id="ref-31"><div class="refcat">[31] Policy</div><div class="rt">State Administration for Market Regulation (2026). 关于进一步完善经营者集中委托审查制度的公告 (Announcement on Further Improving the Delegated Review System for Concentrations of Undertakings).</div><div class="muted">From 2026-08-01, adds delegated review authorities including Liaoning.</div><a href="https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fldzfes/art/2026/art_3313cec141e54a9a93c39b93ba4621ef.html" target="_blank" rel="noopener noreferrer">View source / official source ↗</a> <a class="backlink" href="#cite-31-1">↩ Back to text</a></li>
+      <li id="ref-32"><div class="refcat">[32] Policy practice</div><div class="rt">State Administration for Market Regulation (2026-11-30). 辽宁高效承接东北三省部分经营者集中简易案件审查 (Liaoning Efficiently Takes Over Review of Simplified Concentration-of-Undertakings Cases in the Three Northeastern Provinces).</div><div class="muted">Regional implementation; not indicative of overall M&amp;A activity or causal effects.</div><a href="https://www.samr.gov.cn/xw/df/art/2026/art_7aada6645dd54205918d3a422bd54bad.html" target="_blank" rel="noopener noreferrer">View source / official source ↗</a> <a class="backlink" href="#cite-32-1">↩ Back to text</a></li>
+      <li id="ref-33"><div class="refcat">[33] Regulation</div><div class="rt">AFSA. End of bankruptcy discharge enquiries.</div><div class="muted">Standard review periods; delays from objections.</div><a href="https://www.afsa.gov.au/currently-bankrupt/bankruptcy-overview/end-bankruptcy-discharge-enquiries" target="_blank" rel="noopener noreferrer">View source / official source ↗</a> <a class="backlink" href="#cite-33-1">↩ Back to text</a></li>
+    </ol>
+    <p class="footnote">Version: 2026-12-08 · This article is popular economics and institutional comparison, not legal or investment advice. Policy and legal status should be based on the issuing authorities' subsequent official documents.</p>
+  </section>
+
+</main>
+</body>
+</html>

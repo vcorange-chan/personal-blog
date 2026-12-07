@@ -8,5 +8,7 @@ lang: zh
 description: "中国融资困局、资金空转与制度改革"
 layout: immersive
 interactiveFile: /uploads/china-money-innovation-zh.html
+translations:
+  en: read/china-money-innovation-en
 draft: false
 ---
