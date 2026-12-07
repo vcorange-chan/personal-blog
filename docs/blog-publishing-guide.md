@@ -59,6 +59,14 @@ layout: immersive
 
 这样页面会使用宽屏沉浸式布局，不会被普通文章窄正文压缩。
 
+#### 完整 HTML 页面（`interactiveFile`）
+
+把完整 `.html` 放到 `public/uploads/`，文章 frontmatter 写 `layout: immersive` 和 `interactiveFile: /uploads/文件名.html`。
+
+- **不含脚本的静态页面**：构建时直接内嵌进文章页的 shadow root，按完整内容高度显示（没有内部滚动条），自带 CSS 与主题互相隔离，`position: sticky` 的导航会吸附在浏览器窗口顶部，`#锚点` 链接可用。`html`/`body`/`:root` 选择器会被改写到内嵌容器上，`:target` 由脚本模拟，`@font-face` 会提到页面级。相对路径会按文件所在位置（`/uploads/`）解析。
+- **含 `<script>`、`<iframe>`、`<link rel=stylesheet>`、`on*` 属性、`<form>`、`javascript:` 链接、`@import` 等的页面**：自动退回原来的沙箱 iframe（`sandbox="allow-scripts allow-popups"`，固定高度 85vh）。构建日志会打印 `[EmbeddedDocument] … using sandboxed iframe (原因)`。
+- 注意：内嵌页面里的 `position: fixed` 元素会相对浏览器窗口定位；`vh`/`@media` 按浏览器窗口计算；不支持 `<link>` 外部样式表，样式请写在 `<style>` 里。
+
 ### 1.3 图片和静态资源
 
 图片、音频、PDF、下载文件等放在：

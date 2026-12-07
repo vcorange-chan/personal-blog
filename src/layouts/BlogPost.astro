@@ -1,6 +1,7 @@
 ---
 import { type CollectionEntry, render } from "astro:content";
 
+import EmbeddedDocument from "@/components/blog/EmbeddedDocument.astro";
 import GiscusComments from "@/components/blog/GiscusComments.astro";
 import Masthead from "@/components/blog/Masthead.astro";
 import StructuredData from "@/components/blog/StructuredData.astro";
@@ -46,13 +47,7 @@ const readingTime: string = remarkPluginFrontmatter.readingTime;
 			>
 				{
 					post.data.interactiveFile && (
-						<iframe
-							src={post.data.interactiveFile}
-							title={title}
-							sandbox="allow-scripts allow-popups"
-							referrerpolicy="no-referrer"
-							class="uploaded-document h-[85vh] w-full border-0"
-						/>
+						<EmbeddedDocument file={post.data.interactiveFile} title={title} />
 					)
 				}
 				<slot />
@@ -81,13 +76,6 @@ const readingTime: string = remarkPluginFrontmatter.readingTime;
 	</button>
 </BaseLayout>
 
-<style>
-	.immersive-post .uploaded-document {
-		width: calc(100vw - 2rem);
-		max-width: none;
-		margin-inline: calc((100% - (100vw - 2rem)) / 2);
-	}
-</style>
 
 <script>
 	const scrollBtn = document.getElementById("to-top-btn") as HTMLButtonElement;

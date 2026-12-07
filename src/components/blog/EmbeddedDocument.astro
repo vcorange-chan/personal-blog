@@ -1,0 +1,150 @@
+---
+/**
+ * Renders an uploaded, script-free HTML page at its full height inside a declarative
+ * shadow root (CSS isolated both ways, sticky elements stick to the browser window).
+ * Pages that need scripts, or contain anything but static content, fall back to a
+ * sandboxed iframe. See src/utils/embedded-document.ts for the exact rules.
+ */
+import fs from "node:fs/promises";
+import path from "node:path";
+import {
+	BODY_CLASS,
+	CANVAS_CLASS,
+	prepareEmbeddedDocument,
+	TARGET_CLASS,
+} from "@/utils/embedded-document";
+
+interface Props {
+	file: string;
+	title: string;
+}
+
+const { file, title } = Astro.props;
+
+const uploadsDir = path.resolve(process.cwd(), "public", "uploads");
+const filePath = path.resolve(process.cwd(), "public", `.${decodeURIComponent(file)}`);
+if (!filePath.startsWith(`${uploadsDir}${path.sep}`)) {
+	throw new Error(`interactiveFile must be inside /uploads/: ${file}`);
+}
+const source = await fs.readFile(filePath, "utf8");
+const embedded = prepareEmbeddedDocument(source, file);
+if (!embedded.ok) {
+	console.warn(`[EmbeddedDocument] ${file}: using sandboxed iframe (${embedded.reason})`);
+}
+
+// Defaults match what a bare browser document would give; :where() keeps specificity at 0
+// so the author's own rules (even `*`) win, as they would against the browser stylesheet.
+const baseCss = `
+:host { all: initial; display: block; overflow-x: clip; }
+:where(.${CANVAS_CLASS}) { display: flow-root; background: #fff; color: #000; }
+:where(.${BODY_CLASS}) { display: block; margin: 8px; }
+`;
+---
+
+{
+	embedded.ok ? (
+		<>
+			{embedded.fontFaceCss && <style is:inline set:html={embedded.fontFaceCss} />}
+			<div class="embedded-document" data-embedded-document data-target-class={TARGET_CLASS}>
+				<template shadowrootmode="open">
+					<style set:html={baseCss + embedded.css} />
+					<div {...embedded.canvasAttrs} class:list={[CANVAS_CLASS, embedded.canvasAttrs.class]}>
+						<div {...embedded.bodyAttrs} class:list={[BODY_CLASS, embedded.bodyAttrs.class]} set:html={embedded.bodyHtml} />
+					</div>
+				</template>
+			</div>
+		</>
+	) : (
+		<iframe
+			src={file}
+			title={title}
+			sandbox="allow-scripts allow-popups"
+			referrerpolicy="no-referrer"
+			class="uploaded-document h-[85vh] w-full border-0"
+		/>
+	)
+}
+
+<style>
+	.embedded-document {
+		display: block;
+		width: 100%;
+	}
+	/* Immersive posts break out of the 808px column, same as the old iframe did. */
+	:global(.immersive-post) .embedded-document,
+	:global(.immersive-post) .uploaded-document {
+		width: calc(100vw - 2rem);
+		max-width: none;
+		margin-inline: calc((100% - (100vw - 2rem)) / 2);
+	}
+</style>
+
+<script>
+	const hosts = () => document.querySelectorAll<HTMLElement>("[data-embedded-document]");
+
+	function findTarget(hash: string): { el: HTMLElement; host: HTMLElement } | null {
+		let id = hash.replace(/^#/, "");
+		try {
+			id = decodeURIComponent(id);
+		} catch {}
+		if (!id) return null;
+		for (const host of hosts()) {
+			const el = host.shadowRoot?.getElementById(id);
+			if (el) return { el, host };
+		}
+		return null;
+	}
+
+	/** Height of sticky/fixed bars pinned to the top of the embedded page. */
+	function stickyOffset(host: HTMLElement): number {
+		let offset = 0;
+		for (const node of host.shadowRoot?.querySelectorAll<HTMLElement>("*") ?? []) {
+			const style = getComputedStyle(node);
+			if (style.position !== "sticky" && style.position !== "fixed") continue;
+			if (style.top === "auto") continue;
+			offset = Math.max(offset, (Number.parseFloat(style.top) || 0) + node.getBoundingClientRect().height);
+		}
+		return offset;
+	}
+
+	function scrollToTarget(hash: string): boolean {
+		const found = findTarget(hash);
+		if (!found) return false;
+		const { el, host } = found;
+		const targetClass = host.dataset.targetClass ?? "embedded-target";
+		for (const h of hosts()) {
+			for (const old of h.shadowRoot?.querySelectorAll(`.${targetClass}`) ?? []) {
+				old.classList.remove(targetClass);
+			}
+		}
+		el.classList.add(targetClass);
+		const top = el.getBoundingClientRect().top + window.scrollY - stickyOffset(host) - 8;
+		window.scrollTo({ top: Math.max(0, top) });
+		return true;
+	}
+
+	// Shadow DOM hides ids from the browser's own fragment navigation, so handle it here.
+	document.addEventListener("click", (event) => {
+		if (event.defaultPrevented || event.button !== 0) return;
+		if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+		const anchor = event
+			.composedPath()
+			.find((n): n is HTMLAnchorElement => n instanceof HTMLAnchorElement);
+		const href = anchor?.getAttribute("href");
+		if (!anchor || !href?.startsWith("#")) return;
+		const root = anchor.getRootNode();
+		if (!(root instanceof ShadowRoot) || !root.host.hasAttribute("data-embedded-document")) return;
+		if (scrollToTarget(href)) {
+			event.preventDefault();
+			history.pushState(null, "", href);
+		}
+	});
+
+	const onHashChange = () => {
+		if (location.hash) scrollToTarget(location.hash);
+	};
+	window.addEventListener("hashchange", onHashChange);
+	window.addEventListener("popstate", onHashChange);
+	if (document.readyState === "complete") onHashChange();
+	else window.addEventListener("load", onHashChange);
+</script>
