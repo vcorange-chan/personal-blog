@@ -65,6 +65,10 @@ layout: immersive
 
 - **不含脚本的静态页面**：构建时直接内嵌进文章页的 shadow root，按完整内容高度显示（没有内部滚动条），自带 CSS 与主题互相隔离，`position: sticky` 的导航会吸附在浏览器窗口顶部，`#锚点` 链接可用。`html`/`body`/`:root` 选择器会被改写到内嵌容器上，`:target` 由脚本模拟，`@font-face` 会提到页面级。相对路径会按文件所在位置（`/uploads/`）解析。
 - **含 `<script>`、`<iframe>`、`<link rel=stylesheet>`、`on*` 属性、`<form>`、`javascript:` 链接、`@import` 等的页面**：自动退回原来的沙箱 iframe（`sandbox="allow-scripts allow-popups"`，固定高度 85vh）。构建日志会打印 `[EmbeddedDocument] … using sandboxed iframe (原因)`。
+- **多语言互链**：在两篇文章的 frontmatter 里互相声明 `translations`（键是目标语言，值是目标文章的 content id），文章页顶部会显示对方语言的链接（如 “English version →” / “中文版 →”）。目标不存在或是草稿时构建会报错。
+- **immersive 文章**不再显示博客自己的标题区（日期、标题、作者），只保留顶部的语言链接和阅读时间；页面 `<title>`、SEO 和结构化数据不变。
+- **阅读时间**：带 `interactiveFile` 的文章按内嵌 HTML 的可见文字在构建时估算（跳过 `<style>`、SVG 和 `<nav>`），中文约 350 字/分钟，英文约 200 词/分钟。
+- **系列显示名**：`src/data/series.ts` 可以把系列 slug 映射到显示名（如 `china-money-innovation` → “中国钱多与创新 · China: Money & Innovation”），URL 不变；未列出的系列仍显示原 slug。
 - 注意：内嵌页面里的 `position: fixed` 元素会相对浏览器窗口定位；`vh`/`@media` 按浏览器窗口计算；不支持 `<link>` 外部样式表，样式请写在 `<style>` 里。
 
 ### 1.3 图片和静态资源

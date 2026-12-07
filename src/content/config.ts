@@ -23,6 +23,8 @@ const posts = defineCollection({
 			.string()
 			.regex(/^\/uploads\/[a-zA-Z0-9_./%\-\p{L}]+\.html$/u)
 			.optional(),
+		/** Other language versions of this post: { <lang>: <post id> }, e.g. { en: read/my-post-en }. */
+		translations: z.record(z.string(), z.string()).optional(),
 		draft: z.boolean().default(false),
 	}),
 });

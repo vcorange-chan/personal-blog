@@ -2,6 +2,7 @@
 import type { CollectionEntry } from "astro:content";
 import PostPreview from "@/components/blog/PostPreview.astro";
 import { getAllPosts, getCategoryCounts, getSeriesCounts, slugifyValue } from "@/data/post";
+import { seriesDisplayName } from "@/data/series";
 import PageLayout from "@/layouts/Base.astro";
 import { siteConfig } from "@/site.config";
 import { collectionDateSort } from "@/utils/date";
@@ -129,7 +130,7 @@ const allSeries = getSeriesCounts(allPosts);
 								class="border-muted/30 hover:border-accent block h-full rounded-md border p-4 transition-colors"
 								href={`/series/${slugifyValue(series)}/`}
 							>
-								<span class="title block text-lg">{series}</span>
+								<span class="title block text-lg">{seriesDisplayName(series)}</span>
 								<span class="text-muted mt-4 block">
 									{count}{" "}
 									<span data-i18n={count === 1 ? "common.post" : "common.posts"}>

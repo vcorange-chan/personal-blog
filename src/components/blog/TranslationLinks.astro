@@ -1,0 +1,92 @@
+---
+/**
+ * Language switch for posts that declare other language versions in frontmatter:
+ *   translations:
+ *     en: read/my-post-en
+ * Rendered near the top of the article page. Fails the build on a bad or missing target.
+ */
+import { getCollection } from "astro:content";
+
+interface Props {
+	translations: Record<string, string>;
+	currentId: string;
+}
+
+const { translations, currentId } = Astro.props;
+
+const labels: Record<string, string> = {
+	en: "English version",
+	zh: "中文版",
+	fr: "Version française",
+	ko: "한국어판",
+};
+
+const allPosts = await getCollection("posts");
+const links = Object.entries(translations).map(([lang, id]) => {
+	const target = allPosts.find((p) => p.id === id);
+	if (!target) {
+		throw new Error(`[translations] ${currentId}: no post with id "${id}" (for lang "${lang}")`);
+	}
+	if (target.data.draft) {
+		throw new Error(`[translations] ${currentId}: target "${id}" is a draft`);
+	}
+	return {
+		href: `/posts/${target.id}/`,
+		lang: target.data.lang,
+		label: labels[lang] ?? `${lang} version`,
+		title: target.data.title,
+	};
+});
+---
+
+{
+	links.length > 0 && (
+		<nav class="translation-links" aria-label="Other language versions">
+			{links.map((link) => (
+				<a href={link.href} hreflang={link.lang} lang={link.lang} title={link.title}>
+					{link.label} <span aria-hidden="true">→</span>
+				</a>
+			))}
+		</nav>
+	)
+}
+
+<style>
+	.translation-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+		margin: 0 0 28px;
+		font-family: var(--font-ui);
+		font-size: 14px;
+		line-height: 1.4;
+	}
+	.translation-links a {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		padding: 7px 14px;
+		border: 1px solid color-mix(in srgb, var(--color-muted) 45%, transparent);
+		border-radius: 999px;
+		background: color-mix(in srgb, var(--color-global-bg) 70%, white 30%);
+		color: var(--color-accent-2);
+		font-weight: 600;
+		text-decoration: none;
+		transition:
+			border-color 150ms ease,
+			color 150ms ease;
+	}
+	.translation-links a:hover,
+	.translation-links a:focus-visible {
+		border-color: var(--color-accent);
+		color: var(--color-accent);
+	}
+	:global(html[data-theme="dark"]) .translation-links a {
+		background: color-mix(in srgb, var(--color-global-bg) 80%, white 8%);
+	}
+	@media (max-width: 639px) {
+		.translation-links {
+			margin-bottom: 18px;
+		}
+	}
+</style>

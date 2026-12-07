@@ -3,6 +3,7 @@ import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
 import { Icon } from "astro-icon/components";
 import PostPreview from "@/components/blog/PostPreview.astro";
 import { getAllPosts, getSeriesCounts, slugifyValue, sortSeriesPosts } from "@/data/post";
+import { seriesDisplayName } from "@/data/series";
 import PageLayout from "@/layouts/Base.astro";
 
 export const getStaticPaths = (async () => {
@@ -24,7 +25,7 @@ const { posts, series } = Astro.props as Props;
 
 <PageLayout
 	meta={{
-		description: `All posts in the ${series} series.`,
+		description: `All posts in the ${seriesDisplayName(series)} series.`,
 		title: series,
 	}}
 >
@@ -34,11 +35,11 @@ const { posts, series } = Astro.props as Props;
 				<a class="text-accent" href="/series/">Series</a>
 				<Icon aria-hidden="true" class="mx-1.5" name="mdi:chevron-right" />
 			</li>
-			<li aria-current="page">{series}</li>
+			<li aria-current="page">{seriesDisplayName(series)}</li>
 		</ul>
 	</nav>
 
-	<h1 class="title mb-6">{series}</h1>
+	<h1 class="title mb-6">{seriesDisplayName(series)}</h1>
 	<ol class="space-y-4">
 		{
 			posts.map((p) => (

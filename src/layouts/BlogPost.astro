@@ -1,12 +1,17 @@
 ---
 import { type CollectionEntry, render } from "astro:content";
+import fs from "node:fs/promises";
+import path from "node:path";
 
 import EmbeddedDocument from "@/components/blog/EmbeddedDocument.astro";
 import GiscusComments from "@/components/blog/GiscusComments.astro";
 import Masthead from "@/components/blog/Masthead.astro";
 import StructuredData from "@/components/blog/StructuredData.astro";
 import TOC from "@/components/blog/TOC.astro";
+import TranslationLinks from "@/components/blog/TranslationLinks.astro";
 import "@/styles/reading-page.css";
+
+import { estimateHtmlReadingTime, formatReadingTime } from "@/utils/reading-time";
 
 import BaseLayout from "./Base.astro";
 
@@ -20,7 +25,20 @@ const isImmersive = post.data.layout === "immersive";
 const socialImage = `/og-image/${post.id}.png`;
 const articleDate = updatedDate?.toISOString() ?? date.toISOString();
 const { headings, remarkPluginFrontmatter } = await render(post);
-const readingTime: string = remarkPluginFrontmatter.readingTime;
+let readingTime: string = remarkPluginFrontmatter.readingTime;
+if (post.data.interactiveFile) {
+	const uploadsDir = path.resolve(process.cwd(), "public", "uploads");
+	const filePath = path.resolve(
+		process.cwd(),
+		"public",
+		`.${decodeURIComponent(post.data.interactiveFile)}`,
+	);
+	if (filePath.startsWith(`${uploadsDir}${path.sep}`)) {
+		readingTime = formatReadingTime(
+			estimateHtmlReadingTime(await fs.readFile(filePath, "utf8")).minutes,
+		);
+	}
+}
 ---
 
 <BaseLayout
@@ -37,10 +55,30 @@ const readingTime: string = remarkPluginFrontmatter.readingTime;
 		lang={post.data.lang}
 		class:list={["reading-article grow break-words", { "immersive-post": isImmersive }]}
 	>
-		<div id="blog-hero" class="article-masthead">
-			<Masthead content={post} readingTime={readingTime} />
-		</div>
+		{
+			isImmersive ? (
+				<div id="blog-hero" class="immersive-sentinel" aria-hidden="true" />
+			) : (
+				<div id="blog-hero" class="article-masthead">
+					<Masthead content={post} readingTime={readingTime} />
+				</div>
+			)
+		}
 		<div class="article-content">
+			{
+				isImmersive ? (
+					<div class="immersive-meta">
+						{post.data.translations && (
+							<TranslationLinks translations={post.data.translations} currentId={post.id} />
+						)}
+						<span class="immersive-reading-time">{readingTime}</span>
+					</div>
+				) : (
+					post.data.translations && (
+						<TranslationLinks translations={post.data.translations} currentId={post.id} />
+					)
+				)
+			}
 			{!!headings.length && !isImmersive && <TOC headings={headings} />}
 			<div
 				class:list={["article-body w-full min-w-0", isImmersive ? "w-full max-w-none" : "prose"]}
@@ -95,3 +133,44 @@ const readingTime: string = remarkPluginFrontmatter.readingTime;
 	const observer = new IntersectionObserver(callback);
 	observer.observe(targetHeader);
 </script>
+
+<style>
+	/* Immersive posts hide the blog masthead (the embedded page has its own hero). The empty
+	   sentinel keeps the back-to-top button's IntersectionObserver target. */
+	.immersive-sentinel {
+		height: 0;
+	}
+	:global(.reading-page:has(.immersive-post) #main-header) {
+		margin-bottom: 28px;
+	}
+</style>
+
+<style>
+	.immersive-meta {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 8px 16px;
+		width: calc(100vw - 2rem);
+		margin: 0 0 28px calc((100% - (100vw - 2rem)) / 2);
+		padding-inline: 4px;
+	}
+	.immersive-meta :global(.translation-links) {
+		width: auto;
+		margin: 0;
+		padding: 0;
+	}
+	.immersive-reading-time {
+		margin-inline-start: auto;
+		color: var(--color-muted);
+		font-family: var(--font-ui);
+		font-size: 13px;
+		line-height: 1.4;
+	}
+	@media (max-width: 639px) {
+		.immersive-meta {
+			margin-bottom: 18px;
+		}
+	}
+</style>

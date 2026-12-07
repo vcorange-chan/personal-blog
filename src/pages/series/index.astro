@@ -1,5 +1,6 @@
 ---
 import { getAllPosts, getSeriesCounts, slugifyValue } from "@/data/post";
+import { seriesDisplayName } from "@/data/series";
 import PageLayout from "@/layouts/Base.astro";
 
 const allPosts = await getAllPosts();
@@ -20,9 +21,9 @@ const meta = {
 					<a
 						class="cactus-link inline-block"
 						href={`/series/${slugifyValue(series)}/`}
-						title={`View posts in the series: ${series}`}
+						title={`View posts in the series: ${seriesDisplayName(series)}`}
 					>
-						{series}
+						{seriesDisplayName(series)}
 					</a>
 					<span class="inline-block">
 						- {count} Post{count > 1 && "s"}
