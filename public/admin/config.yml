@@ -78,4 +78,16 @@ collections:
           required: false,
           media_library: { config: { multiple: false } },
         }
+      - {
+          name: translations,
+          label: Other language versions,
+          widget: object,
+          required: false,
+          hint: "Post id of the same article in another language, e.g. read/my-post-en. The article page shows a link to it.",
+          fields:
+            [
+              { name: en, label: English version (post id), widget: string, required: false },
+              { name: zh, label: Chinese version (post id), widget: string, required: false },
+            ],
+        }
       - { name: body, label: Body, widget: importable-markdown, required: false }

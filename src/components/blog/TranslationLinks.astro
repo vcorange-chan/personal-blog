@@ -8,7 +8,7 @@
 import { getCollection } from "astro:content";
 
 interface Props {
-	translations: Record<string, string>;
+	translations: Record<string, string | null>;
 	currentId: string;
 }
 
@@ -22,21 +22,24 @@ const labels: Record<string, string> = {
 };
 
 const allPosts = await getCollection("posts");
-const links = Object.entries(translations).map(([lang, id]) => {
-	const target = allPosts.find((p) => p.id === id);
-	if (!target) {
-		throw new Error(`[translations] ${currentId}: no post with id "${id}" (for lang "${lang}")`);
-	}
-	if (target.data.draft) {
-		throw new Error(`[translations] ${currentId}: target "${id}" is a draft`);
-	}
-	return {
-		href: `/posts/${target.id}/`,
-		lang: target.data.lang,
-		label: labels[lang] ?? `${lang} version`,
-		title: target.data.title,
-	};
-});
+// Empty values (e.g. a blank field left by the admin) are ignored.
+const links = Object.entries(translations)
+	.filter((entry): entry is [string, string] => Boolean(entry[1]?.trim()))
+	.map(([lang, id]) => {
+		const target = allPosts.find((p) => p.id === id);
+		if (!target) {
+			throw new Error(`[translations] ${currentId}: no post with id "${id}" (for lang "${lang}")`);
+		}
+		if (target.data.draft) {
+			throw new Error(`[translations] ${currentId}: target "${id}" is a draft`);
+		}
+		return {
+			href: `/posts/${target.id}/`,
+			lang: target.data.lang,
+			label: labels[lang] ?? `${lang} version`,
+			title: target.data.title,
+		};
+	});
 ---
 
 {
