@@ -96,13 +96,18 @@ const baseCss = `
 	}
 
 	/** Height of sticky/fixed bars pinned to the top of the embedded page. */
-	function stickyOffset(host: HTMLElement): number {
+	function stickyOffset(host: HTMLElement, target: HTMLElement): number {
 		let offset = 0;
+		const targetRect = target.getBoundingClientRect();
 		for (const node of host.shadowRoot?.querySelectorAll<HTMLElement>("*") ?? []) {
 			const style = getComputedStyle(node);
 			if (style.position !== "sticky" && style.position !== "fixed") continue;
 			if (style.top === "auto") continue;
-			offset = Math.max(offset, (Number.parseFloat(style.top) || 0) + node.getBoundingClientRect().height);
+			// A sticky side column (e.g. a contents sidebar) never covers the target, so skip
+			// sticky elements that do not overlap the target horizontally.
+			const rect = node.getBoundingClientRect();
+			if (rect.right <= targetRect.left + 1 || rect.left >= targetRect.right - 1) continue;
+			offset = Math.max(offset, (Number.parseFloat(style.top) || 0) + rect.height);
 		}
 		return offset;
 	}
@@ -118,7 +123,7 @@ const baseCss = `
 			}
 		}
 		el.classList.add(targetClass);
-		const top = el.getBoundingClientRect().top + window.scrollY - stickyOffset(host) - 8;
+		const top = el.getBoundingClientRect().top + window.scrollY - stickyOffset(host, el) - 8;
 		window.scrollTo({ top: Math.max(0, top) });
 		return true;
 	}
