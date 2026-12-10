@@ -3,9 +3,10 @@ import postcss from "postcss";
 import selectorParser from "postcss-selector-parser";
 
 /**
- * Turns an uploaded, script-free HTML page into pieces that can be placed inside a
- * declarative shadow root on the article page, so it renders at full height with
- * isolated CSS. The check is deliberately strict: anything that is not plainly
+ * Turns an uploaded, script-free HTML page into pieces that are placed directly in the article
+ * page's DOM (so the text is ordinary page content), at full height. The page's CSS is scoped by
+ * prefixing every selector with `.embedded-document`; see EmbeddedDocument.astro for how site
+ * styles are kept out. The check is deliberately strict: anything that is not plainly
  * static content makes `prepareEmbeddedDocument` return `{ ok: false }`, and the
  * caller then falls back to the sandboxed iframe.
  */
@@ -17,9 +18,9 @@ type ParentNode = DefaultTreeAdapterMap["parentNode"];
 export type EmbeddedDocument =
 	| {
 			ok: true;
-			/** CSS for inside the shadow root (selectors rewritten). */
+			/** Document CSS with every selector rewritten and prefixed with `.embedded-document`. */
 			css: string;
-			/** @font-face rules; these only work from the light DOM. */
+			/** @font-face rules, hoisted into their own page-level <style>. */
 			fontFaceCss: string;
 			bodyHtml: string;
 			canvasAttrs: Record<string, string>;
@@ -171,6 +172,18 @@ function keptAttrs(el: Element | undefined, fileUrl: string): Record<string, str
 	return out;
 }
 
+export const SCOPE_CLASS = "embedded-document";
+
+/** Prefix every selector so the document's CSS can only match inside the embed wrapper. */
+function scopeSelector(selector: string): string {
+	return selectorParser((root) => {
+		root.each((sel) => {
+			sel.prepend(selectorParser.combinator({ value: " " }) as never);
+			sel.prepend(selectorParser.className({ value: SCOPE_CLASS }) as never);
+		});
+	}).processSync(selector);
+}
+
 export function prepareEmbeddedDocument(source: string, fileUrl: string): EmbeddedDocument {
 	const doc = parse(source);
 	const html = findElement(doc, "html");
@@ -223,11 +236,15 @@ export function prepareEmbeddedDocument(source: string, fileUrl: string): Embedd
 				return;
 			rule.selector = transformSelector(rule.selector);
 			if (rule.selector.trim() === `.${BODY_CLASS}`) bodyRules.push(rule);
+			rule.selector = scopeSelector(rule.selector);
 		});
 		// A document's body background paints the whole canvas; emulate that.
 		for (const rule of bodyRules) {
 			rule.walkDecls(/^background(-color)?$/, (decl) => {
-				const clone = rule.clone({ selector: `.${CANVAS_CLASS}` });
+				const canvasSelector = `.${CANVAS_CLASS}`;
+				const clone = rule.clone({
+					selector: scopeSelector(canvasSelector),
+				});
 				clone.removeAll();
 				clone.append(decl.clone());
 				rule.parent?.insertBefore(rule, clone);

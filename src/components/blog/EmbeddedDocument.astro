@@ -1,9 +1,10 @@
 ---
 /**
- * Renders an uploaded, script-free HTML page at its full height inside a declarative
- * shadow root (CSS isolated both ways, sticky elements stick to the browser window).
- * Pages that need scripts, or contain anything but static content, fall back to a
- * sandboxed iframe. See src/utils/embedded-document.ts for the exact rules.
+ * Renders an uploaded, script-free HTML page at its full height, directly in the article's DOM
+ * (the text is ordinary page content; sticky elements stick to the browser window). The
+ * document's CSS is scoped with an `.embedded-document` prefix, and a reset keeps the site's own
+ * element styles out. Pages that need scripts, or contain anything but static content, fall back
+ * to a sandboxed iframe. See src/utils/embedded-document.ts for the exact rules.
  */
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -32,13 +33,43 @@ if (!embedded.ok) {
 	console.warn(`[EmbeddedDocument] ${file}: using sandboxed iframe (${embedded.reason})`);
 }
 
-// Defaults match what a bare browser document would give; :where() keeps specificity at 0
-// so the author's own rules (even `*`) win, as they would against the browser stylesheet.
+// The wrapper cuts off inherited site styles. `all: revert` on every descendant rolls the site's
+// element rules (Tailwind preflight, global.css) back to the browser defaults the document was
+// written against; inline SVG is skipped because `all: revert` would erase its presentation
+// attributes. The document's own CSS is prefixed with `.embedded-document`, so it is more specific
+// than this reset and wins, as it would standalone.
 const baseCss = `
-:host { all: initial; display: block; overflow-x: clip; }
-:where(.${CANVAS_CLASS}) { display: flow-root; background: #fff; color: #000; }
-:where(.${BODY_CLASS}) { display: block; margin: 8px; }
+.embedded-document { all: initial; display: block; overflow-x: clip; }
+.embedded-document *:where(:not(svg *)), .embedded-document *:where(:not(svg *))::before, .embedded-document *:where(:not(svg *))::after { all: revert; }
+.embedded-document :where(.${CANVAS_CLASS}) { display: flow-root; background: #fff; color: #000; }
+.embedded-document :where(.${BODY_CLASS}) { display: block; margin: 8px; }
 `;
+
+// The body now shares one id namespace with the page, so an id like "main" would break links.
+if (embedded.ok) {
+	const reserved = ["main", "main-header", "blog-hero", "to-top-btn", "footer_links"];
+	for (const m of embedded.bodyHtml.matchAll(/\sid="([^"]+)"/g)) {
+		if (reserved.includes(m[1] ?? "")) {
+			console.warn(`[EmbeddedDocument] ${file}: id "${m[1]}" collides with a page id`);
+		}
+	}
+}
+
+// Chrome derives text shaping (CJK glyph variants, punctuation trimming) from -webkit-locale, which
+// the `lang` attribute sets and `all: revert` would wipe. Restore it for every lang in the document.
+const langs = new Set<string>();
+if (embedded.ok) {
+	for (const value of [
+		embedded.canvasAttrs.lang,
+		embedded.bodyAttrs.lang,
+		...[...embedded.bodyHtml.matchAll(/\blang="([A-Za-z0-9-]{2,12})"/g)].map((m) => m[1]),
+	]) {
+		if (value && /^[A-Za-z0-9-]{2,12}$/.test(value)) langs.add(value);
+	}
+}
+const localeCss = [...langs]
+	.map((l) => `.embedded-document [lang="${l}"] { -webkit-locale: "${l}"; }`)
+	.join("\n");
 ---
 
 {
@@ -46,12 +77,10 @@ const baseCss = `
 		<>
 			{embedded.fontFaceCss && <style is:inline set:html={embedded.fontFaceCss} />}
 			<div class="embedded-document" data-embedded-document data-target-class={TARGET_CLASS}>
-				<template shadowrootmode="open">
-					<style set:html={baseCss + embedded.css} />
-					<div {...embedded.canvasAttrs} class:list={[CANVAS_CLASS, embedded.canvasAttrs.class]}>
-						<div {...embedded.bodyAttrs} class:list={[BODY_CLASS, embedded.bodyAttrs.class]} set:html={embedded.bodyHtml} />
-					</div>
-				</template>
+				<style is:inline set:html={baseCss + localeCss + embedded.css} />
+				<div {...embedded.canvasAttrs} class:list={[CANVAS_CLASS, embedded.canvasAttrs.class]}>
+					<div {...embedded.bodyAttrs} class:list={[BODY_CLASS, embedded.bodyAttrs.class]} set:html={embedded.bodyHtml} />
+				</div>
 			</div>
 		</>
 	) : (
@@ -89,7 +118,7 @@ const baseCss = `
 		} catch {}
 		if (!id) return null;
 		for (const host of hosts()) {
-			const el = host.shadowRoot?.getElementById(id);
+			const el = host.querySelector<HTMLElement>(`[id="${CSS.escape(id)}"]`);
 			if (el) return { el, host };
 		}
 		return null;
@@ -99,7 +128,7 @@ const baseCss = `
 	function stickyOffset(host: HTMLElement, target: HTMLElement): number {
 		let offset = 0;
 		const targetRect = target.getBoundingClientRect();
-		for (const node of host.shadowRoot?.querySelectorAll<HTMLElement>("*") ?? []) {
+		for (const node of host.querySelectorAll<HTMLElement>("*")) {
 			const style = getComputedStyle(node);
 			if (style.position !== "sticky" && style.position !== "fixed") continue;
 			if (style.top === "auto") continue;
@@ -118,7 +147,7 @@ const baseCss = `
 		const { el, host } = found;
 		const targetClass = host.dataset.targetClass ?? "embedded-target";
 		for (const h of hosts()) {
-			for (const old of h.shadowRoot?.querySelectorAll(`.${targetClass}`) ?? []) {
+			for (const old of h.querySelectorAll(`.${targetClass}`)) {
 				old.classList.remove(targetClass);
 			}
 		}
@@ -128,7 +157,7 @@ const baseCss = `
 		return true;
 	}
 
-	// Shadow DOM hides ids from the browser's own fragment navigation, so handle it here.
+	// Handled here (not by the browser) to apply the sticky-nav offset and the :target emulation.
 	document.addEventListener("click", (event) => {
 		if (event.defaultPrevented || event.button !== 0) return;
 		if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -137,8 +166,7 @@ const baseCss = `
 			.find((n): n is HTMLAnchorElement => n instanceof HTMLAnchorElement);
 		const href = anchor?.getAttribute("href");
 		if (!anchor || !href?.startsWith("#")) return;
-		const root = anchor.getRootNode();
-		if (!(root instanceof ShadowRoot) || !root.host.hasAttribute("data-embedded-document")) return;
+		if (!anchor.closest("[data-embedded-document]")) return;
 		if (scrollToTarget(href)) {
 			event.preventDefault();
 			history.pushState(null, "", href);

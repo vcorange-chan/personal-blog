@@ -63,7 +63,7 @@ layout: immersive
 
 把完整 `.html` 放到 `public/uploads/`，文章 frontmatter 写 `layout: immersive` 和 `interactiveFile: /uploads/文件名.html`。
 
-- **不含脚本的静态页面**：构建时直接内嵌进文章页的 shadow root，按完整内容高度显示（没有内部滚动条），自带 CSS 与主题互相隔离，`position: sticky` 的导航会吸附在浏览器窗口顶部，`#锚点` 链接可用。`html`/`body`/`:root` 选择器会被改写到内嵌容器上，`:target` 由脚本模拟，`@font-face` 会提到页面级。相对路径会按文件所在位置（`/uploads/`）解析。
+- **不含脚本的静态页面**：构建时直接内嵌进文章页的普通 DOM（不再使用 shadow root / `<template>`），正文就是页面里的普通文字，搜索引擎和读者都能直接读到；按完整内容高度显示（没有内部滚动条），`position: sticky` 的导航会吸附在浏览器窗口顶部，`#锚点` 链接可用（脚本会扣掉吸顶导航的高度）。样式隔离方式：文档自带 CSS 的每个选择器都加上 `.embedded-document ` 前缀；`html`/`body`/`:root` 选择器改写到内嵌容器上；`:target` 由脚本模拟；`@font-face` 会提到页面级；站点自己的元素样式用 `all: revert` 挡在外面（内联 SVG 内部除外），所以显示效果与单独打开该 HTML 一致。`lang` 属性会被保留（用于 CJK 字形和标点排版）。相对路径会按文件所在位置（`/uploads/`）解析。注意：内嵌 HTML 的 `id` 现在和页面共用同一个命名空间，不要使用 `main`、`main-header`、`blog-hero`、`to-top-btn`、`footer_links`（构建时会警告）。
 - **含 `<script>`、`<iframe>`、`<link rel=stylesheet>`、`on*` 属性、`<form>`、`javascript:` 链接、`@import` 等的页面**：自动退回原来的沙箱 iframe（`sandbox="allow-scripts allow-popups"`，固定高度 85vh）。构建日志会打印 `[EmbeddedDocument] … using sandboxed iframe (原因)`。
 - **多语言互链**：在两篇文章的 frontmatter 里互相声明 `translations`（键是目标语言，值是目标文章的 content id），文章页顶部会显示对方语言的链接（如 “English version →” / “中文版 →”）。目标不存在或是草稿时构建会报错。
 - **immersive 文章**不再显示博客自己的标题区（日期、标题、作者），只保留顶部的语言链接和阅读时间；页面 `<title>`、SEO 和结构化数据不变。
