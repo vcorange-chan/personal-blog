@@ -1,11 +1,12 @@
 ---
 import { siteConfig } from "@/site.config";
 import type { SiteMeta } from "@/types";
+import { ogLocale } from "@/utils/locale";
 import "@/styles/global.css";
 
 type Props = SiteMeta;
 
-const { articleDate, description, ogImage, title } = Astro.props;
+const { alternates, articleDate, description, lang, noindex, ogImage, title } = Astro.props;
 
 const titleSeparator = "•";
 const siteTitle = `${title} ${titleSeparator} ${siteConfig.title}`;
@@ -35,6 +36,12 @@ const socialImageAlt = `${siteConfig.title}: ${title}`;
 {/* Canonical URL */}
 <link href={canonicalURL} rel="canonical" />
 
+{/* Language alternates (translated posts) */}
+{
+	alternates?.map(({ href, hreflang }) => <link href={href} hreflang={hreflang} rel="alternate" />)
+}
+{noindex && <meta content="noindex, follow" name="robots" />}
+
 {/* Primary Meta Tags */}
 <meta content={siteTitle} name="title" />
 <meta content={description} name="description" />
@@ -46,7 +53,7 @@ const socialImageAlt = `${siteConfig.title}: ${title}`;
 <meta content={description} property="og:description" />
 <meta content={canonicalURL} property="og:url" />
 <meta content={siteConfig.title} property="og:site_name" />
-<meta content={siteConfig.ogLocale} property="og:locale" />
+<meta content={ogLocale(lang)} property="og:locale" />
 <meta content={socialImageURL} property="og:image" />
 <meta content={socialImageAlt} property="og:image:alt" />
 <meta content="1200" property="og:image:width" />

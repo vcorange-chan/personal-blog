@@ -1,12 +1,14 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import { siteConfig } from "@/site.config";
+import type { FaqItem } from "@/utils/faq";
 
 interface Props {
 	post: CollectionEntry<"posts">;
+	faq?: FaqItem[];
 }
 
-const { post } = Astro.props;
+const { post, faq = [] } = Astro.props;
 const siteURL = Astro.site ?? new URL(siteConfig.url);
 const canonicalURL = new URL(Astro.url.pathname, siteURL).href;
 const imageURL = new URL(`/og-image/${post.id}.png`, siteURL).href;
@@ -62,6 +64,7 @@ const structuredData = {
 			"@type": "Person",
 			name: siteConfig.author,
 			url: new URL("/", siteURL).href,
+			sameAs: siteConfig.sameAs,
 		},
 		{
 			"@id": `${new URL("/#blog", siteURL).href}`,
@@ -102,6 +105,22 @@ const structuredData = {
 			},
 			url: canonicalURL,
 		},
+		...(faq.length > 0
+			? [
+					{
+						"@id": `${canonicalURL}#faq`,
+						"@type": "FAQPage",
+						inLanguage: post.data.lang,
+						mainEntity: faq.map((item) => ({
+							"@type": "Question",
+							acceptedAnswer: { "@type": "Answer", text: item.answer },
+							name: item.question,
+							...(item.id ? { url: `${canonicalURL}#${item.id}` } : {}),
+						})),
+						url: canonicalURL,
+					},
+				]
+			: []),
 	],
 };
 

@@ -16,10 +16,22 @@ import rehypeUnwrapImages from "rehype-unwrap-images";
 // Remark plugins
 import remarkDirective from "remark-directive"; /* Handle ::: directives as nodes */
 import remarkMath from "remark-math";
+import { noindexUploads } from "./src/integrations/noindex-uploads";
+import { buildSitemapIndex } from "./src/integrations/post-index";
 import { remarkAdmonitions } from "./src/plugins/remark-admonitions"; /* Add admonitions */
 import { remarkGithubCard } from "./src/plugins/remark-github-card";
 import { remarkReadingTime } from "./src/plugins/remark-reading-time";
 import { expressiveCodeOptions, siteConfig } from "./src/site.config";
+
+const sitemapIndex = buildSitemapIndex();
+const pathOf = (url: string) => {
+	const { pathname } = new URL(url);
+	try {
+		return decodeURIComponent(pathname);
+	} catch {
+		return pathname;
+	}
+};
 
 // https://astro.build/config
 export default defineConfig({
@@ -27,9 +39,17 @@ export default defineConfig({
 	integrations: [
 		expressiveCode(expressiveCodeOptions),
 		icon(),
+		noindexUploads(),
 		sitemap({
 			filter: (page) =>
-				!page.endsWith("/admin/") && !page.endsWith("/series/china-money-innovation/"),
+				!page.endsWith("/admin/") &&
+				!page.endsWith("/series/china-money-innovation/") &&
+				// Tag pages with a single post are noindexed thin pages.
+				!sitemapIndex.thinTagPaths.has(pathOf(page)),
+			serialize(item) {
+				const lastmod = sitemapIndex.lastmodByPath.get(pathOf(item.url));
+				return lastmod ? { ...item, lastmod: lastmod.toISOString() } : item;
+			},
 		}),
 		mdx(),
 		robotsTxt({ policy: [{ userAgent: "*", allow: "/", disallow: ["/admin/", "/cms/"] }] }),

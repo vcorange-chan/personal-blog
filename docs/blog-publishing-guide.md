@@ -176,4 +176,9 @@ npm run deploy
 - 交互 HTML 如果来自外部或 AI 生成，发布前需要额外安全检查。
 - `public/` 下的内容会原样发布到网站。
 - `draft: true` 的文章不会作为正式文章展示。
-
+- SEO 相关（构建时自动处理，无需手动）：
+  - 文章页的 `<html lang>`、`og:locale` 跟随 frontmatter 的 `lang`（`zh` → `zh-CN` / `zh_CN`）；写了 `translations` 的文章会输出 hreflang 互指链接和 `x-default`（指向英文版，没有英文版则指向自己）。
+  - `public/uploads/*.html` 构建后会在 `dist/uploads/` 的副本里自动加 `<meta name="robots" content="noindex">`（源文件不改，内嵌不受影响）。不要用 robots.txt 的 Disallow 来挡它们，否则搜索引擎抓不到 noindex。
+  - 含 `div.qa` / `p.q` / `div.a` 结构的内嵌 HTML 会自动生成 FAQPage JSON-LD。
+  - 只有一篇文章的标签页自动 noindex，并且不进 sitemap；sitemap 的 `lastmod` 来自文章的 `updatedDate` 或 `date`。
+  - `/llms.txt` 在构建时生成（站点、系列、文章，每条带标题、绝对链接和 description）。

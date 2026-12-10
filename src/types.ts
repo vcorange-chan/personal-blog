@@ -16,6 +16,7 @@ export interface SiteConfig {
 	description: string;
 	lang: string;
 	ogLocale: string;
+	sameAs: string[];
 	title: string;
 	url: string;
 }
@@ -26,9 +27,21 @@ export interface PaginationLink {
 	url: string;
 }
 
+export interface AlternateLanguage {
+	/** Absolute URL on the canonical origin. */
+	href: string;
+	/** hreflang value, e.g. "zh-CN", "en" or "x-default". */
+	hreflang: string;
+}
+
 export interface SiteMeta {
+	/** hreflang pairs for translated posts (self link and x-default included). */
+	alternates?: AlternateLanguage[] | undefined;
 	articleDate?: string | undefined;
 	description?: string;
+	/** Post language from frontmatter; drives html lang and og:locale. Defaults to the site language. */
+	lang?: string | undefined;
+	noindex?: boolean | undefined;
 	ogImage?: string | undefined;
 	title: string;
 }

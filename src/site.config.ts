@@ -24,6 +24,8 @@ export const siteConfig: SiteConfig = {
 			repoId: "1259471368",
 		},
 	},
+	// Profiles that identify the author, emitted as `sameAs` in the Person JSON-LD.
+	sameAs: ["https://cliffordchen.org/", "https://x.com/CliffordChenX"],
 	// HTML lang property, found in src/layouts/Base.astro L:18 & astro.config.ts L:48
 	lang: "en",
 	// Meta property, found in src/components/BaseHead.astro L:42

@@ -1,5 +1,5 @@
 ---
-import { type CollectionEntry, render } from "astro:content";
+import { type CollectionEntry, getCollection, render } from "astro:content";
 import fs from "node:fs/promises";
 import path from "node:path";
 
@@ -9,6 +9,11 @@ import Masthead from "@/components/blog/Masthead.astro";
 import StructuredData from "@/components/blog/StructuredData.astro";
 import TOC from "@/components/blog/TOC.astro";
 import TranslationLinks from "@/components/blog/TranslationLinks.astro";
+import FormattedDate from "@/components/FormattedDate.astro";
+import { siteConfig } from "@/site.config";
+import type { AlternateLanguage } from "@/types";
+import { extractFaq } from "@/utils/faq";
+import { htmlLang } from "@/utils/locale";
 import "@/styles/reading-page.css";
 
 import { estimateHtmlReadingTime, formatReadingTime } from "@/utils/reading-time";
@@ -26,6 +31,7 @@ const socialImage = `/og-image/${post.id}.png`;
 const articleDate = updatedDate?.toISOString() ?? date.toISOString();
 const { headings, remarkPluginFrontmatter } = await render(post);
 let readingTime: string = remarkPluginFrontmatter.readingTime;
+let faq: ReturnType<typeof extractFaq> = [];
 if (post.data.interactiveFile) {
 	const uploadsDir = path.resolve(process.cwd(), "public", "uploads");
 	const filePath = path.resolve(
@@ -34,23 +40,45 @@ if (post.data.interactiveFile) {
 		`.${decodeURIComponent(post.data.interactiveFile)}`,
 	);
 	if (filePath.startsWith(`${uploadsDir}${path.sep}`)) {
-		readingTime = formatReadingTime(
-			estimateHtmlReadingTime(await fs.readFile(filePath, "utf8")).minutes,
-		);
+		const html = await fs.readFile(filePath, "utf8");
+		readingTime = formatReadingTime(estimateHtmlReadingTime(html).minutes);
+		faq = extractFaq(html);
 	}
+}
+
+// hreflang pairs (self link included) for posts that declare translations. x-default is the
+// English edition when there is one, otherwise the post itself.
+const siteURL = Astro.site ?? new URL(siteConfig.url);
+const postUrl = (id: string) => new URL(`/posts/${id}/`, siteURL).href;
+const alternates: AlternateLanguage[] = [];
+const translationIds = Object.values(post.data.translations ?? {}).filter((id): id is string =>
+	Boolean(id?.trim()),
+);
+if (translationIds.length > 0) {
+	const allPosts = await getCollection("posts");
+	const versions = [post, ...translationIds.map((id) => allPosts.find((p) => p.id === id))].filter(
+		(p): p is CollectionEntry<"posts"> => Boolean(p),
+	);
+	for (const version of versions) {
+		alternates.push({ href: postUrl(version.id), hreflang: htmlLang(version.data.lang) });
+	}
+	const english = versions.find((v) => v.data.lang.toLowerCase().split("-")[0] === "en");
+	alternates.push({ href: postUrl((english ?? post).id), hreflang: "x-default" });
 }
 ---
 
 <BaseLayout
 	readingPage
 	meta={{
+		alternates,
 		articleDate,
 		description: description ?? title,
+		lang: post.data.lang,
 		ogImage: socialImage,
 		title,
 	}}
 >
-	<StructuredData post={post} />
+	<StructuredData post={post} faq={faq} />
 	<article
 		lang={post.data.lang}
 		class:list={["reading-article grow break-words", { "immersive-post": isImmersive }]}
@@ -71,7 +99,15 @@ if (post.data.interactiveFile) {
 						{post.data.translations && (
 							<TranslationLinks translations={post.data.translations} currentId={post.id} />
 						)}
-						<span class="immersive-reading-time">{readingTime}</span>
+						<p class="immersive-byline" lang="en">
+							<FormattedDate date={date} dateTimeOptions={{ month: "long" }} />
+							<span aria-hidden="true">·</span>
+							<span>
+								By <a href="/about/" rel="author">{siteConfig.author}</a>
+							</span>
+							<span aria-hidden="true">·</span>
+							<span class="immersive-reading-time">{readingTime}</span>
+						</p>
 					</div>
 				) : (
 					post.data.translations && (
@@ -161,16 +197,35 @@ if (post.data.interactiveFile) {
 		margin: 0;
 		padding: 0;
 	}
-	.immersive-reading-time {
-		margin-inline-start: auto;
+	.immersive-byline {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: flex-end;
+		gap: 2px 8px;
+		margin: 0 0 0 auto;
 		color: var(--color-muted);
 		font-family: var(--font-ui);
 		font-size: 13px;
 		line-height: 1.4;
 	}
+	.immersive-byline a {
+		color: inherit;
+		text-decoration: underline;
+		text-underline-offset: 2px;
+	}
+	.immersive-byline a:hover,
+	.immersive-byline a:focus-visible {
+		color: var(--color-accent);
+	}
 	@media (max-width: 639px) {
 		.immersive-meta {
 			margin-bottom: 18px;
+		}
+		.immersive-byline {
+			justify-content: flex-start;
+			margin-inline-start: 0;
+			padding-inline-start: 4px;
 		}
 	}
 </style>

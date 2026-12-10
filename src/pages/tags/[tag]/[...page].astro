@@ -17,16 +17,19 @@ export const getStaticPaths = (async ({ paginate }) => {
 		return paginate(postsWithTag, {
 			pageSize: 10,
 			params: { tag },
+			props: { tagPostCount: postsWithTag.length },
 		});
 	});
 }) satisfies GetStaticPaths;
 
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
-const { page } = Astro.props as Props;
+const { page, tagPostCount } = Astro.props as Props;
 const { tag } = Astro.params;
 const meta = {
 	description: `View all posts with the tag - ${tag}`,
+	// Thin pages (a single post) stay out of search results and the sitemap.
+	noindex: tagPostCount < 2,
 	title: `Posts about ${tag}`,
 };
 

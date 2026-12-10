@@ -6,6 +6,7 @@ import SkipLink from "@/components/SkipLink.astro";
 import ThemeProvider from "@/components/ThemeProvider.astro";
 import { siteConfig } from "@/site.config";
 import type { SiteMeta } from "@/types";
+import { htmlLang } from "@/utils/locale";
 
 interface Props {
 	meta: SiteMeta;
@@ -13,14 +14,30 @@ interface Props {
 }
 
 const {
-	meta: { articleDate, description = siteConfig.description, ogImage, title },
+	meta: {
+		alternates,
+		articleDate,
+		description = siteConfig.description,
+		lang,
+		noindex,
+		ogImage,
+		title,
+	},
 	readingPage = false,
 } = Astro.props;
 ---
 
-<html class:list={["scroll-smooth", { "reading-page": readingPage }]} lang={siteConfig.lang}>
+<html class:list={["scroll-smooth", { "reading-page": readingPage }]} lang={htmlLang(lang)}>
 	<head>
-		<BaseHead articleDate={articleDate} description={description} ogImage={ogImage} title={title} />
+		<BaseHead
+			alternates={alternates}
+			articleDate={articleDate}
+			description={description}
+			lang={lang}
+			noindex={noindex}
+			ogImage={ogImage}
+			title={title}
+		/>
 		<ThemeProvider />
 	</head>
 	<body
